@@ -1,0 +1,7024 @@
+# Base de Conocimiento: Candidatos a Presidencia y Vicepresidencia
+Este documento contiene las hojas de vida de todos los candidatos presidenciales.
+
+
+
+## ORGANIZACIÓN: AHORA NACION - AN (AHORA NACION)
+============================================================
+
+========================================
+### Candidato: PABLO ALFONSO LOPEZ CHAU NAVA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: PABLO ALFONSO LOPEZ CHAU NAVA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** AHORA NACION - AN (AHORA NACION)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 25331980
+
+## Datos Personales
+- Fecha de Nacimiento: 17/07/1950
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, MIRAFLORES
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: Rector en Universidad Nacional de Ingeniería
+- 2017 a 2019: Director de la Escuela de Ingeniería Económica en Universidad Nacional de Ingeniería
+- 1990 a 2025: Profesor Principal en Universidad Nacional de Ingeniería
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional del Callao | Grado: ECONOMISTA | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Nacional del Callao | Grado: BACHILLER EN CIENCIAS ECONOMICAS | Concluido: SÍ | Año de obtención: 1976
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO | Especialidad: GRADO DE DOCTOR EN ECONOMÍA | Grado: DOCTOR | Año de obtención: 2005
+- Centro de Estudio: UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO | Especialidad: GRADO DE MAESTRO EN ECONOMÍA  | Grado: MAGISTER | Año de obtención: 2002
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: FUNDADOR (AHORA NACION - AN (AHORA NACION))
+- PARTIDARIO: 2025 a 2025: PRESIDENTE (ALIANZA ELECTORAL AHORA NACION)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2010 - UNION POR EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 350,000.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 350,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ENRIQUE PALACIOS NUM 966     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 275000 | Partida SUNARP: 11901826 | Nota: Recientemente se actualizó la dirección conforme a la información que figura en SUNARP. Dirección correcta: Calle Enrique Palacios 960 Miraflores. El inmueble es un departamento.
+El valor de autovalúo no se consigna por no contarse con documento que acredite dicho valor al momento de la declaración. Me comprometo a presentarlo en caso de solicitud.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ENRIQUE PALACIOS NUM 960     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 20000 | Partida SUNARP: 11901855 | Nota: Recientemente se actualizó la dirección conforme a la información que figura en SUNARP. Dirección correcta: Calle Enrique Palacios 966 Miraflores. El inmueble es una cochera.
+El valor de autovalúo no se consigna por no contarse con documento que acredite dicho valor al momento de la declaración. Me comprometo a presentarlo en caso de solicitud.
+
+
+========================================
+### Candidato: LUIS ALBERTO VILLANUEVA CARBAJAL (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: LUIS ALBERTO VILLANUEVA CARBAJAL
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** AHORA NACION - AN (AHORA NACION)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 17826805
+
+## Datos Personales
+- Fecha de Nacimiento: 21/03/1961
+- Lugar de Nacimiento: LA LIBERTAD, CHEPEN, CHEPEN
+- Domicilio: LA LIBERTAD, TRUJILLO, LA ESPERANZA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2002 a 2025: Director Ejecutivo en Federación de Trabajadores en Construcción Civil
+- 2002 a 2025: Director en CONAFOVICER
+- 2018 a 2023: Director en ESSALUD
+- 2024 a 2025: Director en EPS Grandia
+- 2018 a 2025: Presidente en Asociación para el Trabajo
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Alas Peruanas S.A.: BACHILLER EN DERECHO ()
+- Universidad Alas Peruanas S.A.: ABOGADO ()
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 21,416.00
+- Renta Individual Pública: S/ 66,240.00
+- Renta Individual Privada: S/ 59,440.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 147,096.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (Terreno): Cerro Campana S/N Trujillo | Autovalúo: S/ 0 | Valor: S/ 60000 | Nota: El valor de autovalúo no se consigna por no contar con el documento físico al momento de la declaración. Me comprometo a presentarlo cuando corresponda.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ASB567  | Valor: S/ 50365
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 4331QP  | Valor: S/ 11000
+
+
+========================================
+### Candidato: RUTH ZENAIDA BUENDIA MESTOQUIARI (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: RUTH ZENAIDA BUENDIA MESTOQUIARI
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** AHORA NACION - AN (AHORA NACION)
+**Región/Distrito Electoral:** JUNIN
+**Número:** 3
+**DNI:** 80058209
+
+## Datos Personales
+- Fecha de Nacimiento: 21/08/1977
+- Lugar de Nacimiento: JUNIN, SATIPO, RIO TAMBO
+- Domicilio: JUNIN, SATIPO, RIO TAMBO
+- Distrito Electoral: JUNIN
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2018 a 2021: Dirigente Nacional en Asociación Interétnica de desarrollo de la Selva Peruana
+- 2025 a 2025: Traductora oficial en Certitrap Traduciones EIRL
+- 2024 a 2024: Coordinadora proyecto en Fundación Ruth Buendía Mestoquiari - Ruzbumet
+- 2023 a 2023: Coordinadora proyecto en Fundación Ruth Buendia Mestoquiari - Ruzbumet
+- 2022 a 2022: Consultoria en World Wildlife Fund. Inc.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Peruana de los Andes: Derecho y Ciencia Política ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 2025: Miembro del Comité del Departamento de Junin (PARTIDO POLÍTICO AHORA NACION - AN (AHORA NACION))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2022 - RENOVACION POPULAR
+- RENUNCIA: 2015 - PARTIDO APRISTA PERUANO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 15,680.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 15,680.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MIGUEL GRAU   AREA Ha. 653.15 M2. ZONA VILLA LUZ SATIPO - SATIPO - JUNIN | Autovalúo: S/ 185824.7 | Valor: S/ 10000 | Partida SUNARP: 11022766 | Nota: Casa
+- INMUEBLE (Terreno): Sector Rael Gastelva Segunda Etapa | Autovalúo: S/ 10176 | Valor: S/ 3500
+- INMUEBLE (Terreno): Parcela N° 31678 sector Rio Negro | Autovalúo: S/ 0 | Valor: S/ 3000 | Nota: El valor de autovalúo no se consigna por no contar con el documento físico al momento de la declaración. Me comprometo a presentarlo cuando corresponda.
+
+## Titularidad en Empresas
+- Empresa: Alimento Agroecologico del Peru SA | ACCIONES: 1 | Valor: S/ 5000
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** Fundación: Ruth Zenaida Buendia Metsoquiari - Ruzbucmet
+
+
+
+## ORGANIZACIÓN: ALIANZA ELECTORAL VENCEREMOS
+============================================================
+
+========================================
+### Candidato: RONALD DARWIN ATENCIO SOTOMAYOR (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: RONALD DARWIN ATENCIO SOTOMAYOR
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** ALIANZA ELECTORAL VENCEREMOS
+**Región/Distrito Electoral:** LIMA
+**Número:** 1
+**DNI:** 41373494
+
+## Datos Personales
+- Fecha de Nacimiento: 30/09/1981
+- Lugar de Nacimiento: HUANUCO, HUANUCO, HUANUCO
+- Domicilio: LIMA, LIMA, SAN MARTIN DE PORRES
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2022 a 2025: ASESOR 1 en CONGRESO DE LA REPUBLICA
+- 2016 a 2016: DOCENTE en UNIVERSIDAD PRIVADA DEL NORTE SAC
+- 2011 a 2022: Gerente - Docente en Centro Jurídico ATHENA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2006
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO Y CIENCIA POLITICA | Concluido: SÍ | Año de obtención: 2006
+
+## Estudios de Posgrado
+- Centro de Estudio: Pontificia Universidad Católica del Perú | Especialidad: MAESTRO EN DERECHO PENAL | Grado: MAGISTER | Año de obtención: 2024
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: CO PRESIDENTE (ALIANZA ELECTORAL VENCEREMOS)
+- PARTIDARIO: 2025 a 0000: REPRESENTANTE LEGAL (ALIANZA ELECTORAL VENCEREMOS)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 252,619.82
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 37,500.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 290,119.82
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):     AREA Ha. 3.00   DANIEL ALOMIA ROBLES - LEONCIO PRADO - HUANUCO | Autovalúo: S/ 10770 | Valor: S/ 10770 | Partida SUNARP: 05000037 | Nota: Propiedad producto de sucesión intestada; siendo un total de 5 hermanos.
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ B LOTE 30  LA ARBOLEDA DE CHICLAYO III ETAPA PIMENTEL - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 11880.72 | Valor: S/ 90000 | Partida SUNARP: 11174912
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON 02 MZ F LOTE 15 URB HABILITACION URBANA PROGRESIVA NAUVOO CALLERIA - CORONEL PORTILLO - UCAYALI | Autovalúo: S/ 300 | Valor: S/ 5000 | Partida SUNARP: 11129380
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN MARTIN DE PORRAS- MZ I2 LOTE 34 UNIDAD INMOBILIARIA N° 3 - URBANIZACION SAN DIEGO - VIPOL | Autovalúo: S/ 67493.39 | Valor: S/ 250000 | Partida SUNARP: P01390179
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C9J153  | Valor: S/ 22900
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CNB144  | Valor: S/ 181390
+
+## Titularidad en Empresas
+- Empresa: GRUPO JURIDICO ATHENA SOCIEDAD ANONIMA CERRADA - GRUPO JURIDICO ATHENA S.A.C. | ACCIONES: 95 | Valor: S/ 10
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** SOY PROPIETARIO DE UNA MARCA INSCRITA EN INDECOPI CON CERTIFICADO NRO 1028, EXPEDIENTE: 022454-2025
+
+
+========================================
+### Candidato: ELENA CARMEN RIVERA HUAMAN (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ELENA CARMEN RIVERA HUAMAN
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** ALIANZA ELECTORAL VENCEREMOS
+**Región/Distrito Electoral:** JUNIN
+**Número:** 2
+**DNI:** 41043546
+
+## Datos Personales
+- Fecha de Nacimiento: 29/07/1981
+- Lugar de Nacimiento: JUNIN, TARMA, TARMA
+- Domicilio: LIMA, LIMA, ATE
+- Distrito Electoral: JUNIN
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2025: ABOGADA en CONGRESO DE LA REPUBLICA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2007
+- Universidad: Universidad de San Martín de Porres | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2008
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD SAN MARTIN DE PORRES | Especialidad: MAESTRIA EN DERECHO CIVIL | Grado:  | Año de obtención: 
+- Centro de Estudio: UNIVERSIDAD NACIONAL JOSE FAUSTINO SANCHEZ CARRION | Especialidad: MAESTRIA EN DERECHO CONSTITUCIONAL Y ADMIISTRATIVO | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: TESORERO NACIONAL TITULAR (ALIANZA ELECTORAL VENCEREMOS)
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO POLITICO POPULAR VOCES DEL PUEBLO)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 100,827.83
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 40,800.00
+- Total Ingresos: S/ 141,627.83
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):     OFIC 502   CERCADO - LIMA - LIMA | Autovalúo: S/ 51778.27 | Valor: S/ 92675 | Partida SUNARP: 40480765
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-PACHACAMAC- MZ C LOTE 16 - ASENTAMIENTO HUMANO CENTRO POBLADO RURAL LOS HUERTOS DE MANCHAY SECT | Autovalúo: S/ 3246576 | Valor: S/ 28494 | Partida SUNARP: P03294062
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-ATE- MZ B1 LOTE 15 UNIDAD INMOBILIARIA N°2 - COOPERATIVA DE VIVIENDA 27 DE ABRIL LIMITADA 213 | Autovalúo: S/ 78391.07 | Valor: S/ 8400 | Partida SUNARP: P02253470
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ALK946  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CAQ206  | Valor: S/ 49881.6
+
+## Titularidad en Empresas
+- Empresa: GRUPO BESTCHOICE SAC | ACCIONES: 60 | Valor: S/ 60000
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** Se cuenta con accionarado de las siguientes personas juridicas:
+opis fruit sac: baja de oficio
+transporte carga rh sac: baja de oficio
+sport fitness peru trading sac: baja de oficio
+wayuq sac: baja de oficio
+corporación saluce sac: baja de oficio
+r&r negociaciones rivera sac: accionista minoritario
+
+
+========================================
+### Candidato: ALBERTO EUGENIO QUINTANILLA CHACON (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ALBERTO EUGENIO QUINTANILLA CHACON
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** ALIANZA ELECTORAL VENCEREMOS
+**Región/Distrito Electoral:** PUNO
+**Número:** 3
+**DNI:** 01203752
+
+## Datos Personales
+- Fecha de Nacimiento: 23/12/1951
+- Lugar de Nacimiento: PUNO, PUNO, PUNO
+- Domicilio: PUNO, SAN ROMAN, JULIACA
+- Distrito Electoral: PUNO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2019 a 2025: ABOGADO NOTARIO en NOTARIA QUINTANILLA
+- 2020 a 2023: DOCENTE en UNIVERSIDAD NACIONAL DEL ALTIPLANO
+- 2016 a 2019: CONGRESISTA en CONGRESO DE LA REPÚBLICA
+- 1985 a 2017: DOCENTE en UNIVERSIDAD NACIONAL DEL ALTIPLANO
+- 1998 a 2016: ABOGADO NOTARIO en NOTARIA QUINTANILLA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: BACHILLER EN DERECHO Y CIENCIAS POLITICAS | Concluido: SÍ | Año de obtención: 1992
+- Universidad: Universidad Nacional de Ingeniería | Grado: BACHILLER EN CIENCIAS CON MENCION EN ECONOMIA | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Nacional de Ingeniería | Grado: TITULO PROFESIONAL DE INGENIERO ECONOMISTA | Concluido: SÍ | Año de obtención: 1983
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: BACHILLER ACADEMICO EN CIENCIA SOCIAL ESPECIALIDAD SOCIOLOGIA | Concluido: SÍ | Año de obtención: 1978
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: LICENCIADO EN SOCIOLOGÍA | Concluido: SÍ | Año de obtención: 1979
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Inca Garcilaso de la Vega Asociación Civil | Especialidad: MAESTRO EN DERECHO CIVIL | Grado: MAGISTER | Año de obtención: 2023
+- Centro de Estudio: Universidad Inca Garcilaso de la Vega Asociación Civil | Especialidad: DOCTOR EN DERECHO | Grado: DOCTOR | Año de obtención: 2025
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2004 a 2007: COMITÉ DE ENLACE NACIONAL AMPLIADO (PARTIDO SOCIALISTA)
+- PARTIDARIO: 2004 a 2007: FUNDADOR (PARTIDO SOCIALISTA)
+- ELECCIÓN: 2016 a 2021: CONGRESISTA (EL FRENTE AMPLIO POR JUSTICIA, VIDA Y LIBERTAD)
+- ELECCIÓN: 1990 a 1992: DIPUTADO(A) (IZQUIERDA UNIDA)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - JUNTOS POR EL PERU
+- RENUNCIA: 2007 - PARTIDO SOCIALISTA
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 17,725.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 2,480,791.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 48,000.00
+- Total Ingresos: S/ 2,546,516.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE TEJADITA   PISO PRIMER   BARRANCO - LIMA - LIMA | Autovalúo: S/ 6540.24 | Valor: S/ 6540.24 | Partida SUNARP: 42007757 | Nota: ESTACIONAMIENTO
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ALAMEDA 4 MZ G3 LOTE 5 URB , ALBORADA SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 603822 | Valor: S/ 603822 | Partida SUNARP: 44504359
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON DEZA NUM 748-750-752 JR. HUANCAVELICA NUM 141     PUNO - PUNO - PUNO | Autovalúo: S/ 387727.51 | Valor: S/ 387727.51 | Partida SUNARP: 05002470 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS):         PUNO - PUNO - PUNO | Autovalúo: S/ 40000 | Valor: S/ 40000 | Partida SUNARP: 11000674
+- INMUEBLE (REGISTRO DE PREDIOS):         PUNO - PUNO - PUNO | Autovalúo: S/ 40000 | Valor: S/ 40000 | Partida SUNARP: 11000674
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE FRAY LUIS DE LEON MZ A 3 LOTE 31 URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 169054.7 | Valor: S/ 169054.7 | Partida SUNARP: 41912391
+- INMUEBLE (REGISTRO DE PREDIOS): ZONA: ZONA REGISTRAL IX - SEDE LIMA; OFICINA: CAÑETE | Autovalúo: S/ 250000 | Valor: S/ 250000 | Partida SUNARP: 90285229 | Nota: 50% CONDÓMINOS
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA LIMA   DPTO 301 - 3° PISO   BARRANCO - LIMA - LIMA | Autovalúo: S/ 63693.03 | Valor: S/ 63693.03 | Partida SUNARP: 42010499
+- INMUEBLE (REGISTRO DE PREDIOS):     DPTO N° 8-D-2, 5TO. PISO EDIF MULTIFAMILIAR TIPO B , DEL CONJUNTO HABITACIONAL  LAS TORRES SAN CARLOS PUNO - PUNO - PUNO | Autovalúo: S/ 80000 | Valor: S/ 80000 | Partida SUNARP: 11032768
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION, JR. SAN JUAN Y JR. LA HABANA   LOTE 66 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 8000 | Valor: S/ 8000 | Partida SUNARP: 11183595
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION, JR. SAN JUAN Y JR. LA HABANA   LOTE 68 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 8000 | Valor: S/ 8000 | Partida SUNARP: 11183597
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION, JR. SAN JUAN Y JR. LA HABANA   LOTE 69 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 8000 | Valor: S/ 8000 | Partida SUNARP: 11183598
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION, JR. SAN JUAN Y JR. LA HABANA   LOTE 70 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 8000 | Valor: S/ 8000 | Partida SUNARP: 11183599
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION, JR. SAN JUAN Y JR. LA HABANA   LOTE 71 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 8000 | Valor: S/ 8000 | Partida SUNARP: 11183600
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION, JR. SAN JUAN Y JR. LA HABANA   LOTE 90 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 8000 | Valor: S/ 8000 | Partida SUNARP: 11183619
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION, JR. SAN JUAN Y JR. LA HABANA   LOTE 91 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 8000 | Valor: S/ 8000 | Partida SUNARP: 11183620
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LA HABANA  LOTE N° 66, 67, 68, 69, 70, 71, 90 Y 91   DPTO 203 URB MUNICIPAL TAPARACHI JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 70000 | Valor: S/ 70000 | Partida SUNARP: 11202798
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON ISAAC ALBENIZ NUM 379  N° 1 - TIENDA - SEMISOTANO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 56558.87 | Valor: S/ 56558.87 | Partida SUNARP: 14764954 | Nota: EN PROCESO DE INDEPENDIZACION DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 280  V. N°2 - DEPARTAMENTO 101 - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 100324.51 | Valor: S/ 100324.51 | Partida SUNARP: 14764955 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 280  V. N°3 - DEPARTAMENTO 102 - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 110751.22 | Valor: S/ 110751.22 | Partida SUNARP: 14764956 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 290  E. N°4 - ESTACIONAMIENTO - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 4612.65 | Valor: S/ 4612.65 | Partida SUNARP: 14764957 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 286  E. N°6 - ESTACIONAMIENTO - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 3636 | Valor: S/ 3636 | Partida SUNARP: 14764959 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 288  E. N°5 - ESTACIONAMIENTO - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 3544.21 | Valor: S/ 3544.21 | Partida SUNARP: 14764958 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 278  E. N°9 - ESTACIONAMIENTO - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 6357.92 | Valor: S/ 6357.92 | Partida SUNARP: 14764962 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 276  E. N°10 - ESTACIONAMIENTO - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 6357.92 | Valor: S/ 6357.92 | Partida SUNARP: 14764964 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 274  E. N°11 - ESTACIONAMIENTO - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 5511.4 | Valor: S/ 5511.4 | Partida SUNARP: 14764965 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ MZ 272  E. N°12 - ESTACIONAMIENTO - PRIMER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 5082.72 | Valor: S/ 5082.72 | Partida SUNARP: 14764966 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 280  V. N°13 - DEPARTAMENTO 201 - DEGUNDO PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 110751.22 | Valor: S/ 110751.22 | Partida SUNARP: 14764967 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 280  V. N°14 - DEPARTAMENTO 202 - SEGUNDO PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 100697.71 | Valor: S/ 100697.71 | Partida SUNARP: 14764968 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 280  V. N°16 - DEPARTAMENTO 302 - TERCER PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 100697.71 | Valor: S/ 100697.71 | Partida SUNARP: 14764970 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 280  V. N°18 - DEPARTAMENTO 402 - CUARTO PISO URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 100697.71 | Valor: S/ 100697.71 | Partida SUNARP: 14764972 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 272-274-276-278-280-282-284-286-288-290  D. N°19 - DEPOSITO - AZOTEA URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 11082.82 | Valor: S/ 11082.82 | Partida SUNARP: 14764973 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 272-274-276-278-280-282-284-286-288-290  D. N°21 - DEPOSITO - AZOTEA URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 9147.72 | Valor: S/ 9147.72 | Partida SUNARP: 14764975 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 272-274-276-278-280-282-284-286-288-290  D. N°23 - DEPOSITO - AZOTEA URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 6733.71 | Valor: S/ 6733.71 | Partida SUNARP: 14764977 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 272-274-276-278-280-282-284-286-288-290  D. N°24 - DEPOSITO - AZOTEA URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 11082.82 | Valor: S/ 11082.82 | Partida SUNARP: 14764978 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 272-274-276-278-280-282-284-286-288-290  D. N°25 - DEPOSITO - AZOTEA URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 6750.06 | Valor: S/ 6750.06 | Partida SUNARP: 14764979 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CAMILLE SAINT SAENZ NUM 272-274-276-278-280-282-284-286-288-290  D. N°26 - DEPOSITO - AZOTEA URB LAS MAGNOLIAS SAN BORJA - LIMA - LIMA | Autovalúo: S/ 9216.25 | Valor: S/ 9216.25 | Partida SUNARP: 14764980 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ U´ LOTE 01, 02 Y 03 URB LLAVINI PUNO - PUNO - PUNO | Autovalúo: S/ 40000 | Valor: S/ 40000 | Partida SUNARP: 11233536
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON RAMON CASTILLA 949 JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 304074 | Valor: S/ 304074 | Nota: MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ENRIQUE MEIGGS 247 DPTO 302 MIRAFLORES - LIMA | Autovalúo: S/ 208553.74 | Valor: S/ 208553.74
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ENRIQUE MEIGGS 247 DEPOSITO 03 MIRAFLORES - LIMA | Autovalúo: S/ 10268.25 | Valor: S/ 10268.25
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ENRIQUE MEIGGS 247 DPTO 302 ESTACIONAMIENTO 02 MIRAFLORES - LIMA | Autovalúo: S/ 27584.14 | Valor: S/ 27584.14
+- INMUEBLE (REGISTRO DE PREDIOS): CONJUNTO HABITACIONAL RAMON CASTILLA BLOCK J DPTO 401 SAN MIGUEL - LIMA - LIMA | Autovalúo: S/ 120000 | Valor: S/ 120000
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON JORGE CHAVEZ NUM 253, 255 Y 257 SUB LOTE 2 ZONA NINGUNA JULIACA - SAN ROMAM - PUNO | Autovalúo: S/ 555188 | Valor: S/ 555188 | Partida SUNARP: 05005102
+- INMUEBLE (REGISTRO DE PREDIOS): UBICACION RURAL CAPUJRA I AREA HA. 0.9242 PUNO - PUNO - PUNO | Autovalúo: S/ 656182 | Valor: S/ 656182 | Partida SUNARP: 11224707 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- INMUEBLE (REGISTRO DE PREDIOS): UBICACIÓN RURAL CAPUJRA II AREA HA. 02964 PUNO - PUNO - PUNO | Autovalúo: S/ 210444 | Valor: S/ 210444 | Partida SUNARP: 11224708 | Nota: EN PROCESO DE INDEPENDIZACIÓN DE MASA HEREDITARIA
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AER548  | Valor: S/ 20000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BDC560  | Valor: S/ 44000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 8322HZ  | Valor: S/ 10000
+
+## Titularidad en Empresas
+- Empresa: SOCIEDAD CIVIL POR LA CARRETERA TRANSOCEANICA Y EL DESARROLLO DE LA REGION PUNO | PARTICIPACIONES: 1
+
+
+
+## ORGANIZACIÓN: ALIANZA PARA EL PROGRESO (APP)
+============================================================
+
+========================================
+### Candidato: CESAR ACUÑA PERALTA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CESAR ACUÑA PERALTA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** ALIANZA PARA EL PROGRESO (APP)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 17903382
+
+## Datos Personales
+- Fecha de Nacimiento: 11/08/1952
+- Lugar de Nacimiento: CAJAMARCA, CHOTA, TACABAMBA
+- Domicilio: LA LIBERTAD, TRUJILLO, VICTOR LARCO HERRERA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2019 a 2025: ASESOR en UNIVERSIDAD CESAR VALLEJO
+- 2023 a 2025: GOBERNAGOR REGIONAL en GOBIERNO REGIONAL DE LA LIBERTAD
+- 1999 a 2019: PRESIDENTE DEL DIRECTORIO en UNIVERSIDAD CESAR VALLEJO
+- 2015 a 2015: GOBERNADOR REGIONAL en GOBIERNO REGIONAL DE LA LIBERTAD
+- 2007 a 2014: ALCALDE en MUNICIPALIDAD PROVINCIAL DE TRUJILLO
+
+## Educación Básica
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Trujillo | Grado: BACHILLER EN INGENIERIA QUIMICA | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Nacional de Trujillo | Grado: INGENIERO QUIMICO | Concluido: SÍ | Año de obtención: 1995
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad de Lima | Especialidad: MAESTRO EN ADMINISTRACION DE LA EDUCACION | Grado: MAGISTER | Año de obtención: 1997
+- Centro de Estudio: UNIVERSIDAD DE LOS ANDES | Especialidad: DIPLOMA DE MAGISTER EN DIRECCIÓN UNIVERSITARIA | Grado: MAGISTER | Año de obtención: 1998
+- Centro de Estudio: UNIVERSIDAD COMPLUTENSE DE MADRID | Especialidad: TÍTULO DE DOCTOR POR LA UNIVERSIDAD COMPLUTENSE DE MADRID | Grado: DOCTOR | Año de obtención: 2013
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: DIRECCIÓN EJECUTIVA NACIONAL (ALIANZA PARA EL PROGRESO (APP))
+- PARTIDARIO: 2023 a 0000: PRESIDENTE (ALIANZA PARA EL PROGRESO (APP))
+- ELECCIÓN: 2015 a 2018: GOBERNADOR(A) REGIONAL (ALIANZA PARA EL PROGRESO (APP))
+- ELECCIÓN: 2022 a 2026: GOBERNADOR(A) REGIONAL (ALIANZA PARA EL PROGRESO (APP))
+
+## Relación de Sentencias
+- CIVIL / OBLIGACIONES: Materia de la Demanda: FAMILIA / ALIMENTARIA | Fallo / Pena: RES Nº 11 - CONFIRMA la sentencia expedida mediante resolución VEINTIOCHO  de fecha 23 de noviembre de 2022, que declara: FUNDADA en parte la demanda de  alimentos y ORDENA que la parte demandada CESAR ACUÑA PERALTA preste en  forma mensual y adelantada.
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 153,401.00
+- Remuneración Bruta Privada: S/ 2,885,101.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 6,798,264.00
+- Total Ingresos: S/ 9,836,766.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LOS PINOS N° 152 MZ B 2 LOTE 5 URB SEMI RUSTICA CAMACHO LA MOLINA - LIMA - LIMA | Autovalúo: S/ 732381.51 | Valor: S/ 732381.51 | Partida SUNARP: 45067998
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA DE LA POLICIA NUM 631-643 ESQUINA AVENIDA GREGORIO ESCOBEDO   URB SAN FELIPE JESUS MARIA - LIMA - LIMA | Autovalúo: S/ 719300 | Valor: S/ 719300 | Partida SUNARP: 49000418
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE EL PALMAR MZ F NUM 154 LOTE 16 URB EL GOLF 1RA ETAPA TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 1798250 | Valor: S/ 1798250 | Partida SUNARP: 03104338
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MARTINEZ DE COMPAGÑON MZ O LOTE 006 URB SAN ANDRES - 3RA ETAPA  AREA: 1,003.47 M2 TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 1303900 | Valor: S/ 1303900 | Partida SUNARP: 03107556
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA DE LA POLICIA NUM 625   URB SAN FELIPE JESUS MARIA - LIMA - LIMA | Autovalúo: S/ 3416675 | Valor: S/ 3416675 | Partida SUNARP: 07064685
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE VICTOR GONZALES OLAECHEA NUM 277     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 27513225 | Valor: S/ 27513225 | Partida SUNARP: 07081686
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE LOS MOLLES NUM 153 Y 159   URB CASUARINAS ALTA SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 3861000 | Valor: S/ 3861000 | Partida SUNARP: 11140227
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON GREGORIO ESCOBEDO NUM 888  HABITACIÓN UNIFAMILIAR DE 2 PLANTAS Y AZOTEA   JESUS MARIA - LIMA - LIMA | Autovalúo: S/ 4315800 | Valor: S/ 4315800 | Partida SUNARP: 49085823
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA MIGUEL GRAU NUM 350 A OFIC 201 SEGUNDO PISO EDIF MIGUEL GRAU CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 175000 | Valor: S/ 175000 | Partida SUNARP: 11003568
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL SECTOR AYAQUE/PREDIO HUARRUACA COD.PRED. 7_7609290_33564 AREA Ha. 1.9668 U.C. 33564 TACABAMBA - CHOTA - CAJAMARCA | Autovalúo: S/ 65000 | Valor: S/ 65000 | Partida SUNARP: 02188026
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES):  CONACHE VALLE MOCHE     U.C. 1449 LAREDO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 302106 | Valor: S/ 302106 | Partida SUNARP: 04030339
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE MOCHE PREDIO SANTA CLARA     U.C. 1440 LAREDO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 302106 | Valor: S/ 302106 | Partida SUNARP: 04042261
+- INMUEBLE (REGISTRO DE PREDIOS): CHOTA-TACABAMBA- MZ A17 LOTE 10 - PUEBLO TRADICIONAL TACABAMBA | Autovalúo: S/ 25000 | Valor: S/ 25000 | Partida SUNARP: P36001682
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA PEZET, GENERAL JUAN ANTONIO NUM 989 ESTAC DOBLE N° 29 - SÓTANO 2 URB SANTA TERESITA SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 45642 | Valor: S/ 45642 | Partida SUNARP: 12416442
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA PEZET, GENERAL JUAN ANTONIO NUM 989 ESTAC DOBLE N° 30 - SÓTANO 2 URB SANTA TERESITA SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 45870 | Valor: S/ 45870 | Partida SUNARP: 12416443
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA PEZET, GENERAL JUAN ANTONIO NUM 989 DEPOSIT N° 8 - SEMISÓTANO 1 URB SANTA TERESITA SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 4077.3 | Valor: S/ 4077.3 | Partida SUNARP: 12416484
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA PEZET, GENERAL JUAN ANTONIO NUM 989 DEPOSIT N° 9 - SEMISÓTANO 1 URB SANTA TERESITA SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 4679.3 | Valor: S/ 4679.3 | Partida SUNARP: 12416487
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA PEZET, GENERAL JUAN ANTONIO NUM 991 DPTO N° 1602 - DÉCIMO SEXTO, DÉCIMO SÉPTIMO PISO Y AZOTEA URB SANTA TERESITA SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 783694.88 | Valor: S/ 783694.88 | Partida SUNARP: 12416544
+- INMUEBLE (REGISTRO DE PREDIOS): UBICACION RURAL PREDIO LOS TALLOS       MOCHE - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 2692591.65 | Valor: S/ 2692591.65 | Partida SUNARP: 11146410
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE OBISPO C. MARCELO CORNE NUM 289A - 289B - 289C   URB SAN ANDRES-  ANTES MZ. V LOTE 15 TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 453840.5 | Valor: S/ 453840.5 | Partida SUNARP: 11153523
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA BALNEARIO DE NAPLO EN LA ZONA DE LOBO VARADO       PUCUSANA - LIMA - LIMA | Autovalúo: S/ 1879612.5 | Valor: S/ 1879612.5 | Partida SUNARP: 13246768
+- INMUEBLE (REGISTRO DE PREDIOS): MZ L LOTE 20 URB SAN NICOLAS TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 164599.77 | Valor: S/ 164599.77 | Partida SUNARP: 03090431
+- INMUEBLE (REGISTRO DE PREDIOS): MZ L LOTE 21 URB SAN NICOLAS TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 44016.76 | Valor: S/ 44016.76 | Partida SUNARP: 03094216
+- INMUEBLE (URBANO): URBANIZACIONSOTODELA MORALEJA SITA EN ALCOBENDAS(MADRID)QUECONSTITUYEUN CONJUNTOSITUADOENELNUMERO1DECAMINODEL SOTO, DENOMINADOCOMUNIDADTIUNA SOTODELA MORALEJA. LECORRESPONDEELCHALET17DELA CALLECAMINODEL SOTO | Autovalúo: S/ 3054560.64 | Valor: S/ 3054560.64
+- INMUEBLE (URBANO): CALLE SIN NOMBRE NRO. - MZA. MD LOTE. 15 HUANCHACO TRUJILLO LA LIBERTAD PERU , PERU, LA LIBERTAD, TRUJILLO, HUANCHACO | Autovalúo: S/ 4554118.98 | Valor: S/ 4554118.98
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AAW014  | Valor: S/ 24000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T2P113  | Valor: S/ 2200
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ACH365  | Valor: S/ 16761.9
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ACH367  | Valor: S/ 17196.31
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ACH363  | Valor: S/ 32288.82
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: A3M447  | Valor: S/ 41430.51
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: A5A827  | Valor: S/ 16340.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C6K925  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T2L663  | Valor: S/ 43158
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D7V780  | Valor: S/ 89036.39
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8K717  | Valor: S/ 89036.39
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8Q851  | Valor: S/ 109601.47
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8R899  | Valor: S/ 89128.46
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8R900  | Valor: S/ 89128.46
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8T794  | Valor: S/ 109540.4
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8U920  | Valor: S/ 89128.46
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8U944  | Valor: S/ 89128.46
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D9U868  | Valor: S/ 109723.82
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D9Z798  | Valor: S/ 109601.54
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D9Z882  | Valor: S/ 109601.47
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D9Z905  | Valor: S/ 109570.97
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D9Z910  | Valor: S/ 89266.03
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D0B853  | Valor: S/ 109723.82
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D0B875  | Valor: S/ 109540.4
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D0B876  | Valor: S/ 88973.81
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D0B949  | Valor: S/ 109601.54
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D0C811  | Valor: S/ 88973.81
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D0E859  | Valor: S/ 109570.97
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0I825  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0I824  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0I826  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0I949  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J701  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J702  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J762  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J764  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J765  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J798  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J857  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J860  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J861  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J846  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J844  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J845  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J936  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J937  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0J938  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K762  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K766  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K770  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K772  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K774  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K844  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K846  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K883  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0K884  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0Q726  | Valor: S/ 120482.75
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0T845  | Valor: S/ 22000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F9A560  | Valor: S/ 359650
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T6K950  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 28788B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 32158B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 50078B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 51798B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 53088B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 53098B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 54088B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 54238B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 56968B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 59188B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 60378B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 60648B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 61228B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 61848B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 65078B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 68278B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 69548B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 70148B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 79528B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 81018B  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AFU922  | Valor: S/ 60421.2
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C8W960  | Valor: S/ 258948
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AFV840  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C8W965  | Valor: S/ 100702
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AFV845  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C8W966  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C8W967  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C8W968  | Valor: S/ 100702
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C8X950  | Valor: S/ 100702
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AFX818  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AHA728  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AHA729  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AHR828  | Valor: S/ 60421.12
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJA705  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJL924  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM707  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM708  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM709  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM783  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM785  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM786  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM804  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM818  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM802  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM793  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM799  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM828  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM845  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM846  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM847  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM881  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJM910  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ARH133  | Valor: S/ 160000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AVD543  | Valor: S/ 96000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AYL423  | Valor: S/ 143860
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BDT031  | Valor: S/ 420071.2
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 2502FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 2539FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 2663FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 2878FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 3172FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 3190FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 3235FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 3509FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 4005FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 4641FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 4642FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 7480FB  | Valor: S/ 10000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T7I174  | Valor: S/ 211142
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CLH508  | Valor: S/ 996300
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CMG518  | Valor: S/ 526857.5
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T7X417  | Valor: S/ 199851.5
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TEZ921  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TEZ931  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TEZ933  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TEZ935  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TEZ943  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TEZ948  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TFA809  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TFA810  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TFA812  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TFA814  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TFA815  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TFA898  | Valor: S/ 145946.6
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CTW024  | Valor: S/ 1088255
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY800  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY801  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY811  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY820  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY823  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY853  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY899  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFY942  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFZ720  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFZ728  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CFZ730  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CHB711  | Valor: S/ 140533.8
+- MUEBLE (REGISTRO DE PROPIEDAD VEHÍCULAR): Placa: D9T897 | Valor: S/ 89266.03
+
+## Titularidad en Empresas
+- Empresa: UNIVERSIDAD CESAR VALLEJO SAC | ACCIONES: 5135358 | Valor: S/ 100
+- Empresa: CESAR VALLEJO FUTBOL CLUB SAC | ACCIONES: 1000 | Valor: S/ 100
+- Empresa: HOLDING INVESTIMEN CAPITAL SAC | ACCIONES: 8000 | Valor: S/ 1
+- Empresa: EL GRAN CESAR EIRL | ACCIONES: 100 | Valor: S/ 100000
+
+## Información Adicional
+**RENUNCIAS EFECTUADAS A OTROS PARTIDOS:** ALIANZA PARA EL PROGRESO (APP) DEL PERÚ - 2016
+AFILIACIÓN CANCELADA
+Comité Directivo - Presidente -Desde el 10/12/2015 al 16/08/2016
+FUENTE: ROP
+**RENUNCIAS EFECTUADAS A OTROS PARTIDOS:** ALIANZA POR EL GRAN CAMBIO - 2010
+AFILIACIÓN CANCELADA
+Miembro del Plenario Electoral Nacional -Desde el 21/12/2010 al 04/08/2011
+Vocal del Comité Directivo -Desde el 21/12/2010 al 04/08/2011
+FUENTE: ROP
+**RENUNCIAS EFECTUADAS A OTROS PARTIDOS:** ALIANZA PARA EL PROGRESO (APP) - 2007
+AFILIACIÓN CANCELADA
+Fundador -Desde el 18/08/2004 al 12/04/2007
+Presidente Fundador -Desde el 18/08/2004 al 12/04/2007
+Representante Legal -Desde el 18/08/2004 al 12/04/2007
+FUENTE: ROP
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** SE PERCIBE POR MARCAS, UN NETO MENSUAL DE S/150,000 (S/50,000.00 C/U) POR LAS MARCAS; CIS: CENTRO DE INFORMÁTICA Y SISTEMAS, ESCUELA DE LIDERES Y CASEM: CASA DEL EMPRENDIMIENTO
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** Percibo dividendos de la UCV por ser accionista, respecto del año 2024 y 2025:
+Dividendos 2024
+Dividendos Pagados: 40,343,028 - Retención impuestos:2,017,152 /
+Dividendos 2025-11 (A NOVIEMBRE)
+Dividendos Pagados - 73,888,214 / Retención impuestos -   3,694,411
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** EMPRESA DE RADIO Y TELEVISIÓN PARA LA INTEGRACIÓN REGIONAL SAC - ERTIRSA, EXTINCIÓN DE LA SOCIEDAD POR PROLONGADA INACTIVIDAD DE OFICIO (2022). PESQUEDA NEPTUNO SA: EXTINCIÓN DE LA SOCIEDAD POR PROLONGADAINACTIVIDAD DE OFICIO, SE CANCELA INSCRIPCIÓN Y QUEDA CERRADA LA PARTIDA (2022). CADENA DE RADIO Y TELEVISIÓN PARA LA INTEGRACIÓN NACIONAL SAC, EXTINCIÓN DE LA SOCIEDAD POR PROLONGADA INACTIVIDAD DE OFICIO (2022). EDITORA EL HERALDO SAC: EXTINCIÓN DE LA SOCIEDAD POR PROLONGADA INACTIVIDAD (2022)
+**INFORMACIÓN ADICIONAL:** QUE MEDIANTE EXPEDIENTE N° 216883-2017, EN MATERIA DE VIOLENCIA FAMILIAR, SEGÚN RESOLUCIÓN N° 5, EN LA QUE 
+SE DICTA MEDIDAS DE PROTECCIÓN A FAVOR DEL MENOR J.A.G.
+**INFORMACIÓN ADICIONAL:** PRESIDENTE DEL CLUB CULTURAL SOCIAL SPORT VALLEJO, ASOCIACION INSCRITA EN LA PARTIDA 11017031. 
+PRESIDENTE DE LA FUNDACION CESAR ACUÑA PERALTA INSCRITA EN LA PARTIDA 13880456. 
+PRESIDENTE DE LA ASOCIACION CIVIL PRO NORTE PROMOTORA DE LA ESCUELA INTERNACIONAL DE POST GRADO DE TRUJILLO INSCRITA EN LA PARTIDA 03146007. 
+FUE PARTE DEL CONSEJO DIRECTIVO DEL CLUB CULTURAL SOCIAL Y DEPORTIVO UNIVERSIDAD CESAR VALLEJO INCRITA EN LA PARTIDA 03145813.
+**INFORMACIÓN ADICIONAL:** EL DECLARANTE FORMA PARTE PRESIDE LASOCIACION ALIANZA PARA EL PROGRESO (APP) APP, INSCRITA EN LA PARTIDA 11020679. 
+EL DECLARANTE ES EL PRESIDENTE DE LA FUNDACION DE CENTROS DE EDUCACION INICIAL CLEMENTINA PERALTA DE ACUÑA, INSCRITA EN LA PARTIDA 11245226. DESIGNADO COMO REPRESENTANTE LEGAL DE LA EMPRESA CONOCIMIENTO SAC (SUCURSAL PIURA), INSCRITA EN LA PARTIDA 05013678.
+**INFORMACIÓN ADICIONAL:** SE CONSTUYO UCV INTERNACIONAL SL MADRID CON CAPITAL SOCIAL DE 3 MIL EUROS (3000 PARTICIPACIONES)
+**INFORMACIÓN ADICIONAL:** DECLARO QUE SOBRE EL LOTE DE TERRENO CON UN AREA 64,794 M2, UBICADO EN EL SECTOR EL MILAGRO, COMUNIDAD CAMPESINA HUANCHACO, POR EL CUAL OSTENTABA UN CERTIFICADO DE POSESIÓN DE FECHA 02.07.2018 EXPEDIDO POR LO REPRESENTANTES DE LA COMUNIDAD CAMPESINA DE HUANCHACO, FUE TRANSFERIDO EL PASADO 04 DE ENERO DEL 2023, A FAVOR DE LA UCV.
+
+
+========================================
+### Candidato: JESSICA MILAGROS TUMI RIVAS (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JESSICA MILAGROS TUMI RIVAS
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** ALIANZA PARA EL PROGRESO (APP)
+**Región/Distrito Electoral:** LIMA
+**Número:** 2
+**DNI:** 41357841
+
+## Datos Personales
+- Fecha de Nacimiento: 19/01/1982
+- Lugar de Nacimiento: PUNO, PUNO, PUNO
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: DIRECTORA EJECUTIVA en PROGRAMA DE EMPLEO TEMPORAL "LLAMKASUN PERU"
+- 2023 a 2023: GERENTE DE DESARROLLO HUMANO en MUNICIPALIDAD DISTRITAL DE PACHACAMAC
+- 2023 a 2023: ASESORA DE VICERRECTORADO DE BIENESTAR Y RESPONSABILIDAD SOCIAL SOCIAL UNIVERSITARIA en UNIVERSIDAD CESAR VALLEJO
+- 2021 a 2022: ASESOR en CONGRESO DE LA REPUBLICA
+- 2020 a 2021: ASESOR en CONGRESO DE LA REPUBLICA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional del Altiplano | Grado: LICENCIADA EN SOCIOLOGIA | Concluido: SÍ | Año de obtención: 2006
+- Universidad: Universidad Nacional del Altiplano | Grado: BACHILLER EN SOCIOLOGIA | Concluido: SÍ | Año de obtención: 2005
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional del Altiplano | Especialidad: MAGISTER SCIENTIAE EN GESTION DE PROGRAMAS SOCIALES | Grado: MAGISTER | Año de obtención: 2010
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 1,232.00
+- Renta Individual Pública: S/ 198,001.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 199,233.00
+
+
+========================================
+### Candidato: ALEJANDRO SOTO REYES (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ALEJANDRO SOTO REYES
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** ALIANZA PARA EL PROGRESO (APP)
+**Región/Distrito Electoral:** CUSCO
+**Número:** 3
+**DNI:** 23901989
+
+## Datos Personales
+- Fecha de Nacimiento: 24/05/1960
+- Lugar de Nacimiento: CUSCO, CUSCO, SANTIAGO
+- Domicilio: CUSCO, CUSCO, SAN JERONIMO
+- Distrito Electoral: CUSCO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: CONGRESISTA en CONGRESO DE LA REPUBLICA
+- 2010 a 2020: ABOGADO en ESTUDIO JURIDICO SOTO & REYES
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Andina del Cusco | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Andina del Cusco | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional de San Antonio Abad del Cusco | Especialidad: DOCTOR EN DERECHO | Grado: DOCTOR | Año de obtención: 2018
+- Centro de Estudio: Universidad Nacional de San Antonio Abad del Cusco | Especialidad: MAESTRO EN DERECHO | Grado: MAGISTER | Año de obtención: 2017
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2007 a 2010: REGIDOR(A) PROVINCIAL (MOVIMIENTO POLITICO INDEPENDIENTE CUSCO EN ACCION)
+- ELECCIÓN: 2021 a 2025: CONGRESISTA (ALIANZA PARA EL PROGRESO (APP))
+
+## Relación de Sentencias
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: 1 AÑO | Tipo: RESERVA DE FALLO | Cumplimiento: 
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: 1 AÑO | Tipo: RESERVA DE FALLO | Cumplimiento: 
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: 1 AÑO | Tipo: RESERVA DE FALLO | Cumplimiento: 
+- CIVIL / OBLIGACIONES: Materia de la Demanda: CONTRACTUAL | Fallo / Pena: FUNDADA LA DEMANDA SOBRE INDEMNIZACION POR DAÑOS Y PERJUICIOS
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 410,850.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 410,850.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES):       CENT.COMERCIAL AYARMACA PUMAMARCA SAN SEBASTIAN - CUSCO - CUSCO | Autovalúo: S/ 102360 | Valor: S/ 102360 | Partida SUNARP: 02026496
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ B-4 Y B-5 SUB LOTE 30 URB INGENIEROS LARAPA GRANDE SAN JERONIMO - CUSCO - CUSCO | Autovalúo: S/ 90413.43 | Valor: S/ 90413.43 | Partida SUNARP: 11008891
+- INMUEBLE (REGISTRO DE PREDIOS): URUBAMBA-YUCAY- MZ M2 LOTE 10 - CENTRO POBLADO YUCAY | Autovalúo: S/ 30000 | Valor: S/ 30000 | Partida SUNARP: P31014748
+- INMUEBLE (PREDIO-OFICINA): calle Maruri 228, CUSCO INT407 | Autovalúo: S/ 54000 | Valor: S/ 54000 | Nota: BIEN NO INSCRITO
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BYG251  | Valor: S/ 190000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CRV121  | Valor: S/ 142031.75
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** PROCESO EN TRÁMITE - MATERIA: REPARACIÓN CIVIL - 1° JUZGADO UNIPERSONAL - EXP. N° 4793-2018
+
+## Anotaciones Marginales
+- 
+
+
+
+## ORGANIZACIÓN: AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL (AVANZA PAIS)
+============================================================
+
+========================================
+### Candidato: JOSE DANIEL WILLIAMS ZAPATA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JOSE DANIEL WILLIAMS ZAPATA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL (AVANZA PAIS)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 43287528
+
+## Datos Personales
+- Fecha de Nacimiento: 09/11/1951
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SAN BORJA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: CONGRESISTA en CONGRESO DE LA REPUBLICA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Escuela Militar de Chorrillos “Coronel Francisco Bolognesi” | Grado: BACHILLER EN CIENCIAS MILITARES | Concluido: SÍ | Año de obtención: 2009
+- Universidad: Escuela Militar de Chorrillos “Coronel Francisco Bolognesi” | Grado: LICENCIADO EN CIENCIAS MILITARES | Concluido: SÍ | Año de obtención: 2009
+
+## Estudios de Posgrado
+- Centro de Estudio: Centro de Altos Estudios Nacionales - CAEN | Especialidad: MAGISTER EN DESARROLLO Y DEFENSA NACIONAL | Grado: MAGISTER | Año de obtención: 2011
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: DOCTORADO GOBIERNO Y POLÍTICA PÚBLICA
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2021 a 2025: CONGRESISTA (AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL (AVANZA PAIS))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 187,200.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 164,400.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 351,600.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JUAN PABLO FERNANDINI N°1324-1326 AVENIDA GENERAL BORGOÑO NUM 11     PUEBLO LIBRE - LIMA - LIMA | Autovalúo: S/ 27968.17 | Valor: S/ 27968.17 | Partida SUNARP: 07033915 | Nota: Co-Propiedad (25%)
+- INMUEBLE (REGISTRO DE PREDIOS): CHUCUITO-POMATA- MZ F LOTE 16    CENTRO POBL. POMATA BARRIO PEÑA -  | Autovalúo: S/ 75000 | Valor: S/ 75000 | Partida SUNARP: P47014702 | Nota: Co-Propiedad (25%)
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CDR423  | Valor: S/ 9000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BBP467  | Valor: S/ 7000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BNQ464  | Valor: S/ 30000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D5V559  | Valor: S/ 8750
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: FERNAN ROMANO ALTUVE-FEBRES LORES (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: FERNAN ROMANO ALTUVE-FEBRES LORES
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL (AVANZA PAIS)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 08274679
+
+## Datos Personales
+- Fecha de Nacimiento: 31/08/1968
+- Lugar de Nacimiento: LIMA, LIMA, MIRAFLORES
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2013 a 2025: Abogado en Ontier Perú S.A.C.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de Lima | Grado: BACHILLER EN DERECHO Y CIENCIAS POLITICAS | Concluido: SÍ | Año de obtención: 1993
+- Universidad: Universidad de Lima | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 1993
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional Mayor de San Marcos | Especialidad: MAGISTER EN FILOSOFIA CON MENCION EN HISTORIA DE LA FILOSOFIA | Grado: MAGISTER | Año de obtención: 2022
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2000 a 2001: CONGRESISTA (ALIANZA ELECTORAL PERU 2000)
+- ELECCIÓN: 2011 a 2014: REGIDOR(A) PROVINCIAL (CAMBIO RADICAL)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2010 - CAMBIO RADICAL
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 466,369.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 376,640.00
+- Total Ingresos: S/ 843,009.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA LOS LAURELES MZ 295     SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 36165.21 | Valor: S/ 72330.41 | Partida SUNARP: 41392851
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JAVIER PRADO NUM 1480 DPTO 11   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 263392.6 | Valor: S/ 263392.6 | Partida SUNARP: 41422076
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MONTERREY NUM 345 ESTAC N° 4 - TERCER SOTANO URB CHACARILLA DEL ESTANQUE SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 58184.89 | Valor: S/ 58184.89 | Partida SUNARP: 12385731
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MONTERREY NUM 345 ESTAC N° 5 - TERCER SOTANO URB CHACARILLA DEL ESTANQUE SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 54407.95 | Valor: S/ 54407.95 | Partida SUNARP: 12385732
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MONTERREY NUM 341 OFIC N° 503 - QUINTO PISO URB CHACARILLA DEL ESTANQUE SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 134630.33 | Valor: S/ 134630.33 | Partida SUNARP: 12385815
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MONTERREY NUM 341 OFIC N° 504 - QUINTO PISO URB CHACARILLA DEL ESTANQUE SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 134630.33 | Valor: S/ 134630.33 | Partida SUNARP: 12385816
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE CAVERO, JUAN C. NUM 348 ESTAC N° 34 - SÓTANO 2 URB SAN ISIDRO SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 22964.44 | Valor: S/ 22964.44 | Partida SUNARP: 12513001
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CAMINO REAL NUM 791 DPTO N° 202 - SEGUNDO PISO URB SAN ISIDRO SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 119650.36 | Valor: S/ 119650.36 | Partida SUNARP: 12513078
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 419 - SÓTANO 10 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 17151.79 | Valor: S/ 17151.79 | Partida SUNARP: 13467101
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC DOBLE 382 - SÓTANO 9 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 26008.14 | Valor: S/ 52016.28 | Partida SUNARP: 13467211
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 334 - SÓTANO 8 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 11828.35 | Valor: S/ 23656.7 | Partida SUNARP: 13467318
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC DOBLE 335 - SÓTANO 8 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 52016.28 | Valor: S/ 52016.28 | Partida SUNARP: 13467319
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 287 - SÓTANO 7 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 23656.7 | Valor: S/ 23656.7 | Partida SUNARP: 13467445
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 INTE CLOSET 28 - SÓTANO 7 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 21638.25 | Valor: S/ 21638.25 | Partida SUNARP: 13467508
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC DOBLE 241 - SÓTANO 6 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 26489.22 | Valor: S/ 52978.45 | Partida SUNARP: 13467537
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 184 - SÓTANO 5 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 17151.69 | Valor: S/ 34303.59 | Partida SUNARP: 13467595
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 193 - SÓTANO 5 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 23656.7 | Valor: S/ 23656.7 | Partida SUNARP: 13467605
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 DEPOSIT 42 - SÓTANO 5 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 58118.69 | Valor: S/ 58118.69 | Partida SUNARP: 13467633
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 98 - SÓTANO 3 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 11828.35 | Valor: S/ 23656.7 | Partida SUNARP: 13467738
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 99 - SÓTANO 3 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 23656.7 | Valor: S/ 23656.7 | Partida SUNARP: 13467739
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC 50 - SÓTANO 2 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 11828.35 | Valor: S/ 23656.7 | Partida SUNARP: 13467803
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 152 ESTAC DOBLE 65 - SÓTANO 2 URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 47043.64 | Valor: S/ 47043.64 | Partida SUNARP: 13467822
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 154 OFIC 202 - SEGUNDO PISO URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 426948.14 | Valor: S/ 426948.14 | Partida SUNARP: 13467899
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CIRCUNVALACION DEL CLUB GOLF LOS INCAS NUM 154 OFIC 204 - SEGUNDO PISO URB LOTIZACION CLUB GOLF LOS INCAS SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 398038.09 | Valor: S/ 796076.19 | Partida SUNARP: 13467901
+- INMUEBLE (REGISTRO DE PREDIOS): AV. JAVIER PRADO N° 1480 DEPARTAMENTO 11, SAN ISIDRO | Autovalúo: S/ 222746.1 | Valor: S/ 222746.1 | Partida SUNARP: 41395567
+- INMUEBLE (REGISTRO DE PREDIOS): LOS LAURELES N° 201 ESTACIONAMIENTO N° 6 SAN ISIDRO | Autovalúo: S/ 31716.17 | Valor: S/ 63432.33 | Partida SUNARP: 41395508
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F9W097  | Valor: S/ 23599.1
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: B7J387  | Valor: S/ 15822.87
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C6O511  | Valor: S/ 25200
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BVX494  | Valor: S/ 117995.5
+
+## Titularidad en Empresas
+- Empresa: Volcan Compañía Minera S.A.A. | ACCIONES: 10000 | Valor: S/ 4549.44
+- Empresa: ONTIER HOLDINGS LIMITED | ACCIONES: 3254 | Valor: S/ 14659.45
+- Empresa: INVERSIONES PORTUARIAS CHANCAY S.A.A. | ACCIONES: 10000 | Valor: S/ 14673.57
+- Empresa: SLG LATAM S.A.C. | ACCIONES: 250 | Valor: S/ 250
+
+
+========================================
+### Candidato: ADRIANA JOSEFINA TUDELA GUTIERREZ (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ADRIANA JOSEFINA TUDELA GUTIERREZ
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL (AVANZA PAIS)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 45591954
+
+## Datos Personales
+- Fecha de Nacimiento: 20/08/1988
+- Lugar de Nacimiento: NAVARRA, , 
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: Congresista en Congreso de la República
+- 2022 a 2024: Docente en Universidad de Lima
+- 2019 a 2020: Asesora - Presidencia del Congreso de la República en Congreso de la República
+- 2019 a 2019: Asesora - Bancada Acción Republicana en Congreso de la República
+- 2018 a 2019: Asesora - Despacho de Congresista Pedro Olaechea en Congreso de la República
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de Lima | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2013
+- Universidad: Universidad de Lima | Grado: Abogado | Concluido: SÍ | Año de obtención: 2015
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSITY OF CHICAGO | Especialidad: GRADO DE MAESTRO EN DERECHO (GRADO DE MAESTRO)  | Grado: MAGISTER | Año de obtención: 2020
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: Programa de Especialización en Compliance y Buenas  Prácticas Corporativas
+- Centro de Estudio:  | Especialidad: Global Leadership and Public Policy for the 21st Century
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2021 a 2025: CONGRESISTA (AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL (AVANZA PAIS))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 426,122.93
+- Remuneración Bruta Privada: S/ 5,677.79
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 110,888.80
+- Total Ingresos: S/ 542,689.52
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE LOS ANDES NUM 175 181     SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 120797.11 | Valor: S/ 120797.11 | Partida SUNARP: 47031133 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE BONILLA NUM 136 AL 148.     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 15410.89 | Valor: S/ 15410.89 | Partida SUNARP: 49009644 | Nota: Tengo el 5.11% de las propiedades.
+No hay una tasación de las propiedades.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA MANUEL BONILLA NUM 130     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 7414.55 | Valor: S/ 7414.55 | Partida SUNARP: 49009904 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL BONILLA NUM 132  CON FRENTE   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 2377.43 | Valor: S/ 2377.43 | Partida SUNARP: 49009905 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL BONILLA NUM 152-154     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 70233.89 | Valor: S/ 70233.89 | Partida SUNARP: 07031495 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL BONILLA NUM 130 DPTO 1   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 6559.45 | Valor: S/ 6559.45 | Partida SUNARP: 49018366 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL BONILLA NUM 128 DPTO 4   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 6738.77 | Valor: S/ 6738.77 | Partida SUNARP: 49018367 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE VICTOR MAURTUA NUM 555-575-585. DPTO DE BAJOS N° 555/75.   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 9302.15 | Valor: S/ 9302.15 | Partida SUNARP: 41532440 | Nota: Tengo el 5.55% de la propiedad. 
+El valor de autovalúo corresponde a mi porcentaje de toda la propiedad, incluyendo departamentos de abajo, segundo piso y azotea. El autovalúo no existe por separado. 
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS):     AZOTEA SIN CONSTRUÍR.   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 9302.15 | Valor: S/ 9302.15 | Partida SUNARP: 41532459 | Nota: Tengo el 5.55% de la propiedad. 
+El valor de autovalúo corresponde a mi porcentaje de toda la propiedad, incluyendo departamentos de abajo, segundo piso y azotea. El autovalúo no existe por separado. 
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE VICTOR MAURTUA NUM 555-575-585. DPTO 2° PISO N° 201.   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 9302.15 | Valor: S/ 9302.15 | Partida SUNARP: 41532467 | Nota: Tengo el 5.55% de la propiedad. El valor de autovalúo corresponde a mi porcentaje de toda la propiedad, incluyendo departamentos de abajo, segundo piso y azotea. El autovalúo no existe por separado. No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL BONILLA NUM 128 DPTO 2, SEGUNDO PISO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 6416.25 | Valor: S/ 6416.25 | Partida SUNARP: 07074397 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL BONILLA NUM 128 DPTO 3, TERCER PISO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 7116.26 | Valor: S/ 7116.26 | Partida SUNARP: 07074399 | Nota: Tengo el 11.11% de la propiedad.
+No hay una tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL BONILLA NUM 128 DPTO 5   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 18296.62 | Valor: S/ 18296.62 | Partida SUNARP: 07074400 | Nota: Tengo el 11.11% de la propiedad.
+No hay tasación del inmueble.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA EL ROSARIO ESQ. CALLE LOS ANDES     URB EL ROSARIO SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 185446.24 | Valor: S/ 185446.24 | Partida SUNARP: 11066472 | Nota: Tengo el 11.11% de la propiedad.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ANGAMOS OESTE NUM 1559 ESTAC 31 SEGUNDO SOTANO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 14834.62 | Valor: S/ 40440 | Partida SUNARP: 11191234
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ANGAMOS OESTE NUM 1559 ESTAC 32  SEGUNDO SOTANO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 20771.22 | Valor: S/ 40440 | Partida SUNARP: 11191235
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ANGAMOS OESTE NUM 1559 DEPOSIT 10  PRIMER SOTANO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 4802.31 | Valor: S/ 16850 | Partida SUNARP: 11191249
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ANGAMOS OESTE NUM 1551 DPTO 101   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 173758.94 | Valor: S/ 1014370 | Partida SUNARP: 11191254
+
+## Titularidad en Empresas
+- Empresa: Inversiones Prediales S.A. | PARTICIPACIONES: 23820 | Valor: S/ 1
+- Empresa: Inversiones Cumbres Altas S.C.R.L. | PARTICIPACIONES: 2624 | Valor: S/ 1
+- Empresa: Grupo Altavoz S.A.C. | ACCIONES: 45568 | Valor: S/ 1
+
+
+
+## ORGANIZACIÓN: FE EN EL PERU (FEP)
+============================================================
+
+========================================
+### Candidato: ALVARO GONZALO PAZ DE LA BARRA FREIGEIRO (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ALVARO GONZALO PAZ DE LA BARRA FREIGEIRO
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FE EN EL PERU (FEP)
+**Región/Distrito Electoral:** LIMA
+**Número:** 1
+**DNI:** 41904418
+
+## Datos Personales
+- Fecha de Nacimiento: 26/07/1983
+- Lugar de Nacimiento: LIMA, LIMA, MIRAFLORES
+- Domicilio: LIMA, LIMA, LA MOLINA
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2023: Gerente Municipal en Municipalidad Distrital Rimac
+- 2019 a 2022: Alcalde en Municipalidad Distrital La Molina
+- 2019 a 2022: Presidente en Asociacion de Municpalidades del Perú - AMPE
+- 2015 a 2018: Gerente General en PBF Abogados SAC
+- 2012 a 2018: Socio Fundador en PAZ DE LA BARRA ABOGADOS SAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2007
+- Universidad: Universidad de San Martín de Porres | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2008
+
+## Estudios de Posgrado
+- Centro de Estudio: EUCIM BUSINESS SCHOOL | Especialidad: Magister en Gestión Pública | Grado: MAGISTER | Año de obtención: 2023
+- Centro de Estudio: Universidad Nacional Mayor de San Marcos | Especialidad: Maestria en Derecho Constitucional y Derechos Humanos | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 0000: FUNDADOR (FE EN EL PERU (FEP))
+- PARTIDARIO: 2021 a 0000: PRESIDENTE (FE EN EL PERU (FEP))
+- ELECCIÓN: 2019 a 2022: ALCALDE(SA) DISTRITAL (ACCION POPULAR)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 48,370.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 293,095.00
+- Total Ingresos: S/ 341,465.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):       FUNDO SAN LORENZO SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 10125000 | Partida SUNARP: 44915588 | Nota: Anticipo
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE BOLIVAR NUM 470 ESTAC IONAMIENTO N° 31   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 40762.63 | Valor: S/ 167500 | Partida SUNARP: 41441224 | Nota: Anticipo
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE BOLIVAR N° 470   ESTAC 23   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 18592.32 | Valor: S/ 101000 | Partida SUNARP: 41446226 | Nota: Anticipo
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE BOLIVAR NUM 472 OFIC 1002   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 86514.78 | Valor: S/ 536000 | Partida SUNARP: 41510196 | Nota: Anticipo
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE BOLIVAR NUM 472 OFIC 1004   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 92667.51 | Valor: S/ 909900 | Partida SUNARP: 41510226 | Nota: Anticipo
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE GRIMALDO DEL SOLAR NUM 226 ESTAC N° 9 - PRIMER PISO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 17484.28 | Valor: S/ 101000 | Partida SUNARP: 12306119 | Nota: Sucesión Intestada
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE GRIMALDO DEL SOLAR NUM 226 ESTAC N° 11 - PRIMER PISO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 18421.32 | Valor: S/ 101000 | Partida SUNARP: 12306121 | Nota: Sucesión Intestada
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE GRIMALDO DEL SOLAR NUM 228 DPTO N° 1002 - DÉCIMO PISO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 135037.56 | Valor: S/ 943600 | Partida SUNARP: 12306156 | Nota: Sucesión Intestada
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE SCHELL NUM 470 ESTAC N° 66 - SEGUNDO SOTANO URB DEL LEURO MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 23433.98 | Valor: S/ 101000 | Partida SUNARP: 13131823 | Nota: Anticipo
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ALCANFORES NUM 427 DPTO DUPLEX N° B-204 - SEGUNDO PISO URB DEL LEURO MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 109716.07 | Valor: S/ 674000 | Partida SUNARP: 13131926 | Nota: Anticipo
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 01   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.01 | Partida SUNARP: 11371822 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 02   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.01 | Partida SUNARP: 11371823 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 03   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.01 | Partida SUNARP: 11371824 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 04   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.11 | Partida SUNARP: 11371825 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 05   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.01 | Partida SUNARP: 11371826 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 06   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.1 | Partida SUNARP: 11371827 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 07   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.01 | Partida SUNARP: 11371828 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DE LAS FLORES S/N   SUB LOTE 08   HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 0.01 | Valor: S/ 0.1 | Partida SUNARP: 11371829 | Nota: Porcentaje 0.6275% del lote matriz
+copropietario de 400m2. conformado por los porcentajes de ocho lotes de terreno de la misma lotización.
+- INMUEBLE (Inmueble): Mza. 36 Av. D Lote 8 Parcelación III etapa Segunda fase | Autovalúo: S/ 300430.42 | Valor: S/ 2864500 | Nota: En regularización
+- INMUEBLE (Inmueble): Av. D Parcelación III Etapa Segunda Fase | Autovalúo: S/ 118522.08 | Valor: S/ 1685000 | Nota: En regularización
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C1D076  | Valor: S/ 60000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C6F200  | Valor: S/ 80000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AUI606  | Valor: S/ 76000
+
+## Titularidad en Empresas
+- Empresa: PBF ABOGADOS SAC | ACCIONES: 24000 | Valor: S/ 24000
+- Empresa: Paz de la Barra Abogados SAC | ACCIONES: 999 | Valor: S/ 999.99
+- Empresa: PBF Obras SAC | ACCIONES: 24000 | Valor: S/ 24000
+- Empresa: Palacios y Paz de la Barra | ACCIONES: 40 | Valor: S/ 4000
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** 1. 20 pinturas Esc. cusqueña con recuadros tallados y pandeoro(S/.405,000)
+2. 04 retratos al oleo pintor César Yauri(S/.70,000)
+3. Pintura de Leopoldo Paz Moreno(S/50,500)
+4. Pintura de Settembrini(S/.25,000)
+5. Espejo hindú 2.20m (S/.14,000)
+6. Jarrón chino 1.50m (S/.17,000)
+7. Escultura en piedra de alabastro 1.80m (S/.23,500)
+8. Vitrola Sonora 1915(S/.32,000)
+9. Reloj Rolex Submarine(S/.50,000) Rolex Date Just(S/.40,000) Cartier Santos(S/.32,000) Panamera Luminor(S/. 26,000)
+
+
+========================================
+### Candidato: YESSIKA ROXSANA ARTEAGA NARVAEZ (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: YESSIKA ROXSANA ARTEAGA NARVAEZ
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FE EN EL PERU (FEP)
+**Región/Distrito Electoral:** ANCASH
+**Número:** 2
+**DNI:** 40713950
+
+## Datos Personales
+- Fecha de Nacimiento: 05/10/1980
+- Lugar de Nacimiento: ANCASH, SANTA, CHIMBOTE
+- Domicilio: ANCASH, SANTA, CHIMBOTE
+- Distrito Electoral: ANCASH
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2007 a 2025: ABOGADA en INDEPENDIENTE ABOGADA ASESORA Y LITIGANTE
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Privada San Pedro | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2004
+- Universidad: Universidad Privada San Pedro | Grado: ABOGADA | Concluido: SÍ | Año de obtención: 2005
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 2025: SECRETARIA COMITE EJECUTIVO PROVINCIA DEL SANTA (PARTIDO POLÍTICO FE EN EL PERU (FEP))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2015 - PARTIDO POPULAR CRISTIANO - PPC
+
+## Relación de Sentencias
+- CIVIL / OBLIGACIONES: Materia de la Demanda: VIOLENCIA FAMILIAR | Fallo / Pena: ARCHIVO DEFINITIVO
+- CIVIL / OBLIGACIONES: Materia de la Demanda: CONTRACTUAL | Fallo / Pena: ARCHIVO DEFINITIVO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 5,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 33,806.00
+- Total Ingresos: S/ 38,806.00
+
+## Titularidad en Empresas
+- Empresa: ARTEAGA & ABOGADOS PERU SAC | ACCIONES: 8000 | Valor: S/ 1
+
+
+========================================
+### Candidato: SHELLAH BELEN PALACIOS RODRIGUEZ (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: SHELLAH BELEN PALACIOS RODRIGUEZ
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FE EN EL PERU (FEP)
+**Región/Distrito Electoral:** LIMA
+**Número:** 3
+**DNI:** 41298823
+
+## Datos Personales
+- Fecha de Nacimiento: 21/12/1981
+- Lugar de Nacimiento: LIMA, HUAURA, HUACHO
+- Domicilio: LIMA, HUAURA, HUACHO
+- Distrito Electoral: LIMA PROVINCIAS
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2009 a 2025: GERENTE GENERAL en CONSULTORA M&G SAC
+- 2025 a 2025: ABOGADO en PALACIOS & PAZ DE LA BARRA ABOGADOS
+- 2025 a 2025: GERENTE GENERAL en AGUA SEV
+- 2015 a 2025: DIRECTIVO en ASOCIACION CIVIL MAGLAF
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional José Faustino Sánchez Carrión | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2016
+- Universidad: Universidad Nacional José Faustino Sánchez Carrión | Grado: BACHILLER EN DERECHO Y CIENCIAS POLITICAS | Concluido: SÍ | Año de obtención: 2014
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional José Faustino Sánchez Carrión | Especialidad: ESTUDIOS DE MAESTRIA EN DERECHO ADMINISTRATVO Y CONSTITUCIONAL | Grado:  | Año de obtención: 
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 135,533.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 51,000.00
+- Total Ingresos: S/ 186,533.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (TERRENO): SECTOR PNA. NORTE COSTADO ASOC DE VIVIENDA SEÑOR DE MURUGUAY (REF. ANTES DEL PEAJE) - SANTA MARIA | Autovalúo: S/ 35000 | Valor: S/ 300000
+- INMUEBLE (CASA): URB. LAS GARDENIAS AMPLIACION Ñ4 - HUACHO | Autovalúo: S/ 70000 | Valor: S/ 150000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C3S227  | Valor: S/ 18000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CMA688  | Valor: S/ 70000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F6C240 | Valor: S/ 70000
+
+## Titularidad en Empresas
+- Empresa: CONSULTORA M&G SAC / RUC: 20542037483 | ACCIONES: 51 | Valor: S/ 50000
+- Empresa: PALACIOS & PAZ DE LA BARRA ABOGADOS / RUC: 10412988235 | ACCIONES: 60 | Valor: S/ 6000
+- Empresa: AGUA SEV / RUC: 10412988235 | ACCIONES: 100 | Valor: S/ 70000
+
+## Anotaciones Marginales
+- 
+- 
+- 
+
+
+
+## ORGANIZACIÓN: FUERZA POPULAR (FP)
+============================================================
+
+========================================
+### Candidato: KEIKO SOFIA FUJIMORI HIGUCHI (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: KEIKO SOFIA FUJIMORI HIGUCHI
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FUERZA POPULAR (FP)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 10001088
+
+## Datos Personales
+- Fecha de Nacimiento: 25/05/1975
+- Lugar de Nacimiento: LIMA, LIMA, JESUS MARIA
+- Domicilio: LIMA, LIMA, SAN BORJA
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2013 a 2025: Presidenta en Partido Político Fuerza Popular
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: BOSTON UNIVERSITY | Grado: GRADO DE LICENCIADA EN ADMINISTRACIÓN DE EMPRESAS (GRADO DE BACHILLER Y TÍTULO PROFESIONAL) | Concluido: SÍ | Año de obtención: 2025
+
+## Estudios de Posgrado
+- Centro de Estudio: COLUMBIA UNIVERSITY | Especialidad: TÍTULO DE MÁSTER EN ADMINISTRACIÓN DE EMPRESAS (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2024
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2009 a 0000: FUNDADOR (FUERZA POPULAR (FP))
+- PARTIDARIO: 2024 a 0000: PRESIDENTA (FUERZA POPULAR (FP))
+- ELECCIÓN: 2006 a 2011: CONGRESISTA (ALIANZA POR EL FUTURO)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 271,853.45
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 271,853.45
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AXH007  | Valor: S/ 115998
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: LUIS FERNANDO GALARRETA VELARDE (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: LUIS FERNANDO GALARRETA VELARDE
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FUERZA POPULAR (FP)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 09537000
+
+## Datos Personales
+- Fecha de Nacimiento: 12/03/1971
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: Parlamentario Andino en Congreso de la República
+- 2020 a 2021: Asesor en Congreso de la República
+- 2020 a 2025: Asesoría independiente en Universidad Cesar Vallejo
+- 2022 a 2025: Asesor en Universidad Señor de Sipan
+- 2020 a 2025: Asesoría independiente en Oficina Económica y Cultural de Taipei
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: Técnico en Administración Bancaria ()
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO Y CIENCIA POLITICA | Concluido: SÍ | Año de obtención: 2006
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad de Rioja - UNIR | Especialidad: Maestría en Comunicación y Marketing Político | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2019 a 2020: SECRETARIO GENERAL NACIONAL (E) (FUERZA POPULAR (FP))
+- PARTIDARIO: 2020 a 2024: SECRETARÍA GENERAL (FUERZA POPULAR (FP))
+- ELECCIÓN: 2016 a 2021: CONGRESISTA (FUERZA POPULAR (FP))
+- ELECCIÓN: 2006 a 2011: CONGRESISTA (UNIDAD NACIONAL)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2015 - PARTIDO POPULAR CRISTIANO - PPC
+- RENUNCIA: 2009 - RENOVACION NACIONAL
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 363,643.00
+- Remuneración Bruta Privada: S/ 105,390.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 100,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 67,200.00
+- Total Ingresos: S/ 636,233.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON SINCHI ROCA NUM 2580 ESTAC N° 9 - SÓTANO 1   LINCE - LIMA - LIMA | Autovalúo: S/ 20882 | Valor: S/ 20882 | Partida SUNARP: 13000147 | Nota: Se ha considerado en ambos casos el Valor de autovalúo del 2025. Crédito hipotecario vigente.
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON SINCHI ROCA NUM 2576 DPTO N° 1403 - DÉCIMO CUARTO PISO   LINCE - LIMA - LIMA | Autovalúo: S/ 75329 | Valor: S/ 75329 | Partida SUNARP: 13000242 | Nota: Se ha considerado en ambos casos el Valor de autovalúo del 2025. Crédito hipotecario vigente.
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LOS AMANCAES NUM 476 ESTAC N°6-6A - PRIMER SUB-NIVEL (-2.80) URB CASUARINAS SUR 1 ETAPA SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 34527 | Valor: S/ 34527 | Partida SUNARP: 13217930 | Nota: Se ha considerado en ambos casos el Valor de autovalúo del 2025. Crédito hipotecario vigente.
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LOS AMANCAES NUM 476 DEPOSIT N°21 - PRIMER SUB-NIVEL (-2.80) URB CASUARINAS SUR 1 ETAPA SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 3964 | Valor: S/ 3964 | Partida SUNARP: 13217965 | Nota: Se ha considerado en ambos casos el Valor de autovalúo del 2025. Crédito hipotecario vigente.
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LOS AMANCAES NUM 466 DPTO N°303 - TERCER NIVEL (+5.20) URB CASUARINAS SUR 1 ETAPA SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 222260 | Valor: S/ 222260 | Partida SUNARP: 13217994 | Nota: Se ha considerado en ambos casos el Valor de autovalúo del 2025. Crédito hipotecario vigente.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE PAUL SCHIPPER NUM 195 ESTAC N°80 - SOTANO 3 URB SAN BORJA SUR QUINTA ETAPA SAN BORJA - LIMA - LIMA | Autovalúo: S/ 15601 | Valor: S/ 15601 | Partida SUNARP: 13862931 | Nota: Se ha considerado en ambos casos el Valor de autovalúo del 2025. Crédito hipotecario vigente.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE PAUL SCHIPPER NUM 199 DPTO N°202 - SEGUNDO PISO URB SAN BORJA SUR QUINTA ETAPA SAN BORJA - LIMA - LIMA | Autovalúo: S/ 67556 | Valor: S/ 67556 | Partida SUNARP: 13863075 | Nota: Se ha considerado en ambos casos el Valor de autovalúo del 2025. Crédito hipotecario vigente.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA MANUEL VICENTE VILLARÁN NUM 345 LOTE 18 DE LA MZ Z1 URB RESIDENCIAL AURORA MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 448082 | Valor: S/ 448082 | Partida SUNARP: 15181453 | Nota: Valor considerados en ambos casos es del autovalúo del 2025. Crédito hipotecario vigente.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: B9M422  | Valor: S/ 121320
+
+## Información Adicional
+**TRAYECTORIA PARTIDARIA Y/O POLÍTICA DE DIRIGENTE:** Cargo de elección popular: He sido Congresista de la República durante el periodo 2011-2016 con la agrupación política "Alianza para el gran cambio".
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** Tengo 2,400 acciones en la persona jurídica GRUPO VISUALIZAR SAS, constituida en Colombia, la cual a la fecha no genera beneficio económico ni realiza actividad alguna.
+
+
+========================================
+### Candidato: MIGUEL ANGEL TORRES MORALES (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MIGUEL ANGEL TORRES MORALES
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FUERZA POPULAR (FP)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 40433187
+
+## Datos Personales
+- Fecha de Nacimiento: 18/02/1980
+- Lugar de Nacimiento: LIMA, LIMA, LINCE
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2018 a 2024: DOCENTE en UNIVERSIDAD SAN IGNACIO DE LOYOLA
+- 2020 a 2024: DIRECTOR ACADÉMICO DE ESCUELA DIGITAL en TRES PUNTAS PRODUCCIONES E.I.R.L.
+- 2006 a 2025: DOCENTE en UNIVERSIDAD DE LIMA
+- 2021 a 2025: ASESOR - JEFE DE GABINETE en CONGRESO DE LA REPÚBLICA
+- 2022 a 2025: DOCENTE en UNIVERSIDAD ESAN
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de Lima | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad de Lima | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad de Piura | Especialidad: MAGISTER EN GOBIERNO DE LAS ORGANIZACIONES | Grado: MAGISTER | Año de obtención: 2020
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: Responsabilidad Social
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: APODERADO (FUERZA POPULAR (FP))
+- PARTIDARIO: 2018 a 2020: SECRETARÍA NACIONAL DE EDUCACIÓN, ARTE, CULTURA, INNOVACIÓN Y TECNOLOGÍA (FUERZA POPULAR (FP))
+- ELECCIÓN: 2016 a 2021: CONGRESISTA (FUERZA POPULAR (FP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 319,383.90
+- Remuneración Bruta Privada: S/ 263,509.97
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 30,700.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 613,593.87
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE JOSE SEBASTIAN BARRANCA NUM 178-180-190 LOTE N° 1 DE LA MANZANA C URB HUERTOS DE SAN ANTONIO SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 44383632 | Nota: El bien inmueble no es de mi propiedad, fue transferido en el año 2015 conforme a la Partida 12502751 de los Registros Públicos de Lima.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE CHAVIN NUM 133- 131   URB CENTRO COMERCIAL DE MONTERRICO SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 206242.52 | Valor: S/ 206242.52 | Partida SUNARP: 44490781 | Nota: La dirección debería indicar "Calle Chavín 133, Mz. C2 y Lote 8, Urb. Centro Comercial Monterrico, Surco". Tiene un crédito hipotecario vigente.  El valor declarado es del autovalúo del año 2025.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE COYA RAYMI NUM 171-161 LOTE 26 Y 28   SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 44553864 | Nota: El inmueble ya no es de mi propiedad. La presente partida fue cerrada por haberse independizado en Lote 26 (P N° 11896814) y Lote 28 (P N° 11896813). En las dos nuevas partidas se registra la venta entre los años 2006 y 2007.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE 2 MZ J LOTE 9  , MIRAMAR PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 42146986 | Nota: El inmueble ya no es de mi propiedad, se transfirió en octubre de 2017.
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ K LOTE 19  , MIRAMAR PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 54386.56 | Valor: S/ 54386.56 | Partida SUNARP: 42230596 | Nota: El valor considerado es del autovalúo del 2025  y corresponde  al 100% del inmueble. Tengo la titularidad del 8.33% del inmueble por Sucesión Intestada.
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MALECON MZ M LOTE 22  , MIRAMAR PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 42237981 | Nota: Esta partida fue trasladada a la Partida P03237833.
+- INMUEBLE (REGISTRO DE PREDIOS): MZ M LOTE 22 - URBANIZACION MIRAMAR - DPTO: LIMA PROV: LIMA DIST: PUNTA HERMOSA | Autovalúo: S/ 149263.59 | Valor: S/ 149263.59 | Partida SUNARP: P03237833 | Nota: El valor considerado  es del autovalúo del 2025   y corresponde  al  100% del inmueble. Tengo la titularidad del 8.33% del inmueble por Sucesión Intestada. La Partida de este inmueble tuvo como origen la Partida 42237981.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F7I424  | Valor: S/ 0
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BMZ362  | Valor: S/ 49000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BXS585  | Valor: S/ 49442.04
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** La información declarada en ingresos es conforme a la Declaración Jurada Anual 2024 de SUNAT.
+**INFORMACIÓN ADICIONAL:** Mi esposa Carla Gonzalez Del Riego Collomp tiene 999 acciones en MYL Productos Sociedad Anónima Cerrada - MYL Productos S.A.C.
+
+
+
+## ORGANIZACIÓN: FUERZA Y LIBERTAD
+============================================================
+
+========================================
+### Candidato: FIORELLA GIANNINA MOLINELLI ARISTONDO (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: FIORELLA GIANNINA MOLINELLI ARISTONDO
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FUERZA Y LIBERTAD
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 25681995
+
+## Datos Personales
+- Fecha de Nacimiento: 20/03/1974
+- Lugar de Nacimiento: LIMA, LIMA, SAN ISIDRO
+- Domicilio: LIMA, LIMA, LA MOLINA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2025: Docente en UNIVERSIDAD CONTINENTAL SOCIEDAD ANONIMA CERRADA
+- 2024 a 2024: SERVICIO DE DOCENCIA EN CENTRO DE ALTOS ESTUDIOS NACIONALES - CAEN en MINISTERIO DE DEFENSA
+- 2021 a 2022: Decana (e) de la Facultad de Ciencias Empresariales / Asesora del Consejo Directivo en UNIVERSIDAD SEÑOR DE SIPAN S.A.C.
+- 2018 a 2021: PRESIDENTE EJECUTIVO en SEGURO SOCIAL DE SALUD
+- 2017 a 2018: MINISTRA DE DESARROLLO E INCLUSION SOCIAL en MINISTERIO DE DESARROLLO E INCLUSION SOCIAL
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Pontificia Universidad Católica del Perú | Grado: BACHILLER EN CIENCIAS SOCIALES CON MENCION EN ECONOMIA | Concluido: SÍ | Año de obtención: 
+- Universidad: Pontificia Universidad Católica del Perú | Grado: LICENCIADO EN ECONOMÍA | Concluido: SÍ | Año de obtención: 2008
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad de San Martín de Porres | Especialidad: DOCTORA EN GOBIERNO Y POLITICA PUBLICA | Grado: DOCTOR | Año de obtención: 2012
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: DIRECCIÓN Y GESTIÓN DE SERVICIOS DE SALUD
+- Centro de Estudio:  | Especialidad: ECONOMIA Y POLÍTICAS PÚBLICAS
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: PRESIDENTE (FUERZA Y LIBERTAD)
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO POLITICO FUERZA MODERNA)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2017 - PARTIDO POLITICO CONTIGO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 5,545.13
+- Renta Individual Pública: S/ 8,320.00
+- Renta Individual Privada: S/ 110,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 123,865.13
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ALAMEDA DEL CORREGIDOR NUM 872 ESTAC 01   LA MOLINA - LIMA - LIMA | Autovalúo: S/ 5127.96 | Valor: S/ 25460.65 | Partida SUNARP: 49050585 | Nota: ESTACIONAMIENTO
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA DEL CORREGIDOR NUM 870  1   LA MOLINA - LIMA - LIMA | Autovalúo: S/ 134640.32 | Valor: S/ 770000 | Partida SUNARP: 49050591 | Nota: CASA HABITACIÓN
+
+
+========================================
+### Candidato: GILBERT FELIX VIOLETA LOPEZ (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: GILBERT FELIX VIOLETA LOPEZ
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FUERZA Y LIBERTAD
+**Región/Distrito Electoral:** LIMA
+**Número:** 2
+**DNI:** 21871411
+
+## Datos Personales
+- Fecha de Nacimiento: 19/10/1974
+- Lugar de Nacimiento: ICA, CHINCHA, CHINCHA ALTA
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2024: ABOGADO en Logística y Agroavicola San José
+- 2024 a 2024: ABOGADO en LAUB & QUIJANDRIA CONSULTORES Y ABOGADOS S
+- 2020 a 2025: ABOGADO en VGH & S ABOGADOS SRL
+- 2016 a 2020: CONGRESISTA en CONGRESO DE LA REPUBLICA
+- 2015 a 2015: ABOGADO en INSTITUTO PAIS
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: BACHILLER EN DERECHO Y CIENCIA POLITICA | Concluido: SÍ | Año de obtención: 2000
+- Universidad: LICENCIADO | Grado: DERECHO | Concluido: SÍ | Año de obtención: 2000
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad de Salamanca | Especialidad: Programa de Derecho Público | Grado: DOCTOR | Año de obtención: 2003
+- Centro de Estudio: Pontificia Universidad Católica del Perú | Especialidad: Maestría | Grado: MAGISTER | Año de obtención: 2008
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: COORDINADOR GENERAL (FUERZA Y LIBERTAD)
+- PARTIDARIO: 2011 a 2021: FUNDADOR (PARTIDO POLITICO CONTIGO)
+- ELECCIÓN: 2016 a 2021: CONGRESISTA (PERUANOS POR EL KAMBIO)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2022 - ACCION POPULAR
+- RENUNCIA: 2021 - PARTIDO POLITICO CONTIGO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 393,960.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 35,000.00
+- Total Ingresos: S/ 428,960.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): ZONA: ZONA REGISTRAL XI - SEDE ICA; OFICINA: CHINCHA | Autovalúo: S/ 117274.01 | Valor: S/ 2191475 | Partida SUNARP: 11057478 | Nota: Dirección: Fundo San Alfonso, Parcela N° 68-A. Distrito: El Carmen
+Provincia: Chincha. Departamento: Ica. Casa Rural. Hasta la fecha, la municipalidad no ha
+actualizado el valor predial.
+- INMUEBLE (Departamento): Jirón Manco Segundo N° 2689 Dpto. 403 Urbanización Risso Lince - Lima . Lima | Autovalúo: S/ 0 | Valor: S/ 1348600 | Partida SUNARP: 12815378 | Nota: Anticipo de legítima.
+Bien en administración.
+- INMUEBLE (Estacionamiento y deposito): Jirón Manco Segundo N° 2689 Estacionamiento y deposito N° 5 Urbanización Risso Lince | Autovalúo: S/ 0 | Valor: S/ 47201 | Partida SUNARP: 11737409 | Nota: Anticipo de legítima. Bien en administración.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F1K551  | Valor: S/ 67430
+
+## Titularidad en Empresas
+- Empresa: Vgh & S Abogados S.R.L. | ACCIONES: 250 | Valor: S/ 250
+- Empresa: PML | ACCIONES: 15000 | Valor: S/ 14160.3
+
+
+========================================
+### Candidato: MARIA LUZ PARIONA ORE (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARIA LUZ PARIONA ORE
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** FUERZA Y LIBERTAD
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 80523585
+
+## Datos Personales
+- Fecha de Nacimiento: 18/06/1975
+- Lugar de Nacimiento: JUNIN, CONCEPCION, NUEVE DE JULIO
+- Domicilio: JUNIN, HUANCAYO, EL TAMBO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: CONSULTOR FAG en GOBIERNO REGIONAL JUNIN
+- 2018 a 2018: COORDINADOR PEDAGOGICO en UNIDAD DE GESTIÓN EDUCATIVA LOCAL DE CHANCHAMAYO
+- 2017 a 2017: COORDINADOR PEDAGOGICO en UNIDAD DE GESTIÓN EDUCATIVA LOCAL DE CHANCHAMAYO
+- 2016 a 2016: COORDINADOR PEDAGOGICO en UNIDAD DE GESTIÓN EDUCATIVA LOCAL DE CHANCHAMAYO
+- 2006 a 2006: DIRECTORA en UNIDAD DE GESTIÓN EDUCATIVA LOCAL DE CHANCHAMAYO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional del Centro del Perú | Grado: LICENCIADO EN PEDAGOGIA Y HUMANIDADES | Concluido: SÍ | Año de obtención: 1998
+- Universidad: Universidad Nacional del Centro del Perú | Grado: BACHILLER EN PEDAGOGIA Y HUMANIDADES | Concluido: SÍ | Año de obtención: 1998
+- Universidad: Universidad Nacional del Centro del Perú | Grado: LICENCIADO EN PEDAGOGIA Y HUMANIDADES. ESPECIALIDAD: ESPAÑOL Y LITERATURA | Concluido: SÍ | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad César Vallejo S.A.C. | Especialidad: MAESTRA EN GESTIÓN PÚBLICA | Grado: MAGISTER | Año de obtención: 2025
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: SECRETARIO EJECUTIVO (FUERZA Y LIBERTAD)
+- PARTIDARIO: 2023 a 0000: FUNDADOR (BATALLA PERU)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 96,000.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 96,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ G LOTE 11 AA.HH SAÑOS CHICO EL TAMBO - HUANCAYO - JUNIN | Autovalúo: S/ 98649 | Valor: S/ 86337 | Partida SUNARP: 02003770
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA LA PAZ NUM 1455 DPTO 101 - PRIMER PISO URB MIRAMAR SAN MIGUEL - LIMA - LIMA | Autovalúo: S/ 856.06 | Valor: S/ 80000 | Partida SUNARP: 13309250
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ A1 SUB LOTE 1B-2 SECTOR JUAN VELASCO ALVARADO PERENE - CHANCHAMAYO - JUNIN | Autovalúo: S/ 52330.49 | Valor: S/ 47994.21 | Partida SUNARP: 11083587
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE GALVEZ BARRENECHEA NUM 200 DPTO 204 - SEGUNDO PISO URB EL PALOMAR NORTE LA VICTORIA - LIMA - LIMA | Autovalúo: S/ 111414.06 | Valor: S/ 105096.89 | Partida SUNARP: 15597292
+- INMUEBLE (REGISTRO DE PREDIO): JIRON NAZCA S/N - MZ G LT 11 - COOP. DE VIVIENDA MANUFACTURAS DEL CENTRO | Autovalúo: S/ 98649.71 | Valor: S/ 12312
+- INMUEBLE (REGISTRO DE PREDIO): PASAJE SAN LUIS - STA ROSA MZ. E LT 1 URBANIZACION SANTA ROSA | Autovalúo: S/ 20178.54 | Valor: S/ 15498.54
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: NP12186 | Valor: S/ 3840
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: W45931  | Valor: S/ 8000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 89479W  | Valor: S/ 11400
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 6251WC  | Valor: S/ 28931.47
+
+## Titularidad en Empresas
+- Empresa: INVERSIONES Y CONSTRUCCION PGL | PARTICIPACIONES: 100 | Valor: S/ 200
+
+
+
+## ORGANIZACIÓN: JUNTOS POR EL PERU (JPP)
+============================================================
+
+========================================
+### Candidato: ROBERTO HELBERT SANCHEZ PALOMINO (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ROBERTO HELBERT SANCHEZ PALOMINO
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** JUNTOS POR EL PERU (JPP)
+**Región/Distrito Electoral:** LIMA
+**Número:** 1
+**DNI:** 16002918
+
+## Datos Personales
+- Fecha de Nacimiento: 03/02/1969
+- Lugar de Nacimiento: LIMA, HUARAL, HUARAL
+- Domicilio: LIMA, LIMA, SAN BORJA
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: Congresista en Congreso de la República
+- 2021 a 2022: Ministro en Ministerio de Comercio Exterior y Turismo - MINCETUR
+- 2020 a 2020: Gerente de Desarrollo Social en Municipalidad Provincial de Huaral
+- 2019 a 2020: Gerente de la Capital Humano en Municipalidad Distrital de San Borja
+- 2017 a 2017: Gerente de Administración y Finanzas en Municipalidad Provincial de Huaura - Huacho
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: PSICOLOGO | Concluido: SÍ | Año de obtención: 2000
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: BACHILLER EN PSICOLOGIA | Concluido: SÍ | Año de obtención: 1998
+
+## Estudios de Posgrado
+- Centro de Estudio: PONTIFICIA UNIVERSIDAD CATOLICA DEL PERÚ - PUCP | Especialidad: MAESTRIA DE POLITICAS SOCILAES | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 0000: APODERADO (JUNTOS POR EL PERU (JPP))
+- PARTIDARIO: 2024 a 0000: REPRESENTANTE LEGAL (JUNTOS POR EL PERU (JPP))
+- ELECCIÓN: 2021 a 2025: CONGRESISTA (JUNTOS POR EL PERU (JPP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 224,945.83
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 224,945.83
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (Predio Rural): Casa Hacienda Huando  S/N  - Huando , Huaral, Lima | Autovalúo: S/ 35000 | Valor: S/ 35000 | Nota: Sociedad Conyugal
+
+## Información Adicional
+**FORMACIÓN ACADÉMICA:** Egresado en la Maestría en Política Social Mención en Proyectos Sociales
+
+
+========================================
+### Candidato: ANALI MARQUEZ HUANCA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ANALI MARQUEZ HUANCA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** JUNTOS POR EL PERU (JPP)
+**Región/Distrito Electoral:** CUSCO
+**Número:** 2
+**DNI:** 45442927
+
+## Datos Personales
+- Fecha de Nacimiento: 10/10/1988
+- Lugar de Nacimiento: CUSCO, CHUMBIVILCAS, SANTO TOMAS
+- Domicilio: CUSCO, CHUMBIVILCAS, SANTO TOMAS
+- Distrito Electoral: CUSCO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: abogado en municipalidad distrital de Lurigancho
+- 2023 a 2024: ESPECIALISTA EN PROMOCIÓN PRODUCTIVO, AMBIENTAL, SOCIAL en MUNICIPALIDAD DISTRITAL DE MEGANTONI
+- 2020 a 2021: JEFE DE OFICINA DEMUNA en MUNICIPALIDAD DISTRITAL DE QUIÑOTA
+- 2019 a 2019: JEFE DE OFICINA DEMUNA en MUNICIPALIDAD DISTRITAL DE LLUSCO
+- 2018 a 2018: ASISTENTE ADMINISTRATIVO II DE LA GERENCIA MUNICIPAL en MUNICIPALIDAD PROVINCIAL DE CHUMBIVILCAS
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2016
+- Universidad: Universidad Alas Peruanas S.A. | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2015
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad César Vallejo S.A.C. | Especialidad: MAESTRA EN GESTIÓN PÚBLICA | Grado: MAGISTER | Año de obtención: 2021
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 96,127.79
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 96,127.79
+
+
+========================================
+### Candidato: BRIGIDA CURO BUSTINCIO (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: BRIGIDA CURO BUSTINCIO
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** JUNTOS POR EL PERU (JPP)
+**Región/Distrito Electoral:** PUNO
+**Número:** 3
+**DNI:** 02419321
+
+## Datos Personales
+- Fecha de Nacimiento: 22/07/1976
+- Lugar de Nacimiento: PUNO, PUNO, CAPACHICA
+- Domicilio: PUNO, PUNO, CAPACHICA
+- Distrito Electoral: PUNO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2006 a 2025: LABORES AGROPECUARIAS en COMUNIDAD CAMPESINA CHILLORA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 1999 a 2002: REGIDOR(A) DISTRITAL (MOVIMIENTO INDEPENDIENTE SOMOS PERU)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 12,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 12,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (CASA): JR. BENIGNO BALLON 888 - JULIACA | Autovalúo: S/ 650 | Valor: S/ 90000
+
+
+
+## ORGANIZACIÓN: LIBERTAD POPULAR
+============================================================
+
+========================================
+### Candidato: RAFAEL JORGE BELAUNDE LLOSA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: RAFAEL JORGE BELAUNDE LLOSA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** LIBERTAD POPULAR
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 10219647
+
+## Datos Personales
+- Fecha de Nacimiento: 26/12/1974
+- Lugar de Nacimiento: LIMA, LIMA, MIRAFLORES
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2020 a 2025: GERENTE GENERAL en INMOBILIARIA FERYMAR SAC
+- 2020 a 2020: MINISTRO en MINITERIO DE ENERGIA Y MINAS
+- 2015 a 2020: GERENTE GENERAL en REMEDIADORA AMBIENTAL SAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad de Lima: BACHILLER EN ECONOMIA ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2022 a 0000: FUNDADOR (LIBERTAD POPULAR)
+- PARTIDARIO: 2022 a 0000: PRESIDENTE (LIBERTAD POPULAR)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - TODOS POR EL PERU
+- RENUNCIA: 2012 - PARTIDO POLITICO ADELANTE
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 774,800.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 1,360,000.00
+- Total Ingresos: S/ 2,134,800.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):         ZORRITOS - CONTRALMIRANTE VILLAR - TUMBES | Autovalúo: S/ 205800 | Valor: S/ 205800 | Partida SUNARP: 02005213 | Nota: CO-PROPIETARIO
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES):     AREA Ha. 24,673.66M2 SECTOR PUNTA CAMARON ZORRITOS - CONTRALMIRANTE VILLAR - TUMBES | Autovalúo: S/ 266940.99 | Valor: S/ 266940.99 | Partida SUNARP: 11019464 | Nota: CO-PROPIETARIO
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL FRENTE A CARRETERA PANAMERICANA SECTOR PUNTA CAMARON   AREA Ha. 10.00   ZORRITOS - CONTRALMIRANTE VILLAR - TUMBES | Autovalúo: S/ 21410 | Valor: S/ 21410 | Partida SUNARP: 11043473 | Nota: CO-PROPIETARIO
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AYP453  | Valor: S/ 269600
+
+## Titularidad en Empresas
+- Empresa: INMOBILIARIA FERYMAR SAC | ACCIONES: 500 | Valor: S/ 500
+- Empresa: BELAUNDE LLOSA SAC | ACCIONES: 700 | Valor: S/ 700
+- Empresa: BELAUNDE HERMANOS SAC | ACCIONES: 400 | Valor: S/ 400
+- Empresa: CORPORACION BELAUNDE SAC | ACCIONES: 800 | Valor: S/ 800
+- Empresa: TERRAMAP SAC | ACCIONES: 5000 | Valor: S/ 5000
+- Empresa: INMOBILIARIA PUNTA CAMARON SAC | ACCIONES: 334 | Valor: S/ 334
+- Empresa: INMOBILIARIA PUNTA LANGOSTA SAC | ACCIONES: 250 | Valor: S/ 250
+- Empresa: HOTEL PUNTA CAMARON SAC | ACCIONES: 600 | Valor: S/ 600
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: PEDRO ALVARO CATERIANO BELLIDO (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: PEDRO ALVARO CATERIANO BELLIDO
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** LIBERTAD POPULAR
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 08199906
+
+## Datos Personales
+- Fecha de Nacimiento: 26/06/1958
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, MIRAFLORES
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2001 a 2002: VICEMINISTRO DE JUSTICIA en MINISTERIO DE JUSTICIA DEL PERU
+- 2000 a 2012: DIRECTOR DE COOPERACION EXTERNA en UNIVERSIDAD DE LIMA
+- 2015 a 2016: PRESIDENTE en PRESIDENCIA DEL CONSEJO DE MINISTROS DEL PERU
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Pontificia Universidad Católica del Perú | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 
+- Universidad: Pontificia Universidad Católica del Perú | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2019
+
+## Estudios de Posgrado
+- Centro de Estudio: INSTITUTO UNIVERSITARIO DE INVESTIGACION ORTEGA Y GASSET | Especialidad: PROBLEMAS CONTEMPORANEOS EN LA SOCIEDAD DE LA INFORMACION | Grado: DOCTOR | Año de obtención: 2011
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2022 a 0000: FUNDADOR (LIBERTAD POPULAR)
+- PARTIDARIO: 2022 a 0000: SECRETARIO NACIONAL DE POLÍTICA, DOCTRINA Y PLAN DE GOBIERNO (LIBERTAD POPULAR)
+- ELECCIÓN: 1990 a 1992: DIPUTADO(A) (FREDEMO)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - TODOS POR EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 102,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 27,000.00
+- Total Ingresos: S/ 129,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA LA PAZ NUM 910 DPTO 203   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 94000 | Valor: S/ 156825.1 | Partida SUNARP: 47203570
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL ALJOVIN NUM 115 DPTO 202   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 121442 | Valor: S/ 202404.28 | Partida SUNARP: 11061258
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL DE FREYRE SANTANDER NUM 223 ESTAC 26   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 7998 | Valor: S/ 14997.6 | Partida SUNARP: 11061294
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL DE FREYRE SANTANDER NUM 223 ESTAC 27   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 8027 | Valor: S/ 15046.39 | Partida SUNARP: 11061295
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MANUEL DE FREYRE SANTANDER NUM 223 DEPOSIT 6   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 4770 | Valor: S/ 9616.44 | Partida SUNARP: 11061305
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BTS668  | Valor: S/ 77173
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: TANIA ULRIKA PORLES BAZALAR (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: TANIA ULRIKA PORLES BAZALAR
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** LIBERTAD POPULAR
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 07266096
+
+## Datos Personales
+- Fecha de Nacimiento: 27/10/1972
+- Lugar de Nacimiento: LIMA, HUAURA, HUACHO
+- Domicilio: LIMA, LIMA, JESUS MARIA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2006 a 2025: GERENTE GENERAL en INSTITUTO PERUANO DE GOBIERNO SAC
+- 2025 a 2025: CONSULTOR en AUTORIDAD NACIONAL DEL SERVICIO CIVIL - SERVIR
+- 2023 a 2024: JEFE DE LA OFICINA GENERAL DE PLANEAMIENTO, MODERNIZACION Y PRESUPUESTO en FONDE METROPOLITANO DE INVERSIONES - INVERMET
+- 2018 a 2020: JEFE DE LA OFICINA DE PLANEAMIENTO, PRESUPUESTO Y MODERNIZACION en PROYECTO ESPECIAL JUEGOS PANAMERICANOS - PEJP
+- 2017 a 2017: CONSULTORA en MINISTERIO DEL INTERIOR
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Ingeniería | Grado: BACHILLER EN CIENCIAS CON MENCION EN INGENIERIA ECONOMICA | Concluido: SÍ | Año de obtención: 2006
+- Universidad: Universidad Nacional de Ingeniería | Grado: TITULO PROFESIONAL DE INGENIERO ECONOMISTA | Concluido: SÍ | Año de obtención: 2010
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Peruana de Ciencias Aplicadas S.A.C. | Especialidad: Maestro en Administración y Dirección de Proyectos | Grado: MAGISTER | Año de obtención: 2021
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 119,000.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 119,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON ALAMEDA DEL CORREGIDOR NUM 548 ESTAC N° 1 - PRIMER PISO URB LA  MOLINA VIEJA PRIMERA LA MOLINA - LIMA - LIMA | Autovalúo: S/ 1600 | Valor: S/ 3026.28 | Partida SUNARP: 12376241 | Nota: SOCIEDAD CONYUGAL
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON ALAMEDA DEL CORREGIDOR NUM 552 ESTAC N° 5 - PRIMER PISO URB LA  MOLINA VIEJA PRIMERA LA MOLINA - LIMA - LIMA | Autovalúo: S/ 2000 | Valor: S/ 2938.56 | Partida SUNARP: 12376249 | Nota: SOCIEDAD CONYUGAL
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON ALAMEDA DEL CORREGIDOR NUM 550 DPTO N° 105 - PRIMER, SEGUNDO PISO Y TECHO URB LA  MOLINA VIEJA PRIMERA LA MOLINA - LIMA - LIMA | Autovalúo: S/ 150000 | Valor: S/ 266776.56 | Partida SUNARP: 12376258 | Nota: SOCIEDAD CONYUGAL
+
+
+
+## ORGANIZACIÓN: PARTIDO APRISTA PERUANO (APRA)
+============================================================
+
+========================================
+### Candidato: PITTER ENRIQUE VALDERRAMA PEÑA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: PITTER ENRIQUE VALDERRAMA PEÑA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO APRISTA PERUANO (APRA)
+**Región/Distrito Electoral:** LIMA
+**Número:** 1
+**DNI:** 43632186
+
+## Datos Personales
+- Fecha de Nacimiento: 14/04/1986
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, LIMA
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: ANALISTA LEGAL en GLOBAL SECURITY LAW S.A.C
+- 2018 a 2023: SUB GERENTE en PS INNOVA SAC
+- 2015 a 2019: SUB GERENTE en CONTRATISTAS GENERALES SAALINO S.A.C.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2022
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad de la Rioja | Especialidad: Maestría | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: MIEMBRO DE LA COMISIÓN POLÍTICA (PARTIDO APRISTA PERUANO (APRA))
+- PARTIDARIO: 2022 a 0000: FUNDADOR (PARTIDO APRISTA PERUANO (APRA))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - PARTIDO APRISTA PERUANO (APRA)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 33,600.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 33,600.00
+
+## Titularidad en Empresas
+- Empresa: PS INNOVA SAC | ACCIONES: 600 | Valor: S/ 600
+
+## Anotaciones Marginales
+- 
+- 
+
+
+========================================
+### Candidato: MARIA INES VALDIVIA ACUÑA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARIA INES VALDIVIA ACUÑA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO APRISTA PERUANO (APRA)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 07627768
+
+## Datos Personales
+- Fecha de Nacimiento: 14/12/1972
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SAN BORJA
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2022 a 2025: Docente en Universidad de San Martín de Porres (Facultad de Derecho)
+- 2021 a 2022: Docente en Universidad Nacional Mayor de San Marcos
+- 2002 a 2016: Docente en Universidad Nacional Federico Villarreal
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Federico Villarreal | Grado: BACHILLER EN HISTORIA | Concluido: SÍ | Año de obtención: 1999
+- Universidad: Universidad Nacional Federico Villarreal | Grado: LICENCIADO EN HISTORIA | Concluido: SÍ | Año de obtención: 2003
+- Universidad: Universidad Nacional Federico Villarreal | Grado: LICENCIADA EN HISTORIA | Concluido: SÍ | Año de obtención: 2003
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL | Especialidad: GRADO ACADÉMICO DE DOCTORA EN HISTORIA (GRADO DE DOCTOR) | Grado: DOCTOR | Año de obtención: 2023
+- Centro de Estudio: UNIVERSIDADE FEDERAL DO RIO GRANDE DO SUL | Especialidad: GRADO DE MAGÍSTER EN HISTORIA (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2019
+- Centro de Estudio: Pontificia Universidad Católica del Perú (PUCP) | Especialidad: Historia | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 2025: Secretaria General Distrital (PARTIDO POLÍTICO PARTIDO APRISTA PERUANO (APRA))
+- PARTIDARIO: 2000 a 2001: Coordinadora Perú Joven (Lima) (PARTIDO POLÍTICO PARTIDO APRISTA PERUANO (APRA))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 82,773.86
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 82,773.86
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE 22   ESTAC 2 - PRIMER PISO URB MARISCAL CASTILLA SAN BORJA - LIMA - LIMA | Autovalúo: S/ 1000 | Valor: S/ 214749 | Partida SUNARP: 11873179 | Nota: valores aproximados
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE 22 NUM 136   URB MARISCAL CASTILLA SAN BORJA - LIMA - LIMA | Autovalúo: S/ 950 | Valor: S/ 10000 | Partida SUNARP: 11873176 | Nota: valores aproximados
+
+
+========================================
+### Candidato: LUCIO ANTONIO VASQUEZ SANCHEZ (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: LUCIO ANTONIO VASQUEZ SANCHEZ
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO APRISTA PERUANO (APRA)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 08745608
+
+## Datos Personales
+- Fecha de Nacimiento: 25/06/1952
+- Lugar de Nacimiento: LA LIBERTAD, TRUJILLO, MOCHE
+- Domicilio: LA LIBERTAD, TRUJILLO, MOCHE
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- UNIVERSIDAD NACIONAL DE CAJAMARCA: PREGRADO ()
+- UNIVERSIDAD NACIONAL FEDERICO VILLARREAL: PREGRADO ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 1993 a 1994: SECRETARIO NACIONAL DE ORGANIZACIONES AGRARIAS (PARTIDO POLÍTICO PARTIDO APRISTA PERUANO (APRA))
+- ELECCIÓN: 2003 a 2006: REGIDOR(A) DISTRITAL (PARTIDO APRISTA PERUANO (APRA))
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** INGRESOS DE AUTORIA DE LIBROS APROXIMADAMENTE 500 SOLES MENSUALES.
+
+## Anotaciones Marginales
+- 
+
+
+
+## ORGANIZACIÓN: PARTIDO CIVICO OBRAS (OBRAS)
+============================================================
+
+========================================
+### Candidato: RICARDO PABLO BELMONT CASSINELLI (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: RICARDO PABLO BELMONT CASSINELLI
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO CIVICO OBRAS (OBRAS)
+**Región/Distrito Electoral:** LIMA
+**Número:** 1
+**DNI:** 09177250
+
+## Datos Personales
+- Fecha de Nacimiento: 29/08/1945
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, CHORRILLOS
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1986 a 2025: EMPRESARIO en RED BICOLOR DE COMUNICACIONES S.A.A
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- UNIVERSIDAD DE LIMA: BACHIYER ADMINISTRADOR DE EMPRESAS ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2022 a 0000: FUNDADOR (PARTIDO CIVICO OBRAS (OBRAS))
+- PARTIDARIO: 2022 a 0000: PRESIDENTE (PARTIDO CIVICO OBRAS (OBRAS))
+- ELECCIÓN: 1990 a 1995: ALCALDE(SA) PROVINCIAL (PARTIDO POLÍTICO PARTIDO CIVICO OBRAS (OBRAS))
+- ELECCIÓN: 2009 a 2011: CONGRESISTA (ALIANZA ELECTORAL FRENTE DE CENTRO)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - UNION POR EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 301,514.00
+- Total Ingresos: S/ 301,514.00
+
+## Titularidad en Empresas
+- Empresa: RED BICOLOR DE COMUNICACIONES S.A.A | ACCIONES: 293349815 | Valor: S/ 0.01
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** APOYO ECONOMICO FAMILIAR DE LOS INGRESOS DEL 2024 FUERON S/742,196.80
+**INFORMACIÓN ADICIONAL:** HE RECIBIDO UN APORTE DE S/168,500 POR ENVIO DE MI HERMANO AUGUSTO BELMONT CASSINELLI DESDE EXTERIOR (ESPAÑA)
+**INFORMACIÓN ADICIONAL:** MIEMBRO DEL DIRECTORIO DE IPAE ( INSTITUTO PERUANO DE ADMINISTRACION DE EMPREASA) DESDE EL AÑO 1989 - 1991
+**INFORMACIÓN ADICIONAL:** APORTES VOLUNTARIOS DE PERSONAS NAURALES A TITULO PERSONAL VIA YAPE Y PAYPAL QUE EQUIVQLE A  S/. 133,014.00 SOLES
+**INFORMACIÓN ADICIONAL:** EL APORTE DE S/. 168,500.00 DE MI HERMANO AUGUSTO BELMONT CASSINELLI MAS EL APORTE DE S/ 133,014.00 DE YAPES Y PAYPAL DE PERSONAS NATURAL DAN LA SUMA DE S/. 301,514.00
+
+
+========================================
+### Candidato: DANIEL HUGO BARRAGAN COLOMA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: DANIEL HUGO BARRAGAN COLOMA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO CIVICO OBRAS (OBRAS)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 10063223
+
+## Datos Personales
+- Fecha de Nacimiento: 21/08/1961
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, CHACLACAYO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2020 a 2021: ASESOR Y COORDINADOR PARLAMENTARIO en CONGRESO DE LA REPUBLICA DEL PERU
+- 2017 a 2017: SEGUIMIENTO Y SUPERVISION DE LA GESTION TERRITORIAL EN LA MACRO REGION 1 en MINISTERIO DE DESARROLLO E INCLUSION SOCIAL
+- 2022 a 2022: MINISTRO DE DEFENSA en MINISTERIO DEFENSA
+- 2022 a 2022: ASESOR DEL DESPACHO MINISTERIAL en COMERCIO EXTERIOR Y TURISMO
+- 2024 a 2025: PRESIDENTE DEL TRIBUNAL DE HONOR NACIONAL en COLEGIO DE LICENCIADO EN ADMINISTRACION
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Escuela de Oficiales de la Fuerza Aérea del Perú | Grado: LICENCIADO EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL | Concluido: SÍ | Año de obtención: 2018
+- Universidad: Escuela de Oficiales de la Fuerza Aérea del Perú | Grado: BACHILLER EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL | Concluido: SÍ | Año de obtención: 2016
+
+## Estudios de Posgrado
+- Centro de Estudio: EPG-CENTRO DE ALTOS ESTUDIOS NACIONALES-CAEN | Especialidad: CURSO ESPECIAL DE DESARROLLO Y DEFENSA NACIONAL– AÑO 1999 | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2022 a 0000: APODERADO (PARTIDO CIVICO OBRAS (OBRAS))
+- PARTIDARIO: 2022 a 0000: SECRETARÍA GENERAL NACIONAL (PARTIDO CIVICO OBRAS (OBRAS))
+- ELECCIÓN: 2021 a 2021: SEGUNDO(A) VICEPRESIDENTE(A) (PARTIDO POLÍTICO UNION POR EL PERU)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - UNION POR EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 18,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 18,000.00
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** MIEMBRO ASOCIADO DE LA ASOCIACION AVANCE EMPRENDEDOR  INSCRITA EN SUNARP CON PARTIDA REGISTRAL N° 14339390
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** CHARLAS MOTIVACIONALES
+
+
+========================================
+### Candidato: DINA IRENE HANCCO HANCCO (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: DINA IRENE HANCCO HANCCO
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO CIVICO OBRAS (OBRAS)
+**Región/Distrito Electoral:** PUNO
+**Número:** 3
+**DNI:** 01545223
+
+## Datos Personales
+- Fecha de Nacimiento: 19/03/1970
+- Lugar de Nacimiento: PUNO, AZANGARO, AZANGARO
+- Domicilio: PUNO, AZANGARO, AZANGARO
+- Distrito Electoral: PUNO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2017 a 2025: DOCENTE en INSTITUCIÓN EDUCATIVA PRIMARIA 72581 JULIACA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Federico Villarreal | Grado: BACHILLER EN EDUCACIÓN | Concluido: SÍ | Año de obtención: 2019
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD INCA GARCILAZO DE LA VEGA | Especialidad: MAESTRIA EN INVESTIGACIÓN Y DOCENCIA UNIVERSITARIA | Grado:  | Año de obtención: 
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - UNION POR EL PERU
+- RENUNCIA: 2019 - ALIANZA PARA EL PROGRESO
+
+## Relación de Sentencias
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: TRES AÑOS Y SEIS MESES | Tipo: SUSPENDIDA | Cumplimiento: 
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 43,448.40
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 15,000.00
+- Total Ingresos: S/ 58,448.40
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL PREDIO DENOMINADO APU ANCASANO POLLAPOLLAYOC VIRGEN ROSARIO A     SECTOR CHINGORA JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 22691.04 | Valor: S/ 6000 | Partida SUNARP: 11251571 | Nota: VENDIDO MARCIAL SUCARI.
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL PREDIO DENOMINADO APU ANCASANO POLLAPOLLAYOC VIRGEN ROSARIO C     SECTOR CHINGORA JULIACA - SAN ROMAN - PUNO | Autovalúo: S/ 14517 | Valor: S/ 6000 | Partida SUNARP: 11251572 | Nota: VENDIDO MARCIAL SUCARI
+- INMUEBLE (CASA): AV CIRCUNVALACIÓN N° 1019 | Autovalúo: S/ 20000 | Valor: S/ 15414 | Nota: JULIACA
+- INMUEBLE (CASA): AV. CIRCUNVALACIÓN N° 973 | Autovalúo: S/ 30750 | Valor: S/ 25770 | Nota: JULIACA
+- INMUEBLE (CASA): PASAJE OROYO N° 420 | Autovalúo: S/ 75000 | Valor: S/ 70000 | Nota: AREQUIPA
+- INMUEBLE (PREDIO RURAL): COM. CHINGORA | Autovalúo: S/ 6452.5 | Valor: S/ 2700 | Nota: SAN MIGUEL.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T5K410  | Valor: S/ 32000
+- MUEBLE (CAMIONETA): Placa: V8H854 | Valor: S/ 30000
+
+
+
+## ORGANIZACIÓN: PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU (PTE)
+============================================================
+
+========================================
+### Candidato: NAPOLEON BECERRA GARCIA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: NAPOLEON BECERRA GARCIA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU (PTE)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 08058852
+
+## Datos Personales
+- Fecha de Nacimiento: 11/04/1964
+- Lugar de Nacimiento: CAJAMARCA, CAJAMARCA, CAJAMARCA
+- Domicilio: LIMA, LIMA, SAN JUAN DE LURIGANCHO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1984 a 2025: EMPLEADO en MUNICIPALIDAD DE LIMA METROPOLITANA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Inca Garcilaso de la Vega Asociación Civil: LICENCIADO EN ADMINISTRACION ()
+- Universidad Inca Garcilaso de la Vega Asociación Civil: BACHILLER EN CIENCIAS ADMINISTRATIVAS ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU (PTE))
+- PARTIDARIO: 2023 a 0000: PRESIDENTE (PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU (PTE))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2017 - JUNTOS POR EL PERU
+- RENUNCIA: 2006 - FUERZA DEMOCRATICA
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 72,000.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 72,000.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F7Y280  | Valor: S/ 20000
+
+
+========================================
+### Candidato: WINSTON CLEMENTE HUAMAN HENRIQUEZ (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: WINSTON CLEMENTE HUAMAN HENRIQUEZ
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU (PTE)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 16423581
+
+## Datos Personales
+- Fecha de Nacimiento: 23/01/1955
+- Lugar de Nacimiento: LA LIBERTAD, PATAZ, CHILLIA
+- Domicilio: LIMA, LIMA, LIMA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1981 a 2025: TECNICO ADMINISTRATIVO III en UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- UNIVERSIDAD NACIONAL PEDRO RUIZ GALLO: 6 TO ESTUDIOS ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: SEGUNDO VICEPRESIDENTE (PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU (PTE))
+- PARTIDARIO: 2025 a 2025: ÓRGANO DE GOBIERNO - MIEMBRO (FRENTE DE LOS TRABAJADORES Y EMPRENDEDORES)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 18,748.02
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 16,440.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 35,188.02
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D3Q368  | Valor: S/ 16000
+
+
+========================================
+### Candidato: NELIDA JULIANA CUAYLA CUAYLA (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: NELIDA JULIANA CUAYLA CUAYLA
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DE LOS TRABAJADORES Y EMPRENDEDORES PTE - PERU (PTE)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 04415907
+
+## Datos Personales
+- Fecha de Nacimiento: 21/02/1967
+- Lugar de Nacimiento: MOQUEGUA, MARISCAL NIETO, MOQUEGUA
+- Domicilio: MOQUEGUA, MARISCAL NIETO, SAN ANTONIO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2001 a 2025: DOCENTE DE EDUCACION TECNICA en CETPRO HORACIO ZEVALLOS GAMEZ UGEL MARISCAL NIETO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de San Agustín de Arequipa | Grado: SEGUNDA ESPECIALIDAD EN EDUCACION SEXUAL Y AFECTIVIDAD | Concluido: SÍ | Año de obtención: 2008
+- Universidad: Universidad Nacional de San Agustín de Arequipa | Grado: BACHILLER EN EDUCACIÓN | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Nacional de San Agustín de Arequipa | Grado: LICENCIADO EN EDUCACIÓN, ESPECIALIDAD:  BIOQUÍMICA | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Andina Néstor Cáceres Velásquez | Grado: BACHILLER EN OBSTETRICIA | Concluido: SÍ | Año de obtención: 1994
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional de San Agustín de Arequipa | Especialidad: MAESTRA EN CIENCIAS: EDUCACIÓN CON MENCIÓN EN EDUCACIÓN SUPERIOR | Grado: MAGISTER | Año de obtención: 2019
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2012 - ALIANZA PARA EL PROGRESO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 16,800.00
+- Total Ingresos: S/ 16,800.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE JUNIN NUM 388 SUB LOTE 01   MOQUEGUA - MARISCAL NIETO - MOQUEGUA | Autovalúo: S/ 240000 | Valor: S/ 240000 | Partida SUNARP: 11000860 | Nota: POR TERREMOTO DEL 2001 COLAPSO
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE JUNIN NUM 384     MOQUEGUA - MARISCAL NIETO - MOQUEGUA | Autovalúo: S/ 240000 | Valor: S/ 240000 | Partida SUNARP: 11006535 | Nota: POR TERREMOTO DEL 2001 COLAPSO
+
+
+
+## ORGANIZACIÓN: PARTIDO DEL BUEN GOBIERNO (PBG)
+============================================================
+
+========================================
+### Candidato: JORGE NIETO MONTESINOS (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JORGE NIETO MONTESINOS
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEL BUEN GOBIERNO (PBG)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 06506278
+
+## Datos Personales
+- Fecha de Nacimiento: 29/10/1951
+- Lugar de Nacimiento: AREQUIPA, AREQUIPA, AREQUIPA
+- Domicilio: LIMA, LIMA, PUNTA HERMOSA
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2016 a 2018: Ministro en Ministerio de Defensa
+- 2016 a 2016: MINISTRO en MINISTERIO DE CULTURA
+- 2011 a 2014: PRESIDENTE en INSTITUTO INTERNACIONAL PARA LA CULTURA DEMOCRÁTICA SAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Pontificia Universidad Católica del Perú | Grado: BACHILLER EN CIENCIAS SOCIALES CON MENCION EN SOCIOLOGIA | Concluido: SÍ | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: FACULTAD LATINOAMERICANA DE CIENCIAS SOCIALES | Especialidad: MAESTRÍA EN CIENCIAS SOCIALES CON MENCIÓN EN SOCIOLOGIA. | Grado: MAGISTER | Año de obtención: 1984
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: ESTUDIOS DE DOCTORADO EN CCSS-MENCIÓN SOCIOLOGÍA.
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 2025: PRESIDENTE (PARTIDO POLÍTICO PARTIDO DEL BUEN GOBIERNO (PBG))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 180,000.00
+- Total Ingresos: S/ 180,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ K3 LOTE 1 URB EL SILENCIO PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 364688.73 | Valor: S/ 641796 | Partida SUNARP: 11131192 | Nota: Compraventa por el precio de $190.350.00 dólares americanos, consta en escritura publica.
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ K3 LOTE 2 URB EL SILENCIO PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 44628.74 | Valor: S/ 612493 | Partida SUNARP: 11131193 | Nota: Compraventa por el precio de $181,746.00 dólares americanos, consta en escritura publica.
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ B LOTE N° 23 SECTOR II LURIN - LIMA - LIMA | Autovalúo: S/ 78355.2 | Valor: S/ 832400 | Partida SUNARP: 11426994 | Nota: Compraventa por el precio de $247,500.00 dólares americanos, consta en escritura publica.
+- INMUEBLE (INMUEBLE): Cjon. Abasolo 540, CASA 5, Santa María Tepepan, Xochimilco, 16020 Ciudad de México, CDMX, México | Autovalúo: S/ 0 | Valor: S/ 363000 | Nota: INSCRITA EN MEXICO.
+- INMUEBLE (INMUEBLE): En la Cuarta Cerrada Boulevard de las Naciones, en la Parcela Numero 258 Z-3 P-1, del Elejido "La Zanja", en la ciudad y Puerto de Acapulco, Mexico. | Autovalúo: S/ 0 | Valor: S/ 99000 | Nota: INSCRITO EN MEXICO.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C1O414  | Valor: S/ 50000
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: SUSANA FLOR DE MARIA MATUTE CHARUN (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: SUSANA FLOR DE MARIA MATUTE CHARUN
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEL BUEN GOBIERNO (PBG)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 06876967
+
+## Datos Personales
+- Fecha de Nacimiento: 12/06/1965
+- Lugar de Nacimiento: LIMA, LIMA, PUEBLO LIBRE
+- Domicilio: LIMA, LIMA, COMAS
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2014 a 2016: Especialista en Educación Intercultural y Cultura Afroperuana en Ministerio de Educación
+- 2016 a 2025: Directora de políticas para población afroperuana en Ministerio de Cultura
+- 2025 a 2025: Directora general de ciudadania intercultural en Ministerio de cultura
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Educación Enrique Guzmán y Valle | Grado: LICENCIADO EN EDUCACION | Concluido: SÍ | Año de obtención: 1990
+- Universidad: Universidad Nacional de Educación Enrique Guzmán y Valle | Grado: BACHILLER EN EDUCACION | Concluido: SÍ | Año de obtención: 1989
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Alas Peruanas S.A. | Especialidad: MAESTRO EN CIENCIAS DE LA EDUCACION | Grado: MAGISTER | Año de obtención: 2012
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: Segunda especialización en educación intercultural, economía y medio ambiente
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 146,880.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 146,880.00
+
+
+========================================
+### Candidato: CARLOS DAVID CABALLERO LEON (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CARLOS DAVID CABALLERO LEON
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEL BUEN GOBIERNO (PBG)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 43360309
+
+## Datos Personales
+- Fecha de Nacimiento: 03/05/1963
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2019 a 2025: Gerente en CP Consult S.R.L.
+- 2017 a 2018: Jefe institucional de CONIDA en Comisión Nacional de Investigación y Desarrollo Aeroespacial (CONIDA)
+- 2016 a 2016: Director de Telemática de la FAP en Fuerza Aérea del Perú (FAP)
+- 2016 a 2016: Jefe de la Agencia de Compras de las Fuerzas Armadas en Agencia de Compras de las Fuerzas Armadas (ACFFAA)
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Escuela de Oficiales de la Fuerza Aérea del Perú | Grado: LICENCIADO EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL | Concluido: SÍ | Año de obtención: 2010
+- Universidad: Escuela de Oficiales de la Fuerza Aérea del Perú | Grado: BACHILLER EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL | Concluido: SÍ | Año de obtención: 2007
+
+## Estudios de Posgrado
+- Centro de Estudio: ACADEMIA NACIONAL DE ESTUDIOS POLÍTICOS Y ESTRATÉGICOS | Especialidad: GRADO ACADÉMICO DE MAGÍSTER EN ESTUDIOS DE DEFENSA Y SEGURIDAD DE LAS AMÉRICAS (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2019
+- Centro de Estudio: INTER-AMERICAN DEFENSE COLLEGE | Especialidad: GRADO DE MAGÍSTER EN CIENCIAS EN DEFENSA Y SEGURIDAD INTERAMERICANA (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2016
+- Centro de Estudio: ECOLE NATIONALE SUPERIEURE D'INGENIEURS DE CONSTRUCTIONS AERONAUTIQUES | Especialidad: DIPLOMA DE INGENIERO DE CONSTRUCCIONES AERONÁUTICAS (GRADO DE BACHILLER, TÍTULO PROFESIONAL Y GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2019
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 2025: TRIBUNAL NACIONAL DE ÉTICA Y DISCIPLINA - PRESIDENTE (PARTIDO DEL BUEN GOBIERNO (PBG))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 1,664.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 100,344.00
+- Otro Ingreso Privado: S/ 21,600.00
+- Total Ingresos: S/ 123,608.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (Departamento 100% sociedad de gananciales): Av. Reynaldo Vivanco N° 161 Dpto. 501, Santiago de Surco, Lima, Lima, Perú | Autovalúo: S/ 224277.05 | Valor: S/ 1155000 | Partida SUNARP: 11227357
+- INMUEBLE (Estacionamiento 100% sociedad de gananciales): Av. Reynaldo Vivanco N° 149, Santiago de Surco, Lima, Lima, Perú | Autovalúo: S/ 2581.58 | Valor: S/ 23800 | Partida SUNARP: 11227248 | Nota: Estacionamiento Nº 58
+- INMUEBLE (Estacionamiento 100% sociedad de gananciales): Av. Reynaldo Vivanco N° 149, Santiago de Surco, Lima, Lima, Perú | Autovalúo: S/ 1806 | Valor: S/ 23800 | Partida SUNARP: 11227249 | Nota: Estacionamiento Nº 59
+- INMUEBLE (Departamento 100% sociedad de gananciales): Calle La Avellana N° 220 2do. Piso, Urb. Los Sauces 1ra. Etapa. Surquillo, Lima, Lima, Perú | Autovalúo: S/ 55126.57 | Valor: S/ 408000 | Partida SUNARP: 12383913
+- INMUEBLE (Predio rural 100% sociedad de gananciales): Sub lote 93 parte norte del centro poblado de Roldán | Autovalúo: S/ 15000 | Valor: S/ 15000 | Nota: Otro sector Pampas de Quilmaná S/N Mza. S/N Lote 93 Quilmaná, Cañete, Lima, Perú
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ANU552  | Valor: S/ 52000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CJO076  | Valor: S/ 48000
+
+## Titularidad en Empresas
+- Empresa: CP Consult S.R.L. | PARTICIPACIONES: 75 | Valor: S/ 75
+
+
+
+## ORGANIZACIÓN: PARTIDO DEMOCRATA UNIDO PERU (PDUP)
+============================================================
+
+========================================
+### Candidato: CHARLIE CARRASCO SALAZAR (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CHARLIE CARRASCO SALAZAR
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATA UNIDO PERU (PDUP)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 40799023
+
+## Datos Personales
+- Fecha de Nacimiento: 02/06/1980
+- Lugar de Nacimiento: APURIMAC, ANDAHUAYLAS, HUANCARAMA
+- Domicilio: LIMA, LIMA, RIMAC
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: Catedratico en Universidad Nacional Jose Faustino Sanchez Carrion
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Tecnológica de los Andes | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2007
+- Universidad: Universidad Tecnológica de los Andes | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2009
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional Federico Villarreal | Especialidad: MAESTRO EN DERECHO CONSTITUCIONAL | Grado: MAGISTER | Año de obtención: 2011
+- Centro de Estudio: Universidad Nacional Federico Villarreal | Especialidad: DOCTOR EN DERECHO | Grado: DOCTOR | Año de obtención: 2012
+- Centro de Estudio: Universidad de San Martín de Porres | Especialidad: Maestro en Gestión Pública | Grado: MAGISTER | Año de obtención: 2023
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 0000: FUNDADOR (PARTIDO DEMOCRATA UNIDO PERU (PDUP))
+- PARTIDARIO: 2021 a 0000: PRESIDENTE (PARTIDO DEMOCRATA UNIDO PERU (PDUP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 57,878.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 16,240.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 74,118.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):   NUM 1159 OFIC 810 ZONA JR CARABAYA CERCADO - LIMA - LIMA | Autovalúo: S/ 53421.36 | Valor: S/ 170000 | Partida SUNARP: 40111018
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE N° 1 NUM 110 DPTO N° 303 - TERCER PISO EDIF 17 RIMAC - LIMA - LIMA | Autovalúo: S/ 63926.28 | Valor: S/ 280000 | Partida SUNARP: 13311813
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE A NUM 101 ESTAC 73 - PRIMER PISO (SEGUNDA ETAPA) URB EX FUNDO SAN BARTOLOME CHACLACAYO - LIMA - LIMA | Autovalúo: S/ 5370.36 | Valor: S/ 8000 | Partida SUNARP: 14231805
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE A NUM 101 DPTO 305 - SEGUNDO PISO (SEGUNDA ETAPA - EDIFICIO 5) URB EX FUNDO SAN BARTOLOME CHACLACAYO - LIMA - LIMA | Autovalúo: S/ 65736.15 | Valor: S/ 230000 | Partida SUNARP: 14231868
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA A NUM 220     RIMAC - LIMA - LIMA | Autovalúo: S/ 4815.95 | Valor: S/ 8000 | Partida SUNARP: 14932656
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA A NUM 220     RIMAC - LIMA - LIMA | Autovalúo: S/ 77051.56 | Valor: S/ 280000 | Partida SUNARP: 14932159
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA A NUM 248 E-42 ESTAC 42 SEMISOTANO URB LA ALAMEDA DEL RIMAC - ETAPA TP IV RIMAC - LIMA - LIMA | Autovalúo: S/ 4856.79 | Valor: S/ 8000 | Partida SUNARP: 15584366
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA A NUM 250 DPTO 301-E3 TERCER PISO EDIFICIO 3 URB LA ALAMEDA DEL RIMAC - ETAPA TP IV RIMAC - LIMA - LIMA | Autovalúo: S/ 73366.49 | Valor: S/ 280000 | Partida SUNARP: 15584577
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BPJ781  | Valor: S/ 75000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 5875ZB  | Valor: S/ 7000
+
+## Titularidad en Empresas
+- Empresa: DR CONSULTORIA Y ASESORIA EN GESTION PUBLICA Y EMPRESARIAL S.A.C. - DR CONAPEM S.A.C. | ACCIONES: 1000 | Valor: S/ 1
+- Empresa: ESCUELA SUPERIOR DE INVESTIGACION CIENTIFICA DEL PERU SOCIEDAD COMERCIAL DE RESPONSABILIDAD LIMITADA - ESIC PERU | PARTICIPACIONES: 9000 | Valor: S/ 1
+- Empresa: CORPORACION CCS EMPRESA INDIVIDUAL DE RESPONSABILIDAD LIMITADA | PARTICIPACIONES: 10000 | Valor: S/ 1
+- Empresa: ESTUDIO JURIDICO CARRASCO & ABOGADOS ASOCIADOS E.I.R.L. | PARTICIPACIONES: 10000 | Valor: S/ 1
+- Empresa: GRUPO MARC SAC | ACCIONES: 2500 | Valor: S/ 1
+- Empresa: CORPORACION IICAP SAC | ACCIONES: 7000 | Valor: S/ 1
+- Empresa: INSTITUTO IBEROAMERICANO DE INVESTIGACION Y GOBERNABILIDAD S.A.C. | ACCIONES: 9000 | Valor: S/ 1
+- Empresa: GRUPRO RCYM SAC | ACCIONES: 5000 | Valor: S/ 1
+
+
+========================================
+### Candidato: MARIA EDITH PAREDES VERDY (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARIA EDITH PAREDES VERDY
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATA UNIDO PERU (PDUP)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 10762074
+
+## Datos Personales
+- Fecha de Nacimiento: 19/06/1977
+- Lugar de Nacimiento: CUSCO, CUSCO, CUSCO
+- Domicilio: LIMA, LIMA, LOS OLIVOS
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: GERENTE - PROMOTORA en CENTRO PSICOLOGICO ESPECILIAZADO YUMAR
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- UNIVERSIDAD CESAR VALLEJO: PSICOLOGÍA ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: SECRETARÍA NACIONAL DE LA FAMILIA Y POBLACIONES VULNERABLES (PARTIDO DEMOCRATA UNIDO PERU (PDUP))
+- PARTIDARIO: 2021 a 0000: FUNDADOR (PARTIDO DEMOCRATA UNIDO PERU (PDUP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 15,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 18,000.00
+- Total Ingresos: S/ 33,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): MZ H1 LOTE 8 DPTO 29 - CONJUNTO HABITACIONAL EDWIN VASQUEZ CAM - DPTO: LIMA PROV: LIMA DIST: CARABAYLLO | Autovalúo: S/ 51084.72 | Valor: S/ 0 | Partida SUNARP: P01271760 | Nota: CARABAYLLO
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AWQ002  | Valor: S/ 54400
+
+## Titularidad en Empresas
+- Empresa: CENTRO PSICOLÓGICO ESPECIALIZADO YUMAR SAC | ACCIONES: 5000 | Valor: S/ 1
+
+
+========================================
+### Candidato: WILBERT GABINO SEGOVIA QUIN (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: WILBERT GABINO SEGOVIA QUIN
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATA UNIDO PERU (PDUP)
+**Región/Distrito Electoral:** CUSCO
+**Número:** 3
+**DNI:** 06246968
+
+## Datos Personales
+- Fecha de Nacimiento: 21/11/1966
+- Lugar de Nacimiento: CUSCO, CUSCO, CUSCO
+- Domicilio: CUSCO, CUSCO, SANTIAGO
+- Distrito Electoral: CUSCO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2018 a 2025: gerente general en GLOBAL CONSTRUCTORA Y CONSULTORA S.A.C
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: BACHILLER EN CONTABILIDAD | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: CONTADOR PUBLICO | Concluido: SÍ | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional Federico Villarreal | Especialidad: Maestría en administración y Gerencia Social | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: SECRETARÍA NACIONAL DE CAPACITACIÓN Y FORMACIÓN DE TALENTO HUMANO (PARTIDO DEMOCRATA UNIDO PERU (PDUP))
+- PARTIDARIO: 2006 a 0000: FUNDADOR (CALIDAD DE VIDA)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - RENACIMIENTO UNIDO NACIONAL
+- RENUNCIA: 2011 - PARTIDO POPULAR CRISTIANO - PPC
+
+## Relación de Sentencias
+- CIVIL / OBLIGACIONES: Materia de la Demanda: FAMILIA / ALIMENTARIA | Fallo / Pena: SENTENCIA
+- CIVIL / OBLIGACIONES: Materia de la Demanda: FAMILIA / ALIMENTARIA | Fallo / Pena: SENTENCIA
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 6,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 20,000.00
+- Total Ingresos: S/ 26,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN JUAN DE LURIGANCHO- MZ P LOTE 22 SECCION N° 2 - ASOCIACION PRO VIVIENDA GARAGAY (UNIDAD CAT | Autovalúo: S/ 88256.8 | Valor: S/ 310000 | Partida SUNARP: P02240361 | Nota: INDEPENDIZADO
+
+## Titularidad en Empresas
+- Empresa: GLOBAL CONSTRUCTORA Y CONSULTORA SAC | ACCIONES: 61800 | Valor: S/ 1
+- Empresa: FABRICA DE TEJIDOS AUROLASTIC SAC | ACCIONES: 8000 | Valor: S/ 1
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** POR SUCESION INTESTADA: 
+1)PREDIO TTOTORAPAMPA, CUSCO - 4850 mts²(20% DE PARTICIPACION) S/ 1,190,000.00.
+2)CASA PSJE. RAMON CASTILLA O.3. CUSCO (20 % DE PARTICIPACION) S/ 175,000.00.
+
+
+
+## ORGANIZACIÓN: PARTIDO DEMOCRATA VERDE
+============================================================
+
+========================================
+### Candidato: ALEX GONZALES CASTILLO (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ALEX GONZALES CASTILLO
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATA VERDE
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 09307547
+
+## Datos Personales
+- Fecha de Nacimiento: 24/11/1961
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, LA VICTORIA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2011 a 2014: PRESIDENTE en INSTITUTO DE ECOLOGIA POLITICA "ALTERNATIVA VERDE"
+- 2011 a 2018: PRESIDENTE en INSTITUTO DE ESTUDIOS JURIDICOS DERECTUM
+- 2019 a 2022: ALCALDE DISTRITAL en MUNICIPALIDAD DISTRITAL DE SAN JUAN DE LURIGANCHO
+- 2023 a 2024: PRESIDENTE en INSTITUTO DE ESTUDIOS JURIDICOS DERECTUM
+- 2021 a 2025: FUNDADOR Y PRESIDENTE DEL COMITE EJECUTIVO NACIONAL en PARTIDO DEMOCRATA VERDE
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: CONCILIACION EXTRAJUDICIAL (1)
+
+## Estudios Universitarios
+- UNIVERSIDAD INCA GARCILASO DE LA VEGA: ADMINISTRACION ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 0000: FUNDADOR (PARTIDO DEMOCRATA VERDE)
+- PARTIDARIO: 2025 a 0000: PRESIDENTE (PARTIDO DEMOCRATA VERDE)
+- ELECCIÓN: 2019 a 2022: ALCALDE(SA) DISTRITAL (PODEMOS POR EL PROGRESO DEL PERU)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2011 - MOVIMIENTO REGIONAL VOZ VERDE
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 36,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 36,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JAVIER PRADO OESTE NUM 1760 ESTAC 78   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 25287.39 | Valor: S/ 39600 | Partida SUNARP: 49030445
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JAVIER PRADO OESTE N° 1770 NUM 1770 DPTO 703 URB - SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 76024.39 | Valor: S/ 330000 | Partida SUNARP: 49030477
+- INMUEBLE (REGISTRO DE PREDIOS):       URB LOS GIRASOLES DE HUAMPANI LURIGANCHO - LIMA - LIMA | Autovalúo: S/ 34400 | Valor: S/ 231000 | Partida SUNARP: 11046136
+- INMUEBLE (REGISTRO DE PREDIOS): MZ 13 LOTE 13A    PBL.JOVEN VILLA POETA JOSE GALVEZ - PUEBLO JOVEN VILLA POETA JOSE GALVEZ-PARCELA'B' - DPTO: LIMA PROV: LIMA DIST: VILLA MARIA DEL TRIUNFO | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: P03261236 | Nota: No reconoce esta propiedad como suya.
+- INMUEBLE (REGISTRO DE PREDIOS): UBICACION RURAL SECTOR HUAMANMARCA / EL LLOQUE BLANCO COD.PREDIO 8_1959135_028116 AREA Ha. 0.2913 U.C. 028116 COCHORCO - SANCHEZ CARRION - LA LIBERTAD | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 11032744 | Nota: No reconoce esta propiedad como suya.
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LOS PINOS MZ P1 LOTE 21 URB PRIMAVERA COMAS - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 14237584 | Nota: No reconoce esta propiedad como suya.
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MANUEL ARRISUEÑO NRO. 683 URBANIZACION SANTA CATALINA - LA VICTORIA - LIMA - LIMA | Autovalúo: S/ 75581.66 | Valor: S/ 660000 | Nota: La escritura pública de propiedad esta en tramite ante la SUNARP.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BXI484  | Valor: S/ 0
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: PIU044  | Valor: S/ 0
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: M52811  | Valor: S/ 0
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: C55887  | Valor: S/ 0
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 4982MA  | Valor: S/ 0
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 4430OM  | Valor: S/ 0
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 8089JA  | Valor: S/ 0
+
+## Titularidad en Empresas
+- Empresa: ALEX EXPRESS COURIER S.A. | PARTICIPACIONES: 15300 | Valor: S/ 1
+- Empresa: EMPRESA DE COMUNICACIONES Y PUBLICIDAD ESTRATEGICA E.I.R.L. | ACCIONES: 20550 | Valor: S/ 1
+- Empresa: ESTRATEGICA CONSTRUCTURA DEL SUR E.I.R.L. | ACCIONES: 20000 | Valor: S/ 1
+- Empresa: AGC MOTORS E.I.R.L. | ACCIONES: 1000000 | Valor: S/ 1
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** MIEMBRO DEL CONSEJO DIRECTIVO DE INVERMET "Fondo Metropolitano de Inversiones". Periodo: 2019-2022
+MIEMBRO DEL CONSEJO DIRECTIVO DEL CONSEJO NACIONAL DEL AMBIENTE. Periodo: 2001-2007
+**INFORMACIÓN ADICIONAL:** Mototaxi (Vehículo de transporte menor) se entrego en parte de pago, por uso de cochera en la Provincia de Maynas y no han hecho la transferencia.
+
+
+========================================
+### Candidato: MARITZA DEL CARMEN ROSARIO MILAGROS SANCHEZ PERALES (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARITZA DEL CARMEN ROSARIO MILAGROS SANCHEZ PERALES
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATA VERDE
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 07254352
+
+## Datos Personales
+- Fecha de Nacimiento: 15/12/1968
+- Lugar de Nacimiento: LIMA, LIMA, JESUS MARIA
+- Domicilio: LIMA, LIMA, JESUS MARIA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2016 a 2024: PROFESORA NOMBRADA en IEE MERCEDES CABELLO DE CARBONERA
+- 2022 a 2025: COORDINADORA DEL CAPITULO PERU en ONG NATIONAL HUMAN RIGHTS NETWORK
+- 2023 a 2023: ESCUELA DE POSGRADO en UNIVERSIDAD NACIONAL DE INGENIERIA
+- 2021 a 2022: DIRECTORA DE LA DRELM en DIRECCION REGIONAL DE EDUCACION DE LIMA METROPOLITANA
+- 2019 a 2020: SUBDIRECTORA DE GEST. DE MAT. EDUCATIVO en INSTITUTO NACIONAL DE DEFENSA CIVIL
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Federico Villarreal | Grado: LICENCIADA EN EDUCACION | Concluido: SÍ | Año de obtención: 2010
+- Universidad: Universidad Nacional Federico Villarreal | Grado: BACHILLER EN EDUCACION | Concluido: SÍ | Año de obtención: 2008
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSITAT DE VALENCIA | Especialidad: TÍTULO OFICIAL DE MÁSTER UNIVERSITARIO EN PSICOLOGÍA DE LA EDUCACIÓN Y DESARROLLO HUMANO EN CONTEXTOS MULTICULTURALES POR LA UNIVERSITAT DE VALÉNCIA | Grado: MAGISTER | Año de obtención: 2015
+- Centro de Estudio: UNIVERSIDAD DE CIENCIAS PEDAGÓGICAS “ENRIQUE JOSÉ VARONA” | Especialidad: TÍTULO DE MÁSTER EN EDUCACIÓN, MENCIÓN EDUCACIÓN DE LA CREATIVIDAD | Grado: MAGISTER | Año de obtención: 2017
+- Centro de Estudio: CENTRO UNIVERSITARIO VILLANUEVA ADSCRITO A LA UNIVERSIDAD COMPLUTENSE DE MADRID | Especialidad: TÍTULO PROPIO DEL GRADO DE MÁSTER EN EDUCACIÓN EN LA ESPECIALIDAD DE ASESORAMIENTO EDUCATIVO FAMILIAR | Grado: MAGISTER | Año de obtención: 2019
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - AHORA NACION - AN
+- RENUNCIA: 2021 - ALIANZA PARA EL PROGRESO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 10,231.65
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 10,231.65
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** Con Resolución Directoral N° 05948-2024-UGEL02 del 22 de mayo de 2024, ceso en el Magisterio Nacional, a mi solicitud, con fecha 31 de marzo de 2024. Se me reconoce y abona la Remuneración Compensatorio por Tiempo de Servicios, declarada en el numeral VIII. Jubilación anticipada en 2025.
+
+
+========================================
+### Candidato: FELIX MEDARDO MURAZZO CARRILLO (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: FELIX MEDARDO MURAZZO CARRILLO
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATA VERDE
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 09453366
+
+## Datos Personales
+- Fecha de Nacimiento: 31/03/1951
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, LA MOLINA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Escuela de Oficiales de la Policía Nacional del Perú | Grado: BACHILLER EN ADMINISTRACION Y CIENCIAS POLICIALES | Concluido: SÍ | Año de obtención: 2010
+- Universidad: Escuela de Oficiales de la Policía Nacional del Perú | Grado: LICENCIADO EN ADMINISTRACION Y CIENCIAS POLICIALES | Concluido: SÍ | Año de obtención: 2010
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 1988
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 1988
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Inca Garcilaso de la Vega Asociación Civil | Especialidad: MAESTRO EN DERECHO PENAL | Grado: MAGISTER | Año de obtención: 2006
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: MENCION EN DERECHO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 102,876.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 102,876.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (CASA): CALLE PACAICASA 160 URBANIZACION PORTADA DEL SOL ETAPA II | Autovalúo: S/ 277264.83 | Valor: S/ 1110000 | Partida SUNARP: 1174251 | Nota: Propiedad también a nombre de Marcela Estela Vásquez Mackenzy de Murazzo con DNI 25550364
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AXT291  | Valor: S/ 166500
+
+## Titularidad en Empresas
+- Empresa: MURAZZO CONSULTORES S.A.C. | ACCIONES: 500 | Valor: S/ 1
+- Empresa: MURAZZO REAL SECURITY S.A.C. | ACCIONES: 58050 | Valor: S/ 1
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** Ingreso proviene de pensión y ahorros.
+**INFORMACIÓN ADICIONAL:** Expediente 00125-2023-Proceso por presunto delito de desaparición forzada en agravio del Investigado no habido y procesado por delito de terrorismo Genaro Villegas Namuche, supuestamente ocurrido el 2 de octubre de 1992 en Pira (hace 33 años). Ante el Decimo Juzgado de Investigacion Preparatoria Nacional. El estado de la causa en que se encuentra en casación de la Resolución 21 de la Quinta Sala Penal de Apelaciones Nacional, apelando a la Resolución número 10 del Décimo Juzgado de Investigación
+
+
+
+## ORGANIZACIÓN: PARTIDO DEMOCRATICO FEDERAL (PDF)
+============================================================
+
+========================================
+### Candidato: ARMANDO JOAQUIN MASSE FERNANDEZ (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ARMANDO JOAQUIN MASSE FERNANDEZ
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATICO FEDERAL (PDF)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 08255194
+
+## Datos Personales
+- Fecha de Nacimiento: 13/06/1959
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2016 a 2025: Medico en Centro Médico de Guardia
+- 1999 a 2025: Presidente/Secretario General en APDAYC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2007
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: BACHILLER EN DERECHO Y CIENCIAS POLITICAS | Concluido: SÍ | Año de obtención: 2006
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: Médico Cirujano | Concluido: SÍ | Año de obtención: 1988
+
+## Estudios de Posgrado
+- Centro de Estudio: Pontificia Universidad Católica del Perú | Especialidad: MAGISTER EN ADMINISTRACION ESTRATEGICA DE EMPRESAS | Grado: MAGISTER | Año de obtención: 
+- Centro de Estudio: Pontificia Universidad Católica Del Perú | Especialidad: Maestria en Propiedad Intelectual y Competencia | Grado:  | Año de obtención: 
+- Centro de Estudio: Universidad Europea de Madrid | Especialidad: Magister Derecho Digital Tecnológico | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: COMISIÓN POLÍTICA - MIEMBRO (PARTIDO DEMOCRATICO FEDERAL (PDF))
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO DEMOCRATICO FEDERAL (PDF))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2007 - ARMANDO EL PROGRESO
+
+## Relación de Sentencias
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: SOBRESEIDA | Tipo: OTRO | Cumplimiento: 
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: ABSUELTO | Tipo: OTRO | Cumplimiento: 
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 572,941.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 109,685.00
+- Total Ingresos: S/ 682,626.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA PROLONGACION AVIACION NUM 4882-4884   URB RESIDENCIAL HIGUERETA - CUARTA ETAPA SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 381762.66 | Valor: S/ 2210000 | Partida SUNARP: 44794268
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON JR ELIAS AGUIRRE # 238 Y AV BOLOGNESI 611-CUARTO PISO NUM 238 OFIC 408 URB CASCO URBANO CHIMBOTE - SANTA - ANCASH | Autovalúo: S/ 25000 | Valor: S/ 84250 | Partida SUNARP: 02002592
+- INMUEBLE (LIBRO DE ASENTAMIENTOS HUMANOS):   MZ B' LOTE 13 AA.HH CRUCE EL MILAGRO SAN PEDRO DE LLOC - PACASMAYO - LA LIBERTAD | Autovalúo: S/ 15000 | Valor: S/ 50000 | Partida SUNARP: 04009512
+- INMUEBLE (REGISTRO DE PREDIOS): MZ 18 LOTE 13 - PUEBLO JOVEN NICOLAS DE PIEROLA - DPTO: LIMA PROV: LIMA DIST: LURIGANCHO | Autovalúo: S/ 130000 | Valor: S/ 606600 | Partida SUNARP: P02108466
+- INMUEBLE (REGISTRO DE PREDIOS): MORROPON-CHULUCANAS- MZ E2 LOTE 17 - CENTRO POBLADO CIUDAD DE CHULUCANAS SECTOR III | Autovalúo: S/ 40000 | Valor: S/ 168500 | Partida SUNARP: P15069725
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE CHANCAY - LAMBAYEQUE/SECTOR LA CALERITA/PREDIO LA CALERITA COD.PRED. 7_6409245_108199 AREA Ha. 8.5178 U.C. 108199 TUMAN - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 35774.76 | Valor: S/ 71000 | Partida SUNARP: 02300641 | Nota: Autoavaluo al 2021
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE CHANCAY - LAMBAYEQUE/SECTOR LA CALERITA/PREDIO TUMAN - SECTOR LA CALERITA COD.PRED. 7_6409245_58952 AREA Ha. 7.6687 U.C. 58952 TUMAN - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 32208.54 | Valor: S/ 59800 | Partida SUNARP: 02294822 | Nota: Autoavaluo al 2021
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE CHANCAY - LAMBAYEQUE/SECTOR LA CALERITA/PREDIO TUMAN SECTOR LA CALERITA COD.PRED. 7_6409245_58950 AREA Ha. 7.3942 U.C. 58950 TUMAN - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 31055.64 | Valor: S/ 72000 | Partida SUNARP: 02293945 | Nota: Autoavaluo al 2021
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE CHANCAY - LAMBAYEQUE/SECTOR LA CALERITA/PREDIO TUMAN - SECTOR LA CALERITA COD.PRED. 7_6409245_58913 AREA Ha. 7.1077 U.C. 58913 TUMAN - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 29852.34 | Valor: S/ 64000 | Partida SUNARP: 02296136 | Nota: Autoavaluo al 2021
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE CHANCAY - LAMBAYEQUE/SECTOR LA CALERITA/PREDIO TUMAN - SECTOR LA CALERITA COD.PRED. 7_6409245_18995 AREA Ha. 5.8907 U.C. 18995 TUMAN - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 24740.94 | Valor: S/ 60000 | Partida SUNARP: 02295259 | Nota: Autoavaluo al 2021
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE ZAÑA/ SECTOR LA CALERITA/ LA CALERITA COD.PRED. 7_6409245_108197 AREA Ha. 7.8936 U.C. 108197 ZAÑA - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 26578.8 | Valor: S/ 67400 | Partida SUNARP: 11024898 | Nota: Autoavaluo al 2024
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA PETIT THOUARS NUM 5029 DPTO 604 -  SEXTO PISO   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 133856 | Valor: S/ 606600 | Partida SUNARP: 12987768
+- INMUEBLE (Terreno): Calle Los Incas 655 Máncora - Talara. | Autovalúo: S/ 15777.11 | Valor: S/ 51000 | Nota: CON CONTRATO PRIVADO DE COMPRA VENTA ANTE NOTARIO PUBLICO COLEGIADO- NOTARIA TARAZONA, LIMA-MIRAFLORES. AUTOAVALUO 2018.
+- INMUEBLE (Inmueble): Jr. Galeano 840 Urb. Los Rosales - Santiago de Surco. | Autovalúo: S/ 254556.72 | Valor: S/ 1853500 | Partida SUNARP: 44533383
+- INMUEBLE (TERRENO AGRICOLA): CORRAL DE ARENA OLMOS - LAMBAYEQUE. | Autovalúo: S/ 1000 | Valor: S/ 54000 | Nota: PARTIDA 11256046 ASIENTO C002. - TITULO 2018-00445086.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: EG6326  | Valor: S/ 5000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: EO7367  | Valor: S/ 1500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BSG892  | Valor: S/ 75000
+- MUEBLE (Automóvil): Placa: JO9931 | Valor: S/ 4000
+- MUEBLE (Camioneta Rural): Placa: RO9027 | Valor: S/ 6000
+
+## Titularidad en Empresas
+- Empresa: PRODUCCIONES IEMPSA SAC. | ACCIONES: 959879 | Valor: S/ 1
+- Empresa: DISVENSA - DISCOS Y VENTAS S.A. | ACCIONES: 34304 | Valor: S/ 1
+- Empresa: RANCHO PANCHO SAC. | ACCIONES: 500 | Valor: S/ 1
+- Empresa: AMSSE | ACCIONES: 2250 | Valor: S/ 1
+- Empresa: MEDICO DE GUARDIA SAC. | ACCIONES: 4900 | Valor: S/ 1
+
+
+========================================
+### Candidato: VIRGILIO ACUÑA PERALTA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: VIRGILIO ACUÑA PERALTA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATICO FEDERAL (PDF)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 16484970
+
+## Datos Personales
+- Fecha de Nacimiento: 03/01/1951
+- Lugar de Nacimiento: CAJAMARCA, CHOTA, TACABAMBA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2022 a 2023: VICE MINISTRO en MINISTERIO DE TRANSPORTES Y COMUNICACIONES
+- 2018 a 2022: GERENTE GENERAL en UNIVERSIDAD DE LAMBAYEQUE
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Cajamarca | Grado: INGENIERO CIVIL | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Nacional de Cajamarca | Grado: BACHILLER EN INGENIERIA CIVIL | Concluido: SÍ | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional de Trujillo | Especialidad: DOCTOR EN PLANIFICACIÓN Y GESTIÓN | Grado: DOCTOR | Año de obtención: 2014
+- Centro de Estudio: Universidad de San Martín de Porres | Especialidad: MAESTRO EN GOBERNABILIDAD | Grado: MAGISTER | Año de obtención: 2005
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: COMISIÓN POLÍTICA - PRESIDENTE (PARTIDO DEMOCRATICO FEDERAL (PDF))
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO DEMOCRATICO FEDERAL (PDF))
+- ELECCIÓN: 2011 a 2016: CONGRESISTA (ALIANZA SOLIDARIDAD NACIONAL)
+- ELECCIÓN: 2003 a 2006: REGIDOR(A) PROVINCIAL (ALIANZA ELECTORAL UNIDAD NACIONAL)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2020 - MOVIMIENTO REGIONAL CONSTRUYENDO
+- RENUNCIA: 2015 - RENOVACION POPULAR
+
+## Relación de Sentencias
+- CIVIL / OBLIGACIONES: Materia de la Demanda: CONTRACTUAL | Fallo / Pena: FUNDADO , PAGAR SUMA DE DINERO POR AVAL
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 36,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 36,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):     ESTAC IONAMIENTO 63   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 21805.13 | Valor: S/ 45000 | Partida SUNARP: 41278099
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA CAMINO REAL NUM 985 DPTO 1401   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 173884.71 | Valor: S/ 500000 | Partida SUNARP: 41305819
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON ICA Y JR. CAMANA NUM 181-193-199 Y 421     CERCADO - LIMA - LIMA | Autovalúo: S/ 320000 | Valor: S/ 1500000 | Partida SUNARP: 49038129 | Nota: El predio inscrito en la P.E  N°. 13703059 SUNARP- LIMA , NO ME PERTENECE. Lo transferi a Javier Edmundo Soto Castillo, por escritura del 02/11/2025  y aclaratoria de fecha 22/12/2016, ambas en notaria Becerra Palomino-Lima, y esta inscrito en el asiento C 00002, de dicha partida;tal como se corrobora en la PE 49038129, de donde nace la independizacion del predio fecha 14/09/2016. Es decir el predio de la partida 49038129 fue trasladado por independización a la partida 13703059.
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA MIGUEL GRAU, JOSE LEONARDO ORTIZ, FRANCISCO CABRERA Y PROLONG. ELVIRA GARCIA Y GARCIA   LOTE 7   CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 1135017.26 | Valor: S/ 2800000 | Partida SUNARP: 02003624
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-101 TIENDA A-114 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 35046.57 | Valor: S/ 92000 | Partida SUNARP: 02010864
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-107 DPTO A-120 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 28198.91 | Valor: S/ 75000 | Partida SUNARP: 02010870
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-110 TIENDA A-123 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 29321.48 | Valor: S/ 82300 | Partida SUNARP: 02010873
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-112 TIENDA A-125 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 29321.48 | Valor: S/ 78000 | Partida SUNARP: 02010875
+- INMUEBLE (REGISTRO DE PREDIOS):     SUB LOTE 8-C EDIF GRAN PLAZA CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 327691.99 | Valor: S/ 1250000 | Partida SUNARP: 02033942
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE JOSE FRANCISCO CABRERA   SUB LOTE 4-B   CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 186425.25 | Valor: S/ 520000 | Partida SUNARP: 02102178
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-102 TIENDA A-115 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 28569.36 | Valor: S/ 91000 | Partida SUNARP: 11003569
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-103 TIENDA A-116 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 33991.36 | Valor: S/ 98000 | Partida SUNARP: 11003570
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-104 TIENDA A-117 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 28569.36 | Valor: S/ 88000 | Partida SUNARP: 11003571
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-105 TIENDA A-118 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 36416.11 | Valor: S/ 110000 | Partida SUNARP: 11003572
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-106 TIENDA A-119 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 36056.88 | Valor: S/ 125000 | Partida SUNARP: 11003573
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-108 TIENDA A-121 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 30275.66 | Valor: S/ 92000 | Partida SUNARP: 11003574
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-109 TIENDA A-122 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 27154.92 | Valor: S/ 110000 | Partida SUNARP: 11003575
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355-11 TIENDA A-124 EDIF JOSE LEONARDO ORTIZ CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 35248.64 | Valor: S/ 102000 | Partida SUNARP: 11003577
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA MIGUEL GRAU NUM 350 DPTO A-311 SECTOR GRAN  PLAZA CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 82950 | Valor: S/ 230000 | Partida SUNARP: 11003578
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE LEONARDO ORTIZ NUM 355 PISO 2° SECCION B-201 3° ETAPA EDIF COMERCIAL CHICLAYO - CHICLAYO - LAMBAYEQUE | Autovalúo: S/ 4726521.83 | Valor: S/ 10000000 | Partida SUNARP: 11012761
+- INMUEBLE (CASA): MZ. L LT. 20 URB. SAN NICOLAS TRUJILLO | Autovalúo: S/ 166252.42 | Valor: S/ 400000 | Nota: PARTIDA N° 03090431.
+ADQUIRIDO POR SUCESION INTESTADA.
+ESTE PREDIO LO POSEO JUNTO CON MIS 11 HERMANOS, POR SUCESION INTESTADA DE MI PADRE HECTOR ACUÑA CABRERA.
+- INMUEBLE (TERRENO): MZ L, LT 21 URB. SAN NICOLAS TRUJILLO | Autovalúo: S/ 42743.98 | Valor: S/ 140000 | Nota: PARTIDA N° 03094216.
+ADQUIRIDO POR SUCESION INTESTADA.
+ESTE PREDIO LO POSEO JUNTO CON MIS 11 HERMANOS, POR SUCESION INTESTADA DE MI PADRE HECTOR ACUÑA CABRERA.
+- INMUEBLE (DEPARTAMENTO): AV. MIGUEL GRAU 350 DPTO/ SE A 311, SECTOR GRAN PLAZA CHICLAYO | Autovalúo: S/ 81942 | Valor: S/ 280000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: M7Q862  | Valor: S/ 12000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D8O359  | Valor: S/ 18000
+
+## Titularidad en Empresas
+- Empresa: FEED HUNTED SAC | ACCIONES: 760 | Valor: S/ 1
+- Empresa: UNIVERSIDAD DE LAMBAYEQUE SAC | ACCIONES: 506225 | Valor: S/ 10
+- Empresa: CORPORACION UNIVERSITARIA DE LA COSTA SAC | ACCIONES: 99927 | Valor: S/ 10
+- Empresa: EDIFICACIONES DE LA COSTA S.A. | ACCIONES: 4819675 | Valor: S/ 1
+- Empresa: PLATAFORMA VIRTUAL | ACCIONES: 377800 | Valor: S/ 1
+
+
+========================================
+### Candidato: LYDIA LOURDES DIAZ PABLO (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: LYDIA LOURDES DIAZ PABLO
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATICO FEDERAL (PDF)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 06752545
+
+## Datos Personales
+- Fecha de Nacimiento: 15/08/1964
+- Lugar de Nacimiento: TUMBES, TUMBES, TUMBES
+- Domicilio: LIMA, LIMA, ATE
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1994 a 2025: GERENTE DE TESORERÍA en ASOCIACIÓN PERUANA DE AUTORES Y COMPOSITORES
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad de San Martín de Porres: BACHILLER EN CIENCIAS FINANCIERAS Y CONTABLES ()
+- Universidad de San Martín de Porres: CONTADOR PUBLICO ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: TESORERO TITULAR  (PARTIDO DEMOCRATICO FEDERAL (PDF))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 161,901.34
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 161,901.34
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): PASAJE CUBA MZ 2 LOTE 3 URB LAS AMERICAS YURIMAGUAS - ALTO AMAZONAS - LORETO | Autovalúo: S/ 10000 | Valor: S/ 35000 | Partida SUNARP: 11004121
+- INMUEBLE (REGISTRO DE PREDIOS):     AREA Ha. 14 HAS. 5100M2   RUPA RUPA - LEONCIO PRADO - HUANUCO | Autovalúo: S/ 40000 | Valor: S/ 125000 | Partida SUNARP: 11004380
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ H LOTE N°25 UNIDAD INMOBILIARIA N° 2- SEGUNDO PISO FUNDO PLATANAL DE LA MERCED O JULITA ATE - LIMA - LIMA | Autovalúo: S/ 73977.48 | Valor: S/ 375000 | Partida SUNARP: 13325871
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AFM160  | Valor: S/ 32000
+
+
+
+## ORGANIZACIÓN: PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU)
+============================================================
+
+========================================
+### Candidato: GEORGE PATRICK FORSYTH SOMMER (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: GEORGE PATRICK FORSYTH SOMMER
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU)
+**Región/Distrito Electoral:** LIMA
+**Número:** 1
+**DNI:** 41265978
+
+## Datos Personales
+- Fecha de Nacimiento: 20/06/1982
+- Lugar de Nacimiento: CARACAS, , 
+- Domicilio: LIMA, LIMA, LA VICTORIA
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2025: GERENTE GENERAL en ALHAMBRA INVERSIONES S.R.L
+- 2019 a 2020: ALCALDE DISTRITAL en MUNICIPALIDAD DE LA VICTORIA
+- 2012 a 2020: REPRESENTANTE DE CREDITO FISCAL en CLUB ALIANZA LIMA
+- 2017 a 2025: GERENTE GENERAL en LOS M SAC
+- 2008 a 2016: FUTBOLISTA PROFESIONAL en CLUB ALIANZA LIMA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Peruana de Ciencias Aplicadas S.A.C. | Grado: BACHILLER EN ADMINISTRACIÓN DE EMPRESAS | Concluido: SÍ | Año de obtención: 2021
+- Universidad: UNIVERSIDAD DE SAN MARTIN DE PORRES | Grado: no concluido | Concluido: NO | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad del Pacífico | Especialidad: MAGÍSTER EN ADMINISTRACIÓN | Grado: MAGISTER | Año de obtención: 2023
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2011 a 2014: REGIDOR(A) DISTRITAL (PARTIDO POPULAR CRISTIANO - PPC - UNIDAD NACIONAL)
+- ELECCIÓN: 2019 a 2022: ALCALDE(SA) DISTRITAL (PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - VICTORIA NACIONAL
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 244,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 244,000.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: A2I249  | Valor: S/ 2000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 25359C  | Valor: S/ 40000
+
+## Titularidad en Empresas
+- Empresa: ALHAMBRA INVERSIONES S.R.L | PARTICIPACIONES: 500 | Valor: S/ 1
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** La empresa: LOS M SAC se encuentra en la actualidad con Baja de Oficio
+**TRAYECTORIA PARTIDARIA Y/O POLÍTICA DE DIRIGENTE:** Ocupe el cargo hasta octubre del 2020
+**INFORMACIÓN ADICIONAL:** LAS SIGUIENTES EMPRESAS HE TENIDO ACCIONES PERO NO DESARROLLAN ACTIVIDAD ECONOMICA Y/O SE ENCUENTRAN CON BAJA DE OFICIO EN SUNAT: NEGOCIOS PARALELOS SAC, ALIANZA DE INVERSIONES SAC, HNOS FORSYTH SAC, IMKA GASTRO SOCIEDAD ANONIMA CERRADA, GFS TEC. SOCIEDAD ANONIMA CERRADA-GFS TEC. SAC, INVERSIONES F.B.G SAC.  LOS M SAC
+
+
+========================================
+### Candidato: JOHANNA GABRIELA LOZADA BALDWIN (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JOHANNA GABRIELA LOZADA BALDWIN
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU)
+**Región/Distrito Electoral:** LA LIBERTAD
+**Número:** 2
+**DNI:** 46195162
+
+## Datos Personales
+- Fecha de Nacimiento: 25/12/1988
+- Lugar de Nacimiento: LA LIBERTAD, TRUJILLO, TRUJILLO
+- Domicilio: LA LIBERTAD, TRUJILLO, VICTOR LARCO HERRERA
+- Distrito Electoral: LA LIBERTAD
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2025: ASESORA INDEPENDIENTE en ASESORA EN MATERIA ADMINISTRATIVA
+- 2023 a 2025: DIRECTOR Y GERENTE DE OPERACIONES en WHY NOT EVENTOS Y PRODUCCIONES S.A.C.
+- 2020 a 2023: ASISTENTE ADMINISTRATIVO en JM AUDITORES & CONSULTORES SOCIEDAD CIVIL
+- 2011 a 2013: ADMINISTRADORA en POLLERIA MR CAPITAN CHICKEN GRILL
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: ADMINISTRACIÓN DE EMPRESAS ()
+
+## Estudios Universitarios
+- UNIVERSIDAD PRIVADA ANTENOR ORREGO: DERECHO ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 2025: SECRETARIA NACIONAL DE LA MUJER Y DESARROLLO  (PARTIDO POLÍTICO PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU))
+- PARTIDARIO: 2025 a 2025: SECRETARIA NACIONAL DE DESCENTRALIZACIÓN DE GOBIERNOS REGIONALES Y LOCALES (PARTIDO POLÍTICO PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 27,000.00
+- Renta Individual Privada: S/ 1,036,495.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 1,063,495.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): ZONA: ZONA REGISTRAL V - SEDE TRUJILLO; OFICINA: TRUJILLO | Autovalúo: S/ 80000 | Valor: S/ 235536 | Partida SUNARP: P14043362
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AFA889  | Valor: S/ 40000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D1A381  | Valor: S/ 10000
+
+## Titularidad en Empresas
+- Empresa: MR CAPITAN EIRL
+- Empresa: MR. CAPITAN CHICKEN GRILL SAC | ACCIONES: 10000 | Valor: S/ 10000
+- Empresa: WHY NOT EVENTOS Y PRODUCCIONES SAC | ACCIONES: 1000 | Valor: S/ 1000
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** CONSTANCIA - OFICINA DE PARTICIPACIÓN, PROYECTOS Y ENLACE CON EL CIUDADANO DEL CONGRESO DE LA REPUBLICA, POR SU PARTICIPACIÓN EN EL CURSO: "MUJER: DERECHAS Y OPORTUNIDADES", QUE SE REALIZO EN EL MES DE DICIEMBRE DEL 2019 - LIMA.
+
+DIPLOMADO EN POLITICAS PUBLICAS GESTIÓN ESTATAL - IPEAP.
+DIPLOMADO EN SISTEMA ADMINISTRATIVO SIAF - APEAP.
+**FORMACIÓN ACADÉMICA:** UNIVERSIDAD NACIONAL SANTIAGO ANTUNEZ DE MAYOLO - ESPECIALIZACIÓN EN DERECHO ADMINISTRATIVO -2023 ESCUELA DE POTS GRADO DE LA UNIVERSIDAD NACIONAL DE TRUJILLO / SERVICIOS GENERALES DE ESPECIALIZACIÓN EDUCACIONAL "AMERICA". PROGRAMA DE ESPECIALIZACIÓN DE EXTENCION UNIVERSITARIA EN GESTIÓN PUBLICA - 2018, CERTIFICADO - RED MUNDIAL DE JOVENES POLITICOS POR SU PARTICIPACIÓN EN EL DEBATE "RUMBO AL CONGRESO 2020"
+**TRAYECTORIA PARTIDARIA Y/O POLÍTICA DE DIRIGENTE:** SECRETARIA GENERAL REGIONAL DE LA LIBERTAD 2024 - 2028
+
+## Anotaciones Marginales
+- 
+- 
+
+
+========================================
+### Candidato: HERBE OLAVE UGARTE (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: HERBE OLAVE UGARTE
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU)
+**Región/Distrito Electoral:** CUSCO
+**Número:** 3
+**DNI:** 25321515
+
+## Datos Personales
+- Fecha de Nacimiento: 20/06/1975
+- Lugar de Nacimiento: CUSCO, URUBAMBA, URUBAMBA
+- Domicilio: CUSCO, URUBAMBA, URUBAMBA
+- Distrito Electoral: CUSCO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: CONSEJERO REGIONAL en GOBIERNO REGIONAL DE CUSCO
+- 2018 a 2022: DOCENTE en SAN ISIDRO LABRADOR - UGEL URUBAMBA
+- 2017 a 2018: DOCENTE FORMADOR ASESOR en UNIVERSIDAD ANTONIO RUIZ MONTOYA
+- 2015 a 2015: DOCENTE FORMADOR ASESOR en UNIVERSIDAD SAN ANTONIO DE ABAD DEL CUSCO
+- 2013 a 2014: DIRECTOR en UGEL- CARAVELI AREQUIPA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: PROFESOR DE EDUCACION PRIMARIA (1)
+
+## Estudios Universitarios
+- Escuela de Periodismo Jaime Bausate y Meza: BACHILLER EN PERIODISMO ()
+- Escuela de Periodismo Jaime Bausate y Meza: LICENCIADO EN PERIODISMO ()
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2011 a 2014: REGIDOR(A) PROVINCIAL (FUERZA AREQUIPEÑA)
+- ELECCIÓN: 2022 a 2026: CONSEJERO(A) REGIONAL (PARTIDO DEMOCRATICO SOMOS PERU (SOMOS PERU))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 47,100.00
+- Otro Ingreso Privado: S/ 6,000.00
+- Total Ingresos: S/ 53,100.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: MH11725 | Valor: S/ 2000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: X5N663  | Valor: S/ 74000
+
+
+
+## ORGANIZACIÓN: PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA)
+============================================================
+
+========================================
+### Candidato: LUIS FERNANDO OLIVERA VEGA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: LUIS FERNANDO OLIVERA VEGA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 06280714
+
+## Datos Personales
+- Fecha de Nacimiento: 26/07/1958
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: DIRECTOR DE ECONOMIA Y COOPERACION INTERNACIONAL en ASOCIACION AKUY UKUKU
+- 2008 a 2025: PRESIDENTE en CONSEJO EMPRESARIAL DEL PERU EN ESPAÑA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad del Pacífico: BACHILLER EN CIENCIAS CON MENCION EN ADMINISTRACION ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: PRESIDENTE DEL PARTIDO (PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA))
+- PARTIDARIO: 2020 a 0000: FUNDADOR (PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA))
+- ELECCIÓN:  a : 1 (FRENTE INDEPENDIENTE MORALIZADOR)
+- ELECCIÓN: 2000 a 2001: CONGRESISTA (FRENTE INDEPENDIENTE MORALIZADOR)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 0.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):         SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 2801.54 | Valor: S/ 25000 | Partida SUNARP: 41432381
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE JOSE GRANDA NUM 105 DPTO 14 QUINTO PISO   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 197834.2 | Valor: S/ 2000000 | Partida SUNARP: 41432470
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE RODOLFO RUTTE NUM 591     MAGDALENA DEL MAR - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 15000 | Partida SUNARP: 46669568 | Nota: ESTACIONAMIENTO
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BOQ988  | Valor: S/ 15000
+
+## Información Adicional
+**FORMACIÓN ACADÉMICA:** UNIVERSIDAD COMPLUTENSE DE MADRID
+MASTER OFICIAL EN RELACIONES INTERNACIONALES
+AÑO 2008 CON TITULO EXPEDIDO NO REGISTRADO EN SUNEDU
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** PARTICIPACION EN YORKSHIRE & BENEL ASESORES Y CONSULTORES POR 225,000 NUEVOS SOLES. 
+AÑO 2024 MUTUO HIPOTECARIO SOBRE DEPARTAMENTO Y ESTACIONAMIENTO DE JOSE GRANDA 105-14 SAN ISIDRO POR 87,500 NUEVOS SOLES (USD$ 25,000) 
+AÑO 2025 BONO DE RECONOCIMIENTO FONDO DE PENSIONES POR 118,776 NUEVOS SOLES
+
+
+========================================
+### Candidato: ELIZABETH MARIA DEL ROSARIO LEON CHINCHAY (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ELIZABETH MARIA DEL ROSARIO LEON CHINCHAY
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 16121633
+
+## Datos Personales
+- Fecha de Nacimiento: 23/04/1966
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SAN MIGUEL
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2011 a 2025: INGENIERA CIVIL en E.L. ASESORES Y CONSULTORES
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Ingeniería | Grado: BACHILLER EN CIENCIAS CON MENCION EN INGENIERIA CIVIL | Concluido: SÍ | Año de obtención: 
+- Universidad: Universidad Nacional de Ingeniería | Grado: TITULO PROFESIONAL DE INGENIERO CIVIL | Concluido: SÍ | Año de obtención: 1994
+
+## Estudios de Posgrado
+- Centro de Estudio: CENTRO DE ALTOS ESTUDIOS NACIONALES | Especialidad: GESTION DE RIESGO DE DESASTRES | Grado: MAGISTER | Año de obtención: 2023
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: DOCTORADO EN POLITICAS PUBLICAS Y GESTION INTEGRADA DE RIESGO DE DESASTRES
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: SECRETARIO NACIONAL DE ECONOMÍA (PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA))
+- PARTIDARIO: 2020 a 0000: FUNDADOR (PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 21,270.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 127,500.00
+- Otro Ingreso Público: S/ 3,849.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 152,619.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN MIGUEL- JR CORONELFRANCISCO BOLOGNESI MZ B3 LOTE 8 DPTO 203  GRUPO GRUPOS A,B1,B2,B3 - CONJ | Autovalúo: S/ 43663.41 | Valor: S/ 43663.41 | Partida SUNARP: P03143915
+
+## Titularidad en Empresas
+- Empresa: E.L. ASESORES Y CONSULTORES | PARTICIPACIONES: 100 | Valor: S/ 230082
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** CAMIONETA HILUX BZC-800 AÑO 2024 $45,500 DOLARES PARTIDA REGISTRAL 55187109 TITULAR E.L.ASESORES Y CONSULTORES
+
+
+========================================
+### Candidato: CARLOS RICARDO CUARESMA SANCHEZ (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CARLOS RICARDO CUARESMA SANCHEZ
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 23962652
+
+## Datos Personales
+- Fecha de Nacimiento: 08/10/1951
+- Lugar de Nacimiento: APURIMAC, ABANCAY, ABANCAY
+- Domicilio: CUSCO, CUSCO, WANCHAQ
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1995 a 2025: Periodista-empresario en Empresa radiodifusora com. Prensa al día SAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- UNIVERSIDAD NACIONAL DE SAN ANTONIO ABAD: no declara ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: REPRESENTANTE LEGAL (PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA))
+- PARTIDARIO: 2023 a 0000: SECRETARIO GENERAL NACIONAL (PARTIDO FRENTE DE LA ESPERANZA 2021 (FRENTE DE LA ESPERANZA))
+- ELECCIÓN:  a : 1 (FRENTE INDEPENDIENTE MORALIZADOR)
+- ELECCIÓN: 2003 a 2006: GOBERNADOR(A) REGIONAL (FRENTE INDEPENDIENTE MORALIZADOR)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2015 - ALIANZA PARA EL PROGRESO
+- RENUNCIA: 2013 - PARTIDO DEMOCRATICO SOMOS PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 8,000.00
+- Renta Individual Privada: S/ 3,500.00
+- Otro Ingreso Público: S/ 15,000.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 26,500.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL PREDIO RUSTICO DENOMINADO HUASAHUARA   AREA Ha. 5.30 HAS U.C. 20412 CUSCO - CUSCO - CUSCO | Autovalúo: S/ 39560 | Valor: S/ 80000 | Partida SUNARP: 02002150 | Nota: Por acciones .
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ E LOTE 1 URB EL PERIODISTA SAN JERONIMO - CUSCO - CUSCO | Autovalúo: S/ 457000 | Valor: S/ 5000000 | Partida SUNARP: 11032321
+- INMUEBLE (Terreno .): AAHH Mirador Cusco | Autovalúo: S/ 6800 | Valor: S/ 8000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: X4G681  | Valor: S/ 5000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: X1X419  | Valor: S/ 25000
+
+## Titularidad en Empresas
+- Empresa: Emp. radiodif.com.prensa al dia SAC | ACCIONES: 120 | Valor: S/ 120000
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** La empresa cuenta con autorizaciones o licencias del Ministerio de transportes y comunicaciones, para el canal de televisión 47, radioemisoras en AM y FM en Cusco, Espinar, Paucartambo y Echarati y sus respectivos equipos, habiendo transferido los de Quillabamba y SIcuani.
+
+
+
+## ORGANIZACIÓN: PARTIDO MORADO (PM)
+============================================================
+
+========================================
+### Candidato: MESIAS ANTONIO GUEVARA AMASIFUEN (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MESIAS ANTONIO GUEVARA AMASIFUEN
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO MORADO (PM)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 09871134
+
+## Datos Personales
+- Fecha de Nacimiento: 13/06/1963
+- Lugar de Nacimiento: LAMBAYEQUE, CHICLAYO, ETEN
+- Domicilio: CAJAMARCA, JAEN, JAEN
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2011 a 2016: CONGRESISTA en CONGRESO DE LA REPUBLICA
+- 2019 a 2022: GOBERNADOR REGIONAL en GOBIERNO REGIONAL DE CAJAMARCA
+- 2019 a 2025: MIEMBRO DEL CONSEJO DIRECTIVO en CENTRO NACIONAL DE PLANEAMIENTO ESTRATEGICO - CEPLAN
+- 2023 a 2025: CONSULTOR INDEPENDIENTE en CONSULTOR INDEPENDIENTE
+- 2025 a 2025: LOCADOR FAG en GOBIERNO REGIONAL ANCASH
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: MECANICA DE PRODUCCIÓN ()
+
+## Estudios Universitarios
+- Universidad: Universidad Ricardo Palma | Grado: BACHILLER EN INGENIERIA ELECTRONICA | Concluido: SÍ | Año de obtención: 1988
+- Universidad: Universidad Ricardo Palma | Grado: INGENIERO ELECTRONICO | Concluido: SÍ | Año de obtención: 1990
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Peruana de Ciencias Aplicadas S.A.C. | Especialidad: MAGISTER EN ADMINISTRACION DE EMPRESAS | Grado: MAGISTER | Año de obtención: 2001
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2014 a 2018: PRESIDENTE (ACCION POPULAR)
+- PARTIDARIO: 2011 a 2013: REPRESENTANTE LEGAL (ACCION POPULAR)
+- ELECCIÓN: 2011 a 2016: CONGRESISTA (PERÚ POSIBLE)
+- ELECCIÓN: 2019 a 2022: GOBERNADOR(A) REGIONAL (ACCION POPULAR)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2023 - ACCION POPULAR
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 118,941.00
+- Otro Ingreso Público: S/ 36,000.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 154,941.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ESQ. MESONES MURO Y JUAN PARDO MIGUEL   AREA Ha. 196.00 M2 SECTOR PUEBLO NUEVO JAEN - JAEN - CAJAMARCA | Autovalúo: S/ 10121.49 | Valor: S/ 600000 | Partida SUNARP: 02081824 | Nota: DIRECCIÓN ACTUAL ES JR. IQUITOS 1576
+- INMUEBLE (TERRENO RURAL): SECTOR HUAMANTANGA - BELLAVISTA - JAEN - CAJAMARCA | Autovalúo: S/ 85533.34 | Valor: S/ 500000 | Nota: FUNDO SAN JUAN. DECLARADO COMO CONTRIBUYENTE A LA MUNICIPALIDAD DISTRITAL DE BELLAVISTA.
+- INMUEBLE (TERRENO): CALLE 49 S/N MZ 56 LT 31 TERCERA ETAPA - CIENEGUILLA - LIMA | Autovalúo: S/ 40560 | Valor: S/ 150000 | Nota: DECLARADO COMO CONTRIBUYENTE A LA MUNICIPALIDAD DISTRITAL DE CIENEGUILLA.
+- INMUEBLE (TERRENO): CALLE 49 S/N MZ 56 LT 32 TERCERA ETAPA - CIENEGUILLA - LIMA | Autovalúo: S/ 85779.96 | Valor: S/ 300000 | Nota: DECLARADO COMO CONTRIBUYENTE A LA MUNICIPALIDAD DISTRITAL DE CIENEGUILLA.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AQU719  | Valor: S/ 5000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BSJ565  | Valor: S/ 20000
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** CUENTO CON FONDO SURA ULTRA CASH SOLES FMIV B  EN SURA INVESTMENTS
+
+
+========================================
+### Candidato: HEBER DIOMEDES CUEVA ESCOBEDO (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: HEBER DIOMEDES CUEVA ESCOBEDO
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO MORADO (PM)
+**Región/Distrito Electoral:** AREQUIPA
+**Número:** 2
+**DNI:** 29691345
+
+## Datos Personales
+- Fecha de Nacimiento: 16/07/1954
+- Lugar de Nacimiento: LA LIBERTAD, OTUZCO, OTUZCO
+- Domicilio: AREQUIPA, AREQUIPA, CAYMA
+- Distrito Electoral: AREQUIPA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2007 a 2025: MEDICO CIRUJANO en CESMEDIC E.I.R.L.
+- 2011 a 2014: REGIDOR PROVINCIAL en MUNICIPALIDAD PROVINCIAL DE AREQUIPA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Trujillo | Grado: BACHILLER EN MEDICINA | Concluido: SÍ | Año de obtención: 1982
+- Universidad: Universidad Nacional de Trujillo | Grado: MEDICO CIRUJANO | Concluido: SÍ | Año de obtención: 1982
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD DE SAO PAULO - BRASIL | Especialidad: CIRUGÍA PLÁSTICA | Grado:  | Año de obtención: 
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: ADMINISTRACION - GERENCIA ORG. DE SALUD
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 2025: SECRETARIO GENERAL REGIONAL DE AREQUIPA  (PARTIDO POLÍTICO PARTIDO MORADO (PM))
+- PARTIDARIO: 2022 a 2023: SECRETARIO REGIONAL DE ORGANIZACION AREQUIPA  (PARTIDO POLÍTICO PARTIDO MORADO (PM))
+- ELECCIÓN: 2011 a 2014: REGIDOR(A) PROVINCIAL (AREQUIPA RENACE)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2014 - AREQUIPA RENACE
+- RENUNCIA: 2007 - FUERZA DEMOCRATICA
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 21,227.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 55,864.00
+- Total Ingresos: S/ 77,091.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (CASA): RESIDENCIA  SANTA ELISA L -4 CAYMA - AREQUIPA | Autovalúo: S/ 305926.56 | Valor: S/ 0 | Partida SUNARP: 01146101
+- INMUEBLE (DEPARTAMENTO): CALLE ENRIQUE MEIGGS 182 - 301 | Autovalúo: S/ 212017.51 | Valor: S/ 0 | Partida SUNARP: 13275482
+- INMUEBLE (ESTACIONAMIENTO): CALLE ENRIQUE MEIGGS 182 - 301 | Autovalúo: S/ 50700 | Valor: S/ 0 | Partida SUNARP: 13276459
+- MUEBLE (AUTOMOVIL): Placa: DH-8163 | Valor: S/ 15500
+
+
+========================================
+### Candidato: MARISOL YOLANDA LIÑAN SOLIS (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARISOL YOLANDA LIÑAN SOLIS
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO MORADO (PM)
+**Región/Distrito Electoral:** LIMA
+**Número:** 3
+**DNI:** 42570905
+
+## Datos Personales
+- Fecha de Nacimiento: 11/07/1984
+- Lugar de Nacimiento: LIMA, LIMA, SAN JUAN DE LURIGANCHO
+- Domicilio: LIMA, LIMA, SAN JUAN DE LURIGANCHO
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: ESPECIALISTA en PROGRAMA NACIONAL DE APOYO DIRECTO A LOS MAS POBRES "JUNTOS"
+- 2023 a 2025: ESPECIALISTA en PROGRAMA NACIONAL DE ENTREGA DE LA PENSIÓN NO CONTRIBUTIVA A PERSONAS CON DISCAPACIDAD SEVERA EN SIT
+- 2022 a 2022: ESPECIALISTA en MINISTERIO DE SALUD - DESPACHO VICEMINISTERIAL DE PRESTACIONES Y ASEGURAMIENTO EN SALUD
+- 2021 a 2022: GESTORA TERRITORIAL en MINISTERIO DE SALUD - DIRECCION DE PROMOCION DE LA SALUD DE LA DIRECCION GENERAL DE INTERVENCIONES
+- 2013 a 2019: ENFERMERA en SEGURO SOCIAL DE SALUD - ESSALUD
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: BACHILLER EN ENFERMERIA | Concluido: SÍ | Año de obtención: 2009
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: LICENCIADA EN ENFERMERIA | Concluido: SÍ | Año de obtención: 2009
+- Universidad: Universidad Privada Norbert Wiener S.A. | Grado: ESPECIALISTA EN CUIDADO ENFERMERO EN GERIATRIA Y GERONTOLOGIA | Concluido: SÍ | Año de obtención: 2015
+
+## Estudios de Posgrado
+- Centro de Estudio: Pontificia Universidad Católica del Perú | Especialidad: MAGÍSTER EN GERENCIA SOCIAL CON MENCIÓN EN GERENCIA DE PROGRAMAS Y PROYECTOS DE DESARROLLO | Grado: MAGISTER | Año de obtención: 2020
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 84,000.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 84,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): MZ I LOTE 12 - PUEBLO JOVEN NUEVO PERU - DPTO: LIMA PROV: LIMA DIST: SAN JUAN DE LURIGANCHO | Autovalúo: S/ 420 | Valor: S/ 185000 | Partida SUNARP: P02055393 | Nota: VALOR REFERENCIAL
+
+## Titularidad en Empresas
+- Empresa: ASOCIACIÓN
+- Empresa: SOCIEDAD ANÓNIMA
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** TENGO UNA CUENTA DE AHORRO A PLAZO FIJO.
+**INFORMACIÓN ADICIONAL:** TENGO DOS (2) CUENTAS DE AHORRO.
+
+
+
+## ORGANIZACIÓN: PARTIDO PAIS PARA TODOS (PPT)
+============================================================
+
+========================================
+### Candidato: CARLOS GONSALO ALVAREZ LOAYZA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CARLOS GONSALO ALVAREZ LOAYZA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO PAIS PARA TODOS (PPT)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 06002034
+
+## Datos Personales
+- Fecha de Nacimiento: 07/01/1964
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2020 a 2025: COMEDIANTE en INDEPENDIENTE
+- 2019 a 2019: COMEDIANTE en ANDINA DE RADIO DIFUSIÓN
+- 2018 a 2018: COMEDIANTE en WILLAX SAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - VAMOS PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 30,000.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 39,239.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 138,304.00
+- Total Ingresos: S/ 207,543.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON AGUARICO NUM 130 DPTO DUPLEX 101   BREÑA - LIMA - LIMA | Autovalúo: S/ 55000 | Valor: S/ 66000 | Partida SUNARP: 40900276
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON AGUARICO NUM 130 DPTO DUPLEX N° 102   BREÑA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 40900284
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA AREQUIPA NUM 3146     SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 49072065
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA GENERAL SALAVERRY NUM 2840 ESTAC 4 -SEMISOTANO URB COUNTRY CLUB SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 30000 | Valor: S/ 33000 | Partida SUNARP: 12242709 | Nota: ESTACIONAMIENTO
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA GENERAL SALAVERRY NUM 2840 DEPOSIT 3 - SEMISOTANO URB COUNTRY CLUB SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 6000 | Valor: S/ 6600 | Partida SUNARP: 12242724 | Nota: DEPOSITO O BODEGA
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA GENERAL SALAVERRY NUM 2848 DPTO 301 - TERCER PISO URB COUNTRY CLUB SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 415000 | Valor: S/ 415744 | Partida SUNARP: 12242753
+- MUEBLE (AUTO DEPORTIVO): Placa: D4C194 | Valor: S/ 102000
+
+
+========================================
+### Candidato: MARIA CRISTINA CHAMBIZEA REYES (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARIA CRISTINA CHAMBIZEA REYES
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO PAIS PARA TODOS (PPT)
+**Región/Distrito Electoral:** CAJAMARCA
+**Número:** 2
+**DNI:** 33344705
+
+## Datos Personales
+- Fecha de Nacimiento: 24/07/1975
+- Lugar de Nacimiento: ICA, PISCO, PISCO
+- Domicilio: CAJAMARCA, CAJAMARCA, CAJAMARCA
+- Distrito Electoral: CAJAMARCA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2000 a 2004: Asesora de campo en CEDEPAS NORTE
+- 2004 a 2025: Secretaria Ejecutiva Nacional  (2023- 2025) Secretaria Técnica Regional de Cajamarca (2004-2022) en RED DE MUNICIPALIDADES URBANAS Y RURALES DEL PERÚ - REMURPE
+- 2011 a 2012: Asesora a Gobiernos Locales y Regionales en planeamiento estratégico en COOPERACION ALEMANA AL DESARROLLO - AGENCIA DE LA GIZ EN EL PERU
+- 2019 a 2022: Sub Gerente de Planeamiento en Municipalidad Provincial de Cajamarca
+- 2022 a 2022: Asesora de Alta Dirección del Despacho Ministerial del MIDAGRI en MINISTERIO DE AGRICULTURA Y RIEGO - MIDAGRI
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Trujillo | Grado: BIOLOGO | Concluido: SÍ | Año de obtención: 2001
+- Universidad: Universidad Nacional de Trujillo | Grado: BACHILLER EN CIENCIAS BIOLOGICAS | Concluido: SÍ | Año de obtención: 2001
+- Universidad: Universidad Nacional de Trujillo | Grado: BIOLOGO | Concluido: SÍ | Año de obtención: 2001
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD TECNOLÓGICA NACIONAL DE ARGENTINA | Especialidad: DESARROLLO TERRITORIAL | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2019 a 2022: CONSEJERO(A) REGIONAL (FRENTE REGIONAL DE CAJAMARCA)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - FRENTE REGIONAL DE CAJAMARCA
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 19,900.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 19,900.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (DEARTAMENTO): TRUJILLO, URB. SAN ANDRES V ETAPA N° DEP INT 401.MZ T LT 36 | Autovalúo: S/ 4195 | Valor: S/ 100993.4
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: B6S810  | Valor: S/ 40000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: M5U691  | Valor: S/ 84161.17
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: DIEGO EDGAR GUEVARA VIVANCO (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: DIEGO EDGAR GUEVARA VIVANCO
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO PAIS PARA TODOS (PPT)
+**Región/Distrito Electoral:** LIMA
+**Número:** 3
+**DNI:** 42088694
+
+## Datos Personales
+- Fecha de Nacimiento: 06/03/1983
+- Lugar de Nacimiento: CUSCO, CUSCO, CUSCO
+- Domicilio: LIMA, LIMA, MIRAFLORES
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2024: CONSULTOR EMPRESARIAL en LIMA ODONTOLOGAS
+- 2023 a 2023: CONSULTOR en AUTORIDAD NACIONAL DEL AGUA
+- 2018 a 2020: GERENTE DE ADMINISTRACION Y FINANZAS en PARTIDO POLITICO CONTIGO
+- 2018 a 2018: CONSULTOR FAG en MINISTERIO DE EDUCACION
+- 2017 a 2017: CONSULTOR en PRESIDENCIA DEL CONSEJO DE MINISTROS
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Andina del Cusco | Grado: BACHILLER EN ECONOMÍA | Concluido: SÍ | Año de obtención: 2017
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSITAT POMPEU FABRA, ESPAÑA | Especialidad: MAESTRIA EN GOBIERNO Y GESTION PUBLICA | Grado: MAGISTER | Año de obtención: 2021
+- Centro de Estudio: UNIVERSIDAD TORCUATO DI TELLA, ARGENTINA | Especialidad: MAESTRIA EN POLITICAS PUBLICAS | Grado:  | Año de obtención: 
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: PROGRAMA AVANZADO EN POLITICAS PUBLICAS
+- Centro de Estudio:  | Especialidad: ESPECIALIDAD EN GESTION Y FINANZAS PUBLICAS
+- Centro de Estudio:  | Especialidad: ESPECIALIDAD EN ALTA DIRECCION DE GOBIERNO
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 2024: TESORERO TITULAR (PARTIDO POLÍTICO PARTIDO POLITICO FUERZA MODERNA)
+- PARTIDARIO: 2020 a 2020: GERENTE DE ADMINISTRACION Y FINANZAS (PARTIDO POLÍTICO PARTIDO POLITICO CONTIGO)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - PARTIDO POLITICO FUERZA MODERNA
+- RENUNCIA: 2021 - PARTIDO POLITICO CONTIGO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 10,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 10,000.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BFL129  | Valor: S/ 80000
+
+## Titularidad en Empresas
+- Empresa: CATEDRA  GROUP SA | ACCIONES: 50 | Valor: S/ 10
+
+
+
+## ORGANIZACIÓN: PARTIDO PATRIOTICO DEL PERU (PPP)
+============================================================
+
+========================================
+### Candidato: HERBERT CALLER GUTIERREZ (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: HERBERT CALLER GUTIERREZ
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO PATRIOTICO DEL PERU (PPP)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 43409673
+
+## Datos Personales
+- Fecha de Nacimiento: 19/09/1978
+- Lugar de Nacimiento: CUSCO, CUSCO, CUSCO
+- Domicilio: LIMA, LIMA, LA MOLINA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2015 a 2025: EMPRESARIO en CALLER LANGUAGE CENTER SAC
+- 2016 a 2025: EMPRESARIO en CALLER COLEGIO INTERNACIONAL DE SUPER APRENDIZAJE SAC
+- 1996 a 2017: OFICIAL SUPERIOR en MARINA DE GUERRA DEL PERU
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Ingeniería | Grado: BACHILLER EN CIENCIAS | Concluido: SÍ | Año de obtención: 2010
+- Universidad: Universidad Alas Peruanas S.A. | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2016
+- Universidad: Universidad Alas Peruanas S.A. | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2025
+- Universidad: Escuela Naval del Perú | Grado: BACHILLER EN CIENCIAS MARÍTIMO NAVALES | Concluido: SÍ | Año de obtención: 2025
+
+## Estudios de Posgrado
+- Centro de Estudio: INSTITUTO NACIONAL DE INVESTIGACION Y CAPACITACION DE TELECOMUNICACIONES - INICTEL | Especialidad: POST GRADO | Grado:  | Año de obtención: 
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: MASTER DE GESTION Y ANALISIS DE POLITICAS PUBLICAS
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: PRESIDENTE FUNDADOR (PARTIDO PATRIOTICO DEL PERU (PPP))
+- PARTIDARIO: 2020 a 0000: FUNDADOR (PARTIDO PATRIOTICO DEL PERU (PPP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 21,259.32
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 165,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 186,259.32
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-PACHACAMAC- MZ K3 LOTE 3A - ASENTAMIENTO HUMANO CENTRO POBLADO RURAL LOS HUERTOS  DE MANCHAY SE | Autovalúo: S/ 83269 | Valor: S/ 457525 | Partida SUNARP: P03297120 | Nota: EL VALOR COMERCIAL INDICADO S/.457,525 ES SEGUN LA TASACION REALIZADA CON ORDEN DE SERVICIO N° 21804-PART-2025 DE FECHA 2 DE OCTUBRE 2025 DE LA EMPRESA TASADORA VALORUM.
+
+EL VALOR DE AUTOVALUO INDICADO S/. 83,269 DE ACUERDO A LA INFORMACION PRESENTADA EN LA DECLARACION JURADA DEL IMPUESTO PREDIAL 2018 - PU PREDIAL URBANO N° 0000025949 DE LA MUNICIPALIDAD DISTRITAL DE PACHACAMAC.
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL FUNDO DOAGUITE A-1 PARC. N° 4   AREA Ha. 4.7751 HA SECTOR CASHIBOCOCHA UU.CC. 117054 YARINACOCHA - CORONEL PORTILLO - UCAYALI | Autovalúo: S/ 10000 | Valor: S/ 150000 | Partida SUNARP: 11142547 | Nota: INFORMACION DE ACUERDO AL CONTRATO PRIVADO DEL AÑO 2018.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: NG17217 | Valor: S/ 2800
+
+## Titularidad en Empresas
+- Empresa: CLC CALLER LANGUAGE CENTER SAC | ACCIONES: 70 | Valor: S/ 50000
+- Empresa: CALLER COLEGIO INTERNACIONAL DE SUPER APRENDIZAJE SAC. | ACCIONES: 70 | Valor: S/ 25000
+
+
+========================================
+### Candidato: ROSSANA ELENA MONTES TELLO (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ROSSANA ELENA MONTES TELLO
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO PATRIOTICO DEL PERU (PPP)
+**Región/Distrito Electoral:** LIMA
+**Número:** 2
+**DNI:** 10610215
+
+## Datos Personales
+- Fecha de Nacimiento: 10/01/1959
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, LA MOLINA
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2019 a 2025: CATEDRÁTICA en UNIVERSIDAD SAN MARTÍN DE PORRES
+- 2015 a 2018: DIRECTORA en INSTITUCIÓN EDUCATIVA Nº 1230- SULPICIO GARCÍA PEÑALOZA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: POLICIA FEMENINA GUARDIA CIVIL (1)
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: LICENCIADA EN EDUCACION | Concluido: SÍ | Año de obtención: 1985
+- Universidad: Universidad Nacional Mayor de San Marcos | Grado: BACHILLER ACADEMICO EN EDUCACION | Concluido: SÍ | Año de obtención: 1985
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional de Educación Enrique Guzmán y Valle | Especialidad: DOCTOR EN CIENCIAS DE LA EDUCACION | Grado: DOCTOR | Año de obtención: 2018
+- Centro de Estudio: Universidad Nacional de Educación Enrique Guzmán y Valle | Especialidad: MAGISTER EN EDUCACION | Grado: MAGISTER | Año de obtención: 2013
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - PARTIDO APRISTA PERUANO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 64,800.00
+- Remuneración Bruta Privada: S/ 44,800.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 109,600.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE EL CASERIO MZ G 1 LOTE 39 URB LAS VIÑAS DE LA MOLINA LA MOLINA - LIMA - LIMA | Autovalúo: S/ 165417.08 | Valor: S/ 2500000 | Partida SUNARP: 45209601
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CMY338  | Valor: S/ 59737
+
+
+========================================
+### Candidato: JORGE AQUILES CARCOVICH CORTELEZZI (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JORGE AQUILES CARCOVICH CORTELEZZI
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO PATRIOTICO DEL PERU (PPP)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 40758358
+
+## Datos Personales
+- Fecha de Nacimiento: 27/06/1953
+- Lugar de Nacimiento: LIMA, LIMA, MAGDALENA DEL MAR
+- Domicilio: LIMA, LIMA, SAN BORJA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2012 a 2012: DIRECTOR GENERAL en OFECOD - OFICINA EJECUTIVA DE CONTROL DE DROGAS
+- 2012 a 2013: DIRECTOR GENERAL en DIRECCIÓN GENERAL DE CONTROL DE SEGURIDAD PRIVADA - DICSCAMEC
+- 2014 a 2014: DOCENCIA UNIVERSITARIA en UNIVERSIDAD NACIONAL FEDERICO VILLARREAL
+- 2015 a 2024: DOCENCIA UNIVERSITARIA en UNIVERSIDAD CIENTIFICA DEL SUR
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Escuela Militar de Chorrillos “Coronel Francisco Bolognesi” | Grado: BACHILLER EN CIENCIAS MILITARES | Concluido: SÍ | Año de obtención: 2012
+- Universidad: Escuela Militar de Chorrillos “Coronel Francisco Bolognesi” | Grado: LICENCIADO EN CIENCIAS MILITARES CON MENCION EN ADMINISTRACION | Concluido: SÍ | Año de obtención: 2012
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad del Pacífico | Especialidad: MAGISTER EN ADMINISTRACION | Grado: MAGISTER | Año de obtención: 
+
+## Relación de Sentencias
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: ABSUELTO | Tipo: EFECTIVA | Cumplimiento: 
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 123,024.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 123,024.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SAN BORJA SUR       SAN BORJA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 46235126 | Nota: Inactivo: Ya no es Titular Registral
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SAN BORJA SUR NUM 1134     SAN BORJA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 46235150 | Nota: Inactivo: Ya no es Titular Registral
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SAN BORJA SUR NUM 1134 AZOTEA AZOTEA (ZONA DE DOMINIO EXCLUSIVO)   SAN BORJA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 46235169 | Nota: Inactivo: Ya no es Titular Registral
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SAN BORJA SUR MZ C 17 LOTE 6 ETAP 5 SAN BORJA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 46245563 | Nota: Inactivo: Ya no es Titular Registral
+- INMUEBLE (CASA): AV. CMDTE. JUAN BIELOVUCIC CAVALIER 375 DPTO 201 SAN BORJA | Autovalúo: S/ 281305.93 | Valor: S/ 281305.93 | Nota: CUENTA CON HR Y PU
+- INMUEBLE (DEPÓSITO): AV. CMDTE. JUAN BIELOVUCIC CAVALIER 375 INT DE03 SAN BORJA | Autovalúo: S/ 8771.59 | Valor: S/ 8771.59 | Nota: CUENTA CON HR Y PU
+- INMUEBLE (ESTACIONAMIENTO): AV. CMDTE. JUAN BIELOVUCIC CAVALIER 377 SAN BORJA | Autovalúo: S/ 27976.42 | Valor: S/ 27976.42 | Nota: CUENTA CON HR Y PU
+- MUEBLE (CAMIONETA RURAL): Placa: C5Z-331 | Valor: S/ 33700
+
+
+
+## ORGANIZACIÓN: PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR)
+============================================================
+
+========================================
+### Candidato: YONHY LESCANO ANCIETA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: YONHY LESCANO ANCIETA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 01211014
+
+## Datos Personales
+- Fecha de Nacimiento: 15/02/1959
+- Lugar de Nacimiento: PUNO, PUNO, PUNO
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: PROFESOR PRINCIPAL en UNIVERSIDAD ANTIPLANO PUNO
+- 2021 a 2025: ASESOR en CONGRESO DE LA REPUBLICA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Católica de Santa María | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 1999
+- Universidad: Universidad Católica de Santa María | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 1999
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD DE CHILE | Especialidad: GRADO DE MAGÍSTER EN DERECHO (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2022
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: DERECHO
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2009 a 2011: SECRETARIO GENERAL NACIONAL (ACCION POPULAR)
+- PARTIDARIO: 2004 a 2023: ADHERENTE FUNDACIONAL (ACCION POPULAR)
+- ELECCIÓN: 2016 a 2021: CONGRESISTA (ACCION POPULAR)
+- ELECCIÓN: 2011 a 2016: CONGRESISTA (PERÚ POSIBLE)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2023 - ACCION POPULAR
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 120,000.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 120,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE SOR MATE NUM 345-347   URB EL ROSAL SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 306599 | Valor: S/ 2415000 | Partida SUNARP: 44534177
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JOSE PARDO   OFIC 502   MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 200000 | Valor: S/ 700000 | Partida SUNARP: 41576375
+- INMUEBLE (REGISTRO DE PREDIOS):  SUPERIOR NUM 2161 ESTAC N° 09-10 - SOTANO URB EL SILENCIO PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 30000 | Valor: S/ 70000 | Partida SUNARP: 13235005
+- INMUEBLE (REGISTRO DE PREDIOS):  SUPERIOR NUM 2159 DEPOSIT 6 - SEMISÓTANO URB EL SILENCIO PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 30000 | Valor: S/ 70000 | Partida SUNARP: 13235027
+- INMUEBLE (REGISTRO DE PREDIOS):  SUPERIOR NUM 2159 DPTO N° 202 - SEGUNDO PISO URB EL SILENCIO PUNTA HERMOSA - LIMA - LIMA | Autovalúo: S/ 240000 | Valor: S/ 560000 | Partida SUNARP: 13235035
+- INMUEBLE (CO PROP PREDIOS RUSTICOS (LLALLAHUANI,CACHIÑA,TANGRA,QUIVIANI)): PUNO(QUIVIANI,LLALLAHUANI,CACHIÑA,TANGRA) | Autovalúo: S/ 200000 | Valor: S/ 500000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AHK599  | Valor: S/ 25000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AJX130  | Valor: S/ 37000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CNU168  | Valor: S/ 40000
+
+
+========================================
+### Candidato: CARMELA SILENE SALAZAR JAUREGUI (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CARMELA SILENE SALAZAR JAUREGUI
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR)
+**Región/Distrito Electoral:** LAMBAYEQUE
+**Número:** 2
+**DNI:** 43396799
+
+## Datos Personales
+- Fecha de Nacimiento: 08/07/1984
+- Lugar de Nacimiento: LAMBAYEQUE, CHICLAYO, CHICLAYO
+- Domicilio: AMAZONAS, BAGUA, BAGUA
+- Distrito Electoral: LAMBAYEQUE
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2024: EMPLEADO en PROVIAS DESCENTRALIZADO
+- 2024 a 2024: EMPLEADO en CONGRESO DE LA REPUBLICA
+- 2018 a 2018: EMPLEADO en UNIDAD EJECUTORA 001631: "GESTIÓN DE PROYECTOS SECTORIALES"
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Señor de Sipán S.A.C.: ABOGADA ()
+- Universidad Señor de Sipán S.A.C.: BACHILLER EN DERECHO ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 0000: APODERADO (PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR))
+- PARTIDARIO: 2024 a 2025: COMITÉ ELECTORAL NACIONAL - PRESIDENTE (PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - SENTIMIENTO AMAZONENSE REGIONAL
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 67,650.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 12,880.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 80,530.00
+
+## Titularidad en Empresas
+- Empresa: JGP CONTRATISTAS Y SERVICIOS GENERALES E.I.R.L. | PARTICIPACIONES: 2000 | Valor: S/ 1
+- Empresa: ASOCIACION PRODUCTORES Y PROVEEDORES DE ALIMENTOS JOSILINDA | ACCIONES: 1 | Valor: S/ 1
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** DUREANTE EL  2019-2023 EJERCI DE MANERA INDEPENDIENTE EN EL AREA LEGAL EN MI CALIDAD DE ABOGADA
+
+
+========================================
+### Candidato: VANESSA RUBITH LAZO VALLES (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: VANESSA RUBITH LAZO VALLES
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR)
+**Región/Distrito Electoral:** AREQUIPA
+**Número:** 3
+**DNI:** 43294868
+
+## Datos Personales
+- Fecha de Nacimiento: 11/10/1985
+- Lugar de Nacimiento: LA LIBERTAD, TRUJILLO, TRUJILLO
+- Domicilio: LA LIBERTAD, TRUJILLO, HUANCHACO
+- Distrito Electoral: AREQUIPA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: SERVICIO DE ARTICULACIÓN Y FACILITACION DE LA INFORMACIÓN PARA EL DESARROLLO DE UNA HERRAMIENTA DE G en MINISTERIO DE ENERGIA Y MINAS
+- 2023 a 2024: SERVICIO DE ASESORIA EN HUMAN RESOURCES BUSINESS PARTNER en CORPORACIÓN ORDOÑEZ CONTRATISTAS GENERALES S.A.C.
+- 2025 a 2025: APOYO ADMINISTRATIVO EN LA GERENCIA DE LA MUNICIPALIDAD DISTRITAL DE LA LIBERTAD DE PALLAN en MUNICIPALIDAD DISTRITAL LA LIBERTAD DE PALLAN
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad César Vallejo S.A.C. | Grado: BACHILLER EN ADMINISTRACIÓN | Concluido: SÍ | Año de obtención: 2021
+- Universidad: Universidad César Vallejo S.A.C. | Grado: Licenciada en Administración | Concluido: SÍ | Año de obtención: 2023
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD NACIONAL DE TRUJILLO | Especialidad: DIRECCION Y ORGANIZACION DEL TALENTO HUMANO | Grado: MAGISTER | Año de obtención: 2022
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 0000: FUNDADOR (PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR))
+- PARTIDARIO: 2024 a 0000: SECRETARÍA NACIONAL DE LA MUJER  (PARTIDO POLITICO COOPERACION POPULAR (COOPERACION POPULAR))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 33,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 33,000.00
+
+
+
+## ORGANIZACIÓN: PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID)
+============================================================
+
+========================================
+### Candidato: WOLFGANG MARIO GROZO COSTA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: WOLFGANG MARIO GROZO COSTA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 07260881
+
+## Datos Personales
+- Fecha de Nacimiento: 21/09/1967
+- Lugar de Nacimiento: LIMA, LIMA, JESUS MARIA
+- Domicilio: LIMA, LIMA, SAN BORJA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2022 a 2025: PROFESOR EN GERENCIA en UNIVERSIDAD DE LIMA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Escuela de Oficiales de la Fuerza Aérea del Perú | Grado: BACHILLER EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL | Concluido: SÍ | Año de obtención: 2010
+- Universidad: Escuela de Oficiales de la Fuerza Aérea del Perú | Grado: LICENCIADO EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL | Concluido: SÍ | Año de obtención: 2012
+
+## Estudios de Posgrado
+- Centro de Estudio: Centro de Altos Estudios Nacionales - CAEN | Especialidad: MAESTRO EN DESARROLLO Y DEFENSA NACIONAL | Grado: MAGISTER | Año de obtención: 2018
+- Centro de Estudio: Centro de Altos Estudios Nacionales - CAEN | Especialidad: DOCTOR EN DESARROLLO Y SEGURIDAD ESTRATEGICA | Grado: DOCTOR | Año de obtención: 2020
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: CURSO DE ALTOS ESTUDIOS ESTRATEGICOS
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID))
+- PARTIDARIO: 2023 a 0000: REPRESENTANTE LEGAL (PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 122,220,000.00
+- Remuneración Bruta Privada: S/ 155,607,000.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 277,827,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LAS TIENDAS NUM 269     SURQUILLO - LIMA - LIMA | Autovalúo: S/ 8500 | Valor: S/ 84250 | Partida SUNARP: 41804572 | Nota: 25% DERECHO ACC
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SAN BORJA NORTE NUM 1153 GARG GARAJE  1 URB SAN BORJA SAN BORJA - LIMA - LIMA | Autovalúo: S/ 12000 | Valor: S/ 33200 | Partida SUNARP: 11146346 | Nota: 25% DERECHO ACC
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SAN BORJA NORTE NUM 1157 LOTE VIVIENDA N°1 (MATRIZ) URB SAN BORJA SAN BORJA - LIMA - LIMA | Autovalúo: S/ 78250 | Valor: S/ 320400 | Partida SUNARP: 11146347 | Nota: 25% DERECHO ACC
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SAN BORJA NORTE NUM 1157 LOTE VIVIENDA N°2 URB SAN BORJA SAN BORJA - LIMA - LIMA | Autovalúo: S/ 78250 | Valor: S/ 320400 | Partida SUNARP: 11146348 | Nota: 25% DERECHO ACC.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BTB350  | Valor: S/ 67400
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** -DPTO. C-606 N:25011 CONDOMINIOS HAUS, CALLE NICOLAS RODRIGO SANTIAGO DE SURCO280000.00 (CONYUGAL)
+-TERRENO 1 Y 2 DE 160 M2 CADA 1, VALOR TOTAL 40000.00-LOCALIDAD EL MILAGRO,PAIJAN-TRUJILLO-LA LIBERTAD (SOCIEDAD CONYUGAL)
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: BERTHA CECILIA AZABACHE MIRANDA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: BERTHA CECILIA AZABACHE MIRANDA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID)
+**Región/Distrito Electoral:** LIMA
+**Número:** 2
+**DNI:** 07255863
+
+## Datos Personales
+- Fecha de Nacimiento: 25/11/1968
+- Lugar de Nacimiento: LIMA, LIMA, JESUS MARIA
+- Domicilio: LIMA, LIMA, JESUS MARIA
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1996 a 2019: ADMINISTRACION VENTAS en CLEAR CHANNEL
+- 2020 a 2025: CONFECCION en INDEPENDIENTE
+- 2014 a 2025: VOLUNTARIADO en SERVICIO SOCIAL VOLUNTARIADO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: ADMINISTRACION DE VENTAS (1)
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: AVIACION COMERCIAL ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: SECRETARÍA GENERAL NACIONAL (PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID))
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 3,000.00
+- Total Ingresos: S/ 3,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): MZ T LOTE 23 - PROGRAMA MUNICIPAL ASOCIACION DE VIVIENDA MIGUEL GRAU - DPTO: LIMA PROV: LIMA DIST: SAN BARTOLO | Autovalúo: S/ 145516.8 | Valor: S/ 980000 | Partida SUNARP: P03239445
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN MIGUEL- DPTO DP.502B - PROGRAMA DE VIVIENDA SAN MIGUEL XXVI | Autovalúo: S/ 180537.25 | Valor: S/ 410000 | Partida SUNARP: P01319485
+- INMUEBLE (DEPARTAMENTO): PARQUE FRANSICO GRAÑA 235 DPTO 102 MAGDALENA | Autovalúo: S/ 254447.82 | Valor: S/ 800700
+- INMUEBLE (ESTACIONAMIENTO): PARQUE GRAÑA 235 | Autovalúo: S/ 45671.01 | Valor: S/ 51000
+- INMUEBLE (ESTACIONAMIENTO): PARQUE GRAÑA 235 | Autovalúo: S/ 45671.01 | Valor: S/ 51000
+- INMUEBLE (DEPOSITO): PARQUE GRAÑA 235 | Autovalúo: S/ 10726.37 | Valor: S/ 27200
+
+
+========================================
+### Candidato: WELLINGTON PRADA CHIPAYO (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: WELLINGTON PRADA CHIPAYO
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID)
+**Región/Distrito Electoral:** CUSCO
+**Número:** 3
+**DNI:** 23990083
+
+## Datos Personales
+- Fecha de Nacimiento: 20/02/1968
+- Lugar de Nacimiento: APURIMAC, ABANCAY, ABANCAY
+- Domicilio: CUSCO, CUSCO, SAN SEBASTIAN
+- Distrito Electoral: CUSCO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2010 a 2025: ABOGADO en INDEPEDIENTE
+- 2016 a 2018: ASESOR Y COORDINADOR en UNU KAMACHIQ SAC
+- 2015 a 2016: DIRECTOR DE ASESORIA JURIDICA en PRO DESARROLLO APURIMAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: COMPUTACION E INFORMATICA ()
+
+## Estudios Universitarios
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: BACHILLER EN DERECHO Y CIENCIAS POLITICAS | Concluido: SÍ | Año de obtención: 2009
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2009
+- Universidad: Universidad Andina del Cusco | Grado: BACHILLER EN INGENIERIA DE SISTEMAS | Concluido: SÍ | Año de obtención: 2009
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD EUROPEA DE MONTERREY MEXICO | Especialidad: MAESTRIA EN GESTION EMPRESARIAL | Grado: MAGISTER | Año de obtención: 2022
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: EN PROJECT MAMAGEMENT
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 2025: SECRETARIO GENERAL REGION CUSCO (PARTIDO POLÍTICO PARTIDO POLITICO INTEGRIDAD DEMOCRATICA (PID))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 44,400.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 44,400.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON APURIMAC - INTERIOR (PASAJE SIN NOMBRE) NUM 114-I     ABANCAY - ABANCAY - APURIMAC | Autovalúo: S/ 450 | Valor: S/ 120000 | Partida SUNARP: 11035217
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: X5N093  | Valor: S/ 10000
+
+
+
+## ORGANIZACIÓN: PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE)
+============================================================
+
+========================================
+### Candidato: VLADIMIR ROY CERRON ROJAS (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: VLADIMIR ROY CERRON ROJAS
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 06466585
+
+## Datos Personales
+- Fecha de Nacimiento: 16/12/1970
+- Lugar de Nacimiento: JUNIN, CHUPACA, CHUPACA
+- Domicilio: JUNIN, HUANCAYO, HUANCAYO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: SECRETARIO GENERAL NACIONAL en PARTIDO POLITICO NACIONAL PERÚ LIBRE
+- 2019 a 2022: GOBERNADOR REGIONAL en GOBIERNO REGIONAL JUNÍN
+- 2003 a 2019: MEDICO NEUROCIRUJANO ASISTENTE en HOSPITAL NACIONAL ESSALUD HUANCAYO
+- 2011 a 2019: DOCENTE AUXILIAR NOMBRADO en UNIVERSIDAD NACIONAL DEL CENTRO DEL PERÚ
+- 2011 a 2014: PRESIDENTE REGIONAL en GOBIERNO REGIONAL JUNIN
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: INSTITUTO SUPERIOR DE CIENCIAS MÉDICAS DE CAMAGUEY | Grado: TÍTULO DE ESPECIALISTA DE PRIMER GRADO EN NEUROCIRUGÍA | Concluido: SÍ | Año de obtención: 2002
+- Universidad: INSTITUTO SUPERIOR DE CIENCIAS MÉDICAS DE CAMAGUEY | Grado: TÍTULO DE DOCTOR EN MEDICINA | Concluido: SÍ | Año de obtención: 1997
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional Mayor de San Marcos | Especialidad: DOCTOR EN MEDICINA | Grado: DOCTOR | Año de obtención: 2010
+- Centro de Estudio: Universidad Nacional Mayor de San Marcos | Especialidad: MAGISTER EN NEUROCIENCIAS | Grado: MAGISTER | Año de obtención: 2009
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: SECRETARÍA GENERAL NACIONAL (PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE))
+- PARTIDARIO: 2023 a 0000: REPRESENTANTE LEGAL (PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE))
+- ELECCIÓN: 2011 a 2014: GOBERNADOR(A) REGIONAL (MOVIMIENTO POLITICO REGIONAL PERU LIBRE)
+- ELECCIÓN: 2019 a 2022: GOBERNADOR(A) REGIONAL (MOVIMIENTO POLITICO REGIONAL PERU LIBRE)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2013 - MOVIMIENTO POLITICO REGIONAL PERU LIBRE
+- RENUNCIA: 2007 - FRENTE PATRIOTA PERUANO
+
+## Relación de Sentencias
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: 4 AÑOS DE PENA PRIVATIVA | Tipo: SUSPENDIDA | Cumplimiento: 
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: 3 AÑOS 6 MESES DE PENA PRIVATIVA | Tipo: EFECTIVA | Cumplimiento: 
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ G LOTE 08 URB LA RIVERA I HUANCAYO - HUANCAYO - JUNIN | Autovalúo: S/ 396811.03 | Valor: S/ 396811.03 | Partida SUNARP: 02006485
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** DIRECTOR DEL CONSEJO DIRECTIVO DE LA SUPERINTENDENCIA DE SALUD (SUSALUD) EN REPRESENTACIÓN DE LA ASAMBLEA NACIONAL DE GOBIERNOS REGIONALES. DESIGNADO MEDIANTE RESOLUCIÓN SUPREMA N°013-2019-SA Y CESADO MEDIANTE RESOLUCIÓN SUPREMA N°018-2019-SA.
+**RENUNCIAS EFECTUADAS A OTROS PARTIDOS:** RENUNCIA AL PARTIDO NACIONALISTA PERUANO EL 10 DE  JULIO DE 2006
+
+
+========================================
+### Candidato: FLAVIO CRUZ MAMANI (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: FLAVIO CRUZ MAMANI
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 01311614
+
+## Datos Personales
+- Fecha de Nacimiento: 21/04/1968
+- Lugar de Nacimiento: PUNO, PUNO, PUNO
+- Domicilio: PUNO, PUNO, PUNO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: Congresista en Congreso de la República
+- 2012 a 2021: ABOGADO (DOCENTE) en FACULTAD DE CIENCIAS JURÍDICAS Y POLÍTICAS UNA PUNO
+- 2016 a 2019: ABOGADO (JEFE DE ASESORIA JURÍDICA) en UNIDAD DE GESTIÓN EDUCATIVA LOCAL DE PUNO
+- 2012 a 2021: PROFESOR ( COORDINADOR ACADÉMICO ) en CENTRO DE EDUCACIÓN TÉCNICO  PRODUCTIVA PUNO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: PROFESOR(A) DE EDUCACIÓN SECUNDARIA, ESPECIALIDAD LENGUA Y LITERATURA ()
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional del Altiplano | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2003
+- Universidad: Universidad Nacional del Altiplano | Grado: BACHILLER EN CIENCIAS JURIDICAS Y POLITICAS | Concluido: SÍ | Año de obtención: 2002
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Alas Peruanas S.A. | Especialidad: MAESTRO EN DERECHO | Grado: MAGISTER | Año de obtención: 2011
+- Centro de Estudio: UNIVERSIDAD NACIONAL ENRIQUE GUZMAN Y VALLE LA CANTUTA | Especialidad: DOCTORADO CON MENCIÓN EN CIENCIAS DE LA EDUCACIÓN | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2021 a 2025: CONGRESISTA (PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE))
+
+## Relación de Sentencias
+- CIVIL / OBLIGACIONES: Materia de la Demanda: FAMILIA / ALIMENTARIA | Fallo / Pena: Aprueba Conciliación
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 427,249.60
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 427,249.60
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CARLOS ARRIETA NUM 1426 DPTO 402 - CUARTO PISO   CERCADO - LIMA - LIMA | Autovalúo: S/ 62237 | Valor: S/ 259000 | Partida SUNARP: 40120289 | Nota: SU VALOR REAL DE COMPRA FUE DE $.70000 DÓLARES AMERICANOS - SOCIEDAD DE GANANCIALES
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): UBICACION RURAL VALLE ./MILLOJACHI CASILLA/PUTUNKU PATA FLAVIO PARCELA 9_3908250_309027 AREA Ha. 0.0751 U.C. 309027/HH.CC. 9_3908250 PUNO - PUNO - PUNO | Autovalúo: S/ 868.61 | Valor: S/ 868.61 | Partida SUNARP: 11230861 | Nota: OBSERVACIÓN: TÍTULO DE PROPIEDAD RURAL ADJUDICADO POR EL GOBIERNO REGIONAL DE PUNO, POR SANEAMIENTO DE PROPIEDAD AGRARIA POR CATASTRO RURAL- SOCIEDAD DE GANANCIALES
+- INMUEBLE (Casa): URB. CHANU III S-2 | Autovalúo: S/ 139937.12 | Valor: S/ 7000 | Nota: SOCIEDAD DE GANANCIALES
+- INMUEBLE (TERRENO): LOTE 8 MZ G - PARCELA B-9 "SULA CHUPA" PREDIO RÚSTICO SANTA MARÍA - COMUNIDAD CAMPESINA AYABACAS, DISTRITO SAN MIGUEL | Autovalúo: S/ 14000 | Valor: S/ 8000 | Nota: SOCIEDAD DE GANANCIALES
+- INMUEBLE (CASA): AV. CIRCUNVALACIÓN SUR 1539 | Autovalúo: S/ 43944.67 | Valor: S/ 9250 | Nota: SOCIEDAD DE GANANCIALES
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: DH2736  | Valor: S/ 12210
+- MUEBLE (MOTOCICLETA LINEAL): Placa: 7230-7Z | Valor: S/ 2400
+- MUEBLE (MOTOCICLETA LINEAL): Placa: 8920-7Z | Valor: S/ 2000
+
+
+========================================
+### Candidato: BERTHA ROJAS LOPEZ (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: BERTHA ROJAS LOPEZ
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 19805447
+
+## Datos Personales
+- Fecha de Nacimiento: 19/04/1948
+- Lugar de Nacimiento: JUNIN, CHUPACA, AHUAC
+- Domicilio: LIMA, LIMA, LIMA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1993 a 2019: DOCENTE UNIVERSITARIO - CESANTE en UNIVERSIDAD NACIONAL DEL CENTRO DEL PERU
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional del Centro del Perú | Grado: BACHILLER EN EDUCACIÓN | Concluido: SÍ | Año de obtención: 1981
+- Universidad: Universidad Nacional del Centro del Perú | Grado: LICENCIADO EN EDUCACIÓN | Concluido: SÍ | Año de obtención: 1982
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional de Educación Enrique Guzmán y Valle | Especialidad: DOCTOR EN CIENCIAS DE LA EDUCACION | Grado: DOCTOR | Año de obtención: 2007
+- Centro de Estudio: Universidad Nacional del Centro del Perú | Especialidad: MAGISTER EN DIDACTICA UNIVERSITARIA | Grado: MAGISTER | Año de obtención: 2002
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 2025: SECRETARIA DE ASUNTOS INTERCULTURALES (PARTIDO POLÍTICO PARTIDO POLITICO NACIONAL PERU LIBRE (PERU LIBRE))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2007 - PARTIDO SOCIALISTA
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 168,164.11
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 3,810.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 171,974.11
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MANUEL SEGURA NUM 167 ESTAC E-223-S - SÓTANO 2 URB SANTA BEATRIZ CERCADO - LIMA - LIMA | Autovalúo: S/ 24235.17 | Valor: S/ 47000 | Partida SUNARP: 13621429
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA AREQUIPA NUM 1492 DPTO N°1509 - DÉCIMO QUINTO PISO URB SANTA BEATRIZ CERCADO - LIMA - LIMA | Autovalúo: S/ 131924.89 | Valor: S/ 378627.08 | Partida SUNARP: 13621669
+- INMUEBLE (TERRENO): PARAJE TUKUP WACHANAN - CHONGOS BAJO | Autovalúo: S/ 0 | Valor: S/ 150000 | Nota: DONACIÓN VERBAL DE MIS PADRES ( HERENCIA)
+- INMUEBLE (TERRENO): AMARU KANCHA - AHUÁC | Autovalúo: S/ 0 | Valor: S/ 120000 | Nota: DONACIÓN VERBAL DE MIS PADRES ( HERENCIA)
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: A7N123  | Valor: S/ 40000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AFL255  | Valor: S/ 60000
+
+## Titularidad en Empresas
+- Empresa: CENTRO DE ESTUDIOS Y PROMOCION  CULTURAL  "JAIME CERRON PALOMINO"
+
+## Información Adicional
+**FORMACIÓN ACADÉMICA:** CENTRO DE IDIOMAS "LIMAYNINCHIK JAIME CERRON PALOMINO" ( ORGANIZACIÓN SIN FINES DE LUCRO) - SE ENCUENTRA INACTIVO (DADO DE BAJA POR LA SUNAT)
+
+
+
+## ORGANIZACIÓN: PARTIDO POLITICO PERU ACCION (PERU ACCION)
+============================================================
+
+========================================
+### Candidato: FRANCISCO ERNESTO DIEZ-CANSECO TÁVARA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: FRANCISCO ERNESTO DIEZ-CANSECO TÁVARA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PERU ACCION (PERU ACCION)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 08263758
+
+## Datos Personales
+- Fecha de Nacimiento: 18/04/1946
+- Lugar de Nacimiento: LIMA, LIMA, SAN ISIDRO
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1981 a 2025: Abogado en Independiente
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Nacional Mayor de San Marcos: Abogado ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 0000: PRESIDENTE FUNDADOR (PARTIDO POLITICO PERU ACCION (PERU ACCION))
+- PARTIDARIO: 2020 a 2021: PRESIDENTE (PERU NACION)
+- ELECCIÓN: 1985 a 1990: DIPUTADO(A) (CONVERGENCIA DEMOCRATICA)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 45,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 45,000.00
+
+
+========================================
+### Candidato: ROBERTO DIEGO KOSTER JAUREGUI (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ROBERTO DIEGO KOSTER JAUREGUI
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PERU ACCION (PERU ACCION)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 40676234
+
+## Datos Personales
+- Fecha de Nacimiento: 07/07/1980
+- Lugar de Nacimiento: CUSCO, CUSCO, CUSCO
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: Economista Consultor Externo en Compañía Naviera Natalia SAC
+- 2022 a 2022: Consultor Externo Financiero Administrativo y Contable en IMI DEL PERÚ
+- 2018 a 2021: Gerente de Administración en CAC Santo Domingo SA
+- 2017 a 2018: JEFE DE PLANIFICACIÓN Y PRESUPUESTO en EPS EMUSAP SA
+- 2015 a 2018: Jefe de Negocios en CREDINKA SA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: INFORMÁTICA (1)
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: INGLÉS ()
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de San Antonio Abad del Cusco | Grado: BACHILLER EN ECONOMIA | Concluido: SÍ | Año de obtención: 2009
+- Universidad: Universidad Nacional de San Antonio Abad del Cusco | Grado: ECONOMISTA | Concluido: SÍ | Año de obtención: 2011
+
+## Estudios de Posgrado
+- Centro de Estudio: ESAN | Especialidad: Microfinanzas | Grado:  | Año de obtención: 
+- Centro de Estudio: ENEB BARCELONA | Especialidad: MBA | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: COMISIÓN NACIONAL DE PLAN DE GOBIERNO – PRESIDENTE:  (PARTIDO POLITICO PERU ACCION (PERU ACCION))
+- PARTIDARIO: 2025 a 0000: SECRETARIA NACIONAL GENERAL COLEGIADA  (PARTIDO POLITICO PERU ACCION (PERU ACCION))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 22,800.00
+- Total Ingresos: S/ 22,800.00
+
+
+========================================
+### Candidato: CLARA AMELIA QUISPE TORRES (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CLARA AMELIA QUISPE TORRES
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PERU ACCION (PERU ACCION)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 00076154
+
+## Datos Personales
+- Fecha de Nacimiento: 16/01/1970
+- Lugar de Nacimiento: ICA, CHINCHA, EL CARMEN
+- Domicilio: UCAYALI, CORONEL PORTILLO, YARINACOCHA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1998 a 2025: DOCENTE en IEE FAUSTINO MALDONADO - UGEL CORONEL PORTILLO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: PROFESOR(A) DE EDUCACIÓN PRIMARIA ()
+
+## Estudios Universitarios
+- Universidad Nacional Mayor de San Marcos: BACHILLER EN EDUCACION ()
+- Universidad Peruana Cayetano Heredia: TITULO DE SEGUNDA ESPECIALIDAD EN ACOMPAÑAMIENTO PEDAGOGICO ()
+- INSTITUTO PEDAGOGICO LATINO AMERICANO CARIBEÑO CUBA: MAESTRO ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 2023: FUNDADOR (MOVIMIENTO VERDE DE UCAYALI)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2023 - MOVIMIENTO VERDE DE UCAYALI
+- RENUNCIA: 2012 - MOVIMIENTO NUEVA IZQUIERDA
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 38,806.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 1,680.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 40,486.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES):     LOTE 12 FUNDO CANAHAN CALLERIA - CORONEL PORTILLO - UCAYALI | Autovalúo: S/ 161000 | Valor: S/ 230000 | Partida SUNARP: 40000936
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES):     LOTE 11 FUNDO CANAHAN CALLERIA - CORONEL PORTILLO - UCAYALI | Autovalúo: S/ 175000 | Valor: S/ 250000 | Partida SUNARP: 40001105
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: NY39138 | Valor: S/ 1500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: NY61798 | Valor: S/ 1500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 0528KU  | Valor: S/ 5500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 0529KU  | Valor: S/ 5500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 0530KU  | Valor: S/ 5500
+
+
+
+## ORGANIZACIÓN: PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO)
+============================================================
+
+========================================
+### Candidato: MARIO ENRIQUE VIZCARRA CORNEJO (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARIO ENRIQUE VIZCARRA CORNEJO
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 04411300
+
+## Datos Personales
+- Fecha de Nacimiento: 12/07/1954
+- Lugar de Nacimiento: MOQUEGUA, MARISCAL NIETO, MOQUEGUA
+- Domicilio: MOQUEGUA, MARISCAL NIETO, MOQUEGUA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1993 a 2017: GERENTE ADMINISTRATIVO en CyM VIZCARRA SAC
+- 1998 a 2025: GERENTE GERENTE ADMINISTRATIVO en AGROTECNICA ESTUQUIÑA SA.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: UNIVERSIDAD NACIONAL DE INGENIERIA | Grado: INGENIERIA INDUSTRIAL | Concluido: SÍ | Año de obtención: 1978
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad ESAN | Especialidad: MAGISTER EN ADMINISTRACION | Grado: MAGISTER | Año de obtención: 2003
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: MIEMBRO DE LA COMISIÓN POLÍTICA NACIONAL (PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO))
+
+## Relación de Sentencias
+- PENAL: Materia de la Demanda / Delito:  | Fallo / Pena: PENA PRIVATIVA DE LA LIBERTAD | Tipo: SUSPENDIDA | Cumplimiento: 
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 117,684.00
+- Total Ingresos: S/ 117,684.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE MOQUEGUA NUM 828     MOQUEGUA - MARISCAL NIETO - MOQUEGUA | Autovalúo: S/ 181050 | Valor: S/ 300000 | Partida SUNARP: 05000989
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE TORIBIO PACHECO#113 Y LIMA#400-A. NUM 113  20 URB VALLECITO AREQUIPA - AREQUIPA - AREQUIPA | Autovalúo: S/ 4595.91 | Valor: S/ 4595.91 | Partida SUNARP: 11337658
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE TORIBIO PACHECO#113 Y LIMA#400-A. NUM 113  15 URB VALLECITO AREQUIPA - AREQUIPA - AREQUIPA | Autovalúo: S/ 22528.08 | Valor: S/ 22528.08 | Partida SUNARP: 11337653
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE TORIBIO PACHECO#113 Y LIMA#400-A. NUM 113  16 URB VALLECITO AREQUIPA - AREQUIPA - AREQUIPA | Autovalúo: S/ 17244.05 | Valor: S/ 17244.05 | Partida SUNARP: 11337654
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE TORIBIO PACHECO#113 Y LIMA#400-A. NUM 113  31 URB VALLECITO AREQUIPA - AREQUIPA - AREQUIPA | Autovalúo: S/ 216476.92 | Valor: S/ 216476.92 | Partida SUNARP: 11337669
+- INMUEBLE (DERECHOS MINEROS): ZONA: ZONA REGISTRAL XII - SEDE AREQUIPA; OFICINA: AREQUIPA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 11399715 | Nota: con resolucion de presidencia de INGEMMET N° 3234-07-12-2018 SE DRCLARO LA CADUCIDAD DEL DENUNCIA
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: Z8G376  | Valor: S/ 10000
+
+## Titularidad en Empresas
+- Empresa: Agrotecnica Estuquilla | ACCIONES: 30 | Valor: S/ 100
+- Empresa: Vizcarra SAC | ACCIONES: 300 | Valor: S/ 1000
+- Empresa: ASOCIACION CIVIL NO GUBERNAMENTAL DE DESARROLLO AMANECER SIGLA: ONG AMANECER
+- Empresa: EMPRESA DE COMERCIALIZACION Y SERVICIOS MULTIPLES "ECOS" S.C. R.LTDA | PARTICIPACIONES: 1 | Valor: S/ 1
+- Empresa: TRANSACCIONES DE MERCADO EXTERNO S.C.R.LTDA  sigla: TRAMEZ S.R.LTDA. | ACCIONES: 33.33 | Valor: S/ 1000000
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: CARLOS HERNAN ILLANES CALDERON (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CARLOS HERNAN ILLANES CALDERON
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO)
+**Región/Distrito Electoral:** LIMA
+**Número:** 2
+**DNI:** 43594332
+
+## Datos Personales
+- Fecha de Nacimiento: 27/01/1962
+- Lugar de Nacimiento: ICA, CHINCHA, CHINCHA ALTA
+- Domicilio: LIMA, LIMA, LA VICTORIA
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: GERENTE GENERAL en PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO)
+- 2018 a 2020: DIRECTOR NACIONAL en Dirección de Inteligencia Nacional - DINI
+- 2017 a 2018: PRESIDENTE en Comisión de Investigación de Accidentes de Aviación (CIAA)
+- 2017 a 2017: COORDINADOR en Centro de Operaciones de Emergencia Sectorial (COES) - MTC
+- 2016 a 2016: ASESOR en Dirección General de Educación y Doctrina (DIGED-FAP)
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Escuela de Oficiales de la Fuerza Aérea del Perú | Grado: BACHILLER EN CIENCIAS DE LA ADMINISTRACION AEROESPACIAL | Concluido: SÍ | Año de obtención: 2006
+
+## Estudios de Posgrado
+- Centro de Estudio: Centro de Altos Estudios Nacionales - CAEN | Especialidad: MAGISTER EN ADMINISTRACION Y GESTION PUBLICA | Grado: MAGISTER | Año de obtención: 2012
+- Centro de Estudio: Universidad Nacional Agraria La Molina | Especialidad: MAESTRIA DE ADMINISTRACION | Grado:  | Año de obtención: 
+- Centro de Estudio: Universidad Nacional Federico Villarreal | Especialidad: MAESTRIA EN INGENIERIA DE SISTEMAS | Grado:  | Año de obtención: 
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: 10mo CURSO ANUAL DE ESPECIALIZACION EN ORGANIZACION Y METODOS
+- Centro de Estudio:  | Especialidad: GERENCIA PARA CLINICAS Y HOSPITALES
+- Centro de Estudio:  | Especialidad: SEGURIDAD Y DEFENSA NACIONAL
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: REPRESENTANTE LEGAL (PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO))
+- PARTIDARIO: 2022 a 0000: APODERADO (PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 100,334.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 100,334.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE 3 MZ E 5 LOTE 33 URB LA RIVIERA DE MONTERRICO LA MOLINA - LIMA - LIMA | Autovalúo: S/ 150313.22 | Valor: S/ 300000 | Partida SUNARP: 45015351 | Nota: PROPIETARIO POR SOCIEDAD CONYUGAL
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA EL POLO   OFIC 479 EDIF S/N SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 26629.08 | Valor: S/ 53258.16 | Partida SUNARP: 46265335 | Nota: REPRESENTA EL 50% DE LA PROPIEDAD
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: NY49024 | Valor: S/ 1000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CUV401  | Valor: S/ 30000
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** a) El trabajo declarado en EXPERIENCIA LABORAL 1, es ad honorem y valorizado en especie por la organización política.,
+b) Asociación civil  sin fines de lucro denominado "INSTITUTO PROGRESO Y DESARROLLO NACIONAL" con siglas IPRODEN,  donde actualmente soy vicepresidente de la asociación.
+
+
+========================================
+### Candidato: JUDITH CARLA MENDOZA DIAZ (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JUDITH CARLA MENDOZA DIAZ
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PERU PRIMERO (PERU PRIMERO)
+**Región/Distrito Electoral:** JUNIN
+**Número:** 3
+**DNI:** 40931145
+
+## Datos Personales
+- Fecha de Nacimiento: 26/03/1981
+- Lugar de Nacimiento: LIMA, LIMA, RIMAC
+- Domicilio: JUNIN, SATIPO, SATIPO
+- Distrito Electoral: JUNIN
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: COORDINADORA DE PROYECTOS en GMK INNVERSIONES INMOBILIARIAS SAC
+- 2019 a 2019: PERSONAL DE APOYO PARA LA OFICINA DE ENLACE en MUNICIPALIDAD PROVINCIAL DE SATIPO
+- 2021 a 2021: SERVICIO DE GESTION EN PLANES DE ARTICULACION COMERCIAL en SIERRA Y SELVA EXPORTADORA
+- 2020 a 2020: PERSONAL DE APOYO  PARA LA OFICINA DE ENLACE en MUNICIPALIDAD DISTRITAL DE SATIPO
+- 2020 a 2020: PERSONAL DE APOYO  PARA LA OFICINA DE ENLACE en MUNICIPALIDAD PROVINCIAL DE SATIPO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: CURSO DE CAPACITACION EN DISEÑO Y EVALUACION DE POLITICAS PUBLICAS (1)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - ACCION POPULAR
+- RENUNCIA: 2007 - PARTIDO RENACIMIENTO ANDINO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 31,150.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 31,150.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): UBICACION RURAL CARRETERA MARGINAL SATIPO-RIO NEGRO MARGEN IZQUIERDA KM. 1.5       SATIPO - SATIPO - JUNIN | Autovalúo: S/ 26591.5 | Valor: S/ 200000 | Partida SUNARP: 11078373
+
+## Titularidad en Empresas
+- Empresa: GENERADORA DEL ALTO UCAYALI | ACCIONES: 750 | Valor: S/ 750
+
+
+
+## ORGANIZACIÓN: PARTIDO POLITICO PRIN (PRIN)
+============================================================
+
+========================================
+### Candidato: WALTER GILMER CHIRINOS PURIZAGA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: WALTER GILMER CHIRINOS PURIZAGA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PRIN (PRIN)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 18870364
+
+## Datos Personales
+- Fecha de Nacimiento: 27/06/1968
+- Lugar de Nacimiento: LA LIBERTAD, ASCOPE, PAIJAN
+- Domicilio: LIMA, LIMA, LA MOLINA
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2018 a 2018: DIRECTOR GENERAL DE GOBIERNO DEL INTERIOR en MINISTERIO DEL INTERIOR
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: PROFESIONAL TÉCNICO EN MERCADOTECNIA ()
+
+## Estudios Universitarios
+- Universidad: Universidad Privada Telesup S.A.C. | Grado: CONTADOR PÚBLICO | Concluido: SÍ | Año de obtención: 2016
+- Universidad: Universidad Privada Telesup S.A.C. | Grado: Bachiller en Contabilidad y Finanzas | Concluido: SÍ | Año de obtención: 2013
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD NACIONAL ENRIQUE GUZMAN Y VALLE | Especialidad: MAESTRIA EN GESTION PUBLICA | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2022 a 0000: APODERADO LEGAL (PARTIDO POLITICO PRIN (PRIN))
+- PARTIDARIO: 2022 a 0000: FUNDADOR (PARTIDO POLITICO PRIN (PRIN))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2014 - RENOVACION POPULAR
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 24,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 24,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): ZONA: ZONA REGISTRAL V - SEDE TRUJILLO; OFICINA: TRUJILLO | Autovalúo: S/ 1520 | Valor: S/ 200000 | Partida SUNARP: 04023616 | Nota: CASA HABITACION
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D2Z087  | Valor: S/ 45000
+
+
+========================================
+### Candidato: JULIO ALBERTO VEGA YBAÑEZ (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JULIO ALBERTO VEGA YBAÑEZ
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PRIN (PRIN)
+**Región/Distrito Electoral:** ANCASH
+**Número:** 2
+**DNI:** 10684615
+
+## Datos Personales
+- Fecha de Nacimiento: 09/02/1967
+- Lugar de Nacimiento: ANCASH, SANTA, CHIMBOTE
+- Domicilio: LIMA, LIMA, LOS OLIVOS
+- Distrito Electoral: ANCASH
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2002 a 2025: PROMOTOR - DIRECTOR en IEP COLEGIO PERUANO DE CIENES
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 1991
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 1991
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSIDAD SAN MARTIN DE PORRES | Especialidad: DERECHO EN CIENCIAS PENALES | Grado: MAGISTER | Año de obtención: 1993
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2022 a 0000: FUNDADOR (PARTIDO POLITICO PRIN (PRIN))
+- PARTIDARIO: 2022 a 0000: SUB SECRETARÍA GENERAL NACIONAL (PARTIDO POLITICO PRIN (PRIN))
+- ELECCIÓN: 1996 a 1998: REGIDOR(A) DISTRITAL (ORGANIZACIÓN POLÍTICA LOCAL PROVINCIAL SOMOS LIMA)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2019 - VICTORIA NACIONAL
+- RENUNCIA: 2014 - RENOVACION POPULAR
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 15,600.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 15,600.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ANGELICA GAMARRA DE LEON NUM 909  N° 4 - TIENDA N° 4 URB EL TREBOL TERCERA ETAPA LOS OLIVOS - LIMA - LIMA | Autovalúo: S/ 26774.32 | Valor: S/ 26774.32 | Partida SUNARP: 11623691
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE 36 NUM 2195, 2197 Y 2199  N° 6 - HOSTAL URB EL TREBOL TERCERA ETAPA LOS OLIVOS - LIMA - LIMA | Autovalúo: S/ 459055.25 | Valor: S/ 459055.25 | Partida SUNARP: 11623693
+- INMUEBLE (REGISTRO DE PREDIOS): MZ N'' LOTE 10 - URBANIZACION POPULAR LAS PRADERAS DE LA MOLINA - DPTO: LIMA PROV: LIMA DIST: LA MOLINA | Autovalúo: S/ 321129.68 | Valor: S/ 321129.68 | Partida SUNARP: P02034913
+- INMUEBLE (CASA HABITACION): MZ A LOTE 26 URB EL TREBOL II ETAPA | Autovalúo: S/ 11688.21 | Valor: S/ 111688.21
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AGZ894  | Valor: S/ 500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CAA227  | Valor: S/ 50000
+
+
+========================================
+### Candidato: MAYRA LIZETH VARGAS GIL (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MAYRA LIZETH VARGAS GIL
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO POLITICO PRIN (PRIN)
+**Región/Distrito Electoral:** LIMA
+**Número:** 3
+**DNI:** 46203141
+
+## Datos Personales
+- Fecha de Nacimiento: 04/06/1989
+- Lugar de Nacimiento: LIMA, LIMA, MIRAFLORES
+- Domicilio: LIMA, LIMA, SAN MARTIN DE PORRES
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2024: DOCENTE en UNIVERSIDAD SAN JUAN BAUTISTA
+- 2024 a 2024: DOCENTE UNIVERSITARIA en UNIVERSIDAD PERUANA CAYETANO HEREDIA
+- 2017 a 2022: INVESTIGADOR en UNIVERSIDAD PERUANA CAYETANO HEREDIA
+- 2015 a 2016: INS´PECTOR SANITARIO en MUNICIPALIDAD DISTRITAL DE SAN MARTIN DE PORRES
+- 2020 a 2021: SERUMISTA en CENTRO DE SALUD LOS OLIVOS
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Ricardo Palma | Grado: LICENCIADA EN BIOLOGÍA | Concluido: SÍ | Año de obtención: 2019
+- Universidad: Universidad Ricardo Palma | Grado: BACHILLER EN BIOLOGIA | Concluido: SÍ | Año de obtención: 2014
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Peruana Cayetano Heredia | Especialidad: MAESTRO EN MICROBIOLOGÍA | Grado: MAGISTER | Año de obtención: 2023
+- Centro de Estudio: UNIVERSIDAD AUTONOMA DE ICA | Especialidad: MAESTRIA DE GESTION PUBLICA | Grado:  | Año de obtención: 
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 21,600.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 21,600.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: B0C137  | Valor: S/ 19500
+
+## Anotaciones Marginales
+- 
+
+
+
+## ORGANIZACIÓN: PARTIDO SICREO (SICREO)
+============================================================
+
+========================================
+### Candidato: ALFONSO CARLOS ESPA Y GARCES-ALVEAR (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ALFONSO CARLOS ESPA Y GARCES-ALVEAR
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO SICREO (SICREO)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 10266270
+
+## Datos Personales
+- Fecha de Nacimiento: 01/09/1960
+- Lugar de Nacimiento: LIMA, LIMA, MIRAFLORES
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2008 a 2023: DIRECTOR DE COMUNICACIONES en PRENSA Y CULTURA EMBAJADA DE ESTADOS UNIDOS
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Pontificia Universidad Católica del Perú: BACHILLER EN DERECHO ()
+- Pontificia Universidad Católica del Perú: ABOGADO ()
+
+## Estudios de Posgrado (Otros)
+- : Master Ciencia Política (1)
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: APODERADO (PARTIDO SICREO (SICREO))
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO SICREO (SICREO))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 105,103.00
+- Total Ingresos: S/ 105,103.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (DEPARTAMENTO): CALLE SALAZAR, ALFEREZ ALFREDO 0685 DPT 701 | Autovalúo: S/ 573759.81 | Valor: S/ 573759.81
+- INMUEBLE (ESTACIONAMIENTO): CALLE SALAZAR, ALFEREZ ALFREDO 0689 EST 13 | Autovalúo: S/ 18917.62 | Valor: S/ 18917.62
+- INMUEBLE (ESTACIONAMIENTO): CALLE SALAZAR, ALFEREZ ALFREDO 0689 EST 14 | Autovalúo: S/ 19852.49 | Valor: S/ 19852.49
+- INMUEBLE (ESTACIONAMIENTO): CALLE SALAZAR, ALFEREZ ALFREDO 0689 EST 15 | Autovalúo: S/ 22877.29 | Valor: S/ 22877.29
+- INMUEBLE (DEPOSITO): CALLE SALAZAR, ALFEREZ ALFREDO 0689 DEP 04 | Autovalúo: S/ 3698.39 | Valor: S/ 3698.39
+- MUEBLE (CAMIONETA RURAL): Placa: C6I503 | Valor: S/ 20000
+- MUEBLE (CAMIONETA RURAL): Placa: B4M288 | Valor: S/ 25000
+
+## Titularidad en Empresas
+- Empresa: JANUS-GLOBAL HY BOND FUND-DIST | ACCIONES: 306.92 | Valor: S/ 104.26
+- Empresa: ROBECO-HIGH YIELD BONDS | ACCIONES: 205.65 | Valor: S/ 147.34
+- Empresa: BP PLC-SPONDS ADR | ACCIONES: 2728 | Valor: S/ 15.4
+- Empresa: SPDR-GOLD.SHARES | ACCIONES: 1339 | Valor: S/ 148.21
+- Empresa: E.G.A. EMPRESARIAL SOCIEDAD ANONIMA CERRADA | ACCIONES: 239395 | Valor: S/ 1
+- Empresa: CREDICORP CAPITAL CONSERVADOR | ACCIONES: 266495 | Valor: S/ 280306
+- Empresa: Ferreycorp | ACCIONES: 480615 | Valor: S/ 1.76
+
+
+========================================
+### Candidato: ALEJANDRO AGUSTIN SANTA MARIA SILVA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ALEJANDRO AGUSTIN SANTA MARIA SILVA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO SICREO (SICREO)
+**Región/Distrito Electoral:** LA LIBERTAD
+**Número:** 2
+**DNI:** 17876347
+
+## Datos Personales
+- Fecha de Nacimiento: 27/07/1956
+- Lugar de Nacimiento: PIURA, PIURA, PIURA
+- Domicilio: LA LIBERTAD, TRUJILLO, VICTOR LARCO HERRERA
+- Distrito Electoral: LA LIBERTAD
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2022 a 2025: Ingeniero Industrial en Consultor independiente
+- 2024 a 2025: Presidente en Comisión Brandt
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Nacional de Ingeniería: BACHILLER EN INGENIERÍA INDUSTRIAL ()
+- Universidad Nacional de Ingeniería: INGENIERO INDUSTRIAL ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 2024: FUNDADOR (MOVIMIENTO REGIONAL BICENTENARIO - LA LIBERTAD)
+- PARTIDARIO: 2021 a 2024: PRESIDENTE (MOVIMIENTO REGIONAL BICENTENARIO - LA LIBERTAD)
+- ELECCIÓN: 1995 a 2000: CONGRESISTA (PARTIDO APRISTA PERUANO)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - MOVIMIENTO REGIONAL BICENTENARIO - LA LIBERTAD
+- RENUNCIA: 2020 - TODOS POR EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 5,210.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 9,600.00
+- Total Ingresos: S/ 14,810.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE FLOR DE LA CANELA MZ M LOTE 12 DPTO 04 4TO PISO URB PALMERAS DEL GOLF TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 0 | Valor: S/ 240000 | Partida SUNARP: 03010068 | Nota: SE DESPRENDIO DE 01 DEPARTAMENTO Y 01 ESTACIONAMIENTO EN EL AÑO 1997 MEDIANTE MINUTA EN NOTARIA, COMPRADOR NO ELEVO ESTAS TRANSFERENCIAS A SUNARP, VALOR REFERENCIA S/ 240,000
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ M LOTE 12 ESTAC 04 URB LAS PALMERAS DEL GOLF TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 0 | Valor: S/ 12000 | Partida SUNARP: 03010072 | Nota: SE DESPRENDIO DE 01 ESTACIONAMIENTO EN EL AÑO 1997 MEDIANTE MINUTA EN NOTARIA, COMPRADOR NO ELEVO ESTAS TRANSFERENCIAS A SUNARP, VALOR REFERENCIAL  12000
+- MUEBLE (Camioneta NISSAN): Placa: T8E896 | Valor: S/ 12000
+
+## Titularidad en Empresas
+- Empresa: SOCIEDAD ENERGETICA DEL RIO MARAÑON S.A.C. | ACCIONES: 300 | Valor: S/ 3
+
+
+========================================
+### Candidato: MELITZA MELANIA YANZICH VILLAGARCIA (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MELITZA MELANIA YANZICH VILLAGARCIA
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PARTIDO SICREO (SICREO)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 40311520
+
+## Datos Personales
+- Fecha de Nacimiento: 24/08/1979
+- Lugar de Nacimiento: JUNIN, YAULI, LA OROYA
+- Domicilio: LIMA, LIMA, PUEBLO LIBRE
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2015 a 2018: Gerente de Innovación y Desarrollo en Instituto Peruano de Fomento Educativo
+- 2018 a 2022: Gerente General en Instituto Peruano de Fomento Educativo
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: PROFESIONAL EN ADMINISTRACIÓN DE NEGOCIOS ()
+
+## Estudios Universitarios
+- Universidad: Universidad Peruana de Ciencias Aplicadas S.A.C. | Grado: BACHILLER EN ADMINISTRACIÓN DE EMPRESAS | Concluido: SÍ | Año de obtención: 2021
+- Universidad: Universidad Peruana de Ciencias Aplicadas S.A.C. | Grado: LICENCIADA EN ADMINISTRACIÓN DE EMPRESAS | Concluido: SÍ | Año de obtención: 2024
+
+## Estudios de Posgrado
+- Centro de Estudio: CENTRUM PUCP | Especialidad: Administración de Negocios | Grado:  | Año de obtención: 
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: Máster Internacional en Innovación y Sostenibilidad
+- Centro de Estudio:  | Especialidad: Programa de Especialización en Metodologías Ágiles
+- Centro de Estudio:  | Especialidad: Scrum Product Owner Certified
+- Centro de Estudio:  | Especialidad: CESVIP Lombardia Italia
+- Centro de Estudio:  | Especialidad: Curso de Capacitación en Inteligencia Artificial Generativa
+- Centro de Estudio:  | Especialidad: Gestión del Aprendizaje Virtual en las Organizaciones
+- Centro de Estudio:  | Especialidad: Curso de capacitación en Indicadores de Gestión
+- Centro de Estudio:  | Especialidad: Programa Especializado en Gestión Pública
+- Centro de Estudio:  | Especialidad: Team Kanban Practitioner
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO SICREO (SICREO))
+- PARTIDARIO: 2023 a 0000: MIEMBRO DEL COMITÉ EJECUTIVO NACIONAL (PARTIDO SICREO (SICREO))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 1,900.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 1,900.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA GENERAL VIVANCO NUM 958 DPTO 401 CUARTO PISO BLOCK C   PUEBLO LIBRE - LIMA - LIMA | Autovalúo: S/ 347197.76 | Valor: S/ 347197.76 | Partida SUNARP: 11417974
+
+## Información Adicional
+**FORMACIÓN ACADÉMICA:** •	Ponente en el XXXII Congreso Internacional: “Equidad, Inclusión y Desarrollo Estudiantil” – Asociación Panamericana de Crédito Educativo | Costa Rica, 2022 
+•	Ponente en el XXIX Congreso Internacional: Innovación y Buenas Prácticas en Crédito Educativo – Asociación Panamericana de Crédito Educativo | Colombia, 2019 
+•	Titular del Comité de Veeduría de la Beca 18 – Resolución Ministerial N° 108-2012-ED
+
+## Anotaciones Marginales
+- 
+
+
+
+## ORGANIZACIÓN: PERU MODERNO
+============================================================
+
+========================================
+### Candidato: CARLOS ERNESTO JAICO CARRANZA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CARLOS ERNESTO JAICO CARRANZA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PERU MODERNO
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 06529088
+
+## Datos Personales
+- Fecha de Nacimiento: 28/04/1967
+- Lugar de Nacimiento: ANCASH, SANTA, CHIMBOTE
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2025: GERENTE GENERAL en ALPAXOR S.A.C.
+- 2022 a 2025: ABOGADO INDEPENDIENTE en CARLOS ERNESTO JAICO CARRANZA
+- 2021 a 2022: SECRETARIO GENERAL en DESPACHO PRESIDENCIAL
+- 2020 a 2021: ASESOR PARLAMENTARIO en CONGRESO DE LA REPUBLICA DEL PERU
+- 2014 a 2018: PROFESOR DE CATEDRA en UNIVERSIDAD TECMILENIO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2021
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSITY OF FRIBOURG | Especialidad: GRADO DE LICENCIADO EN DERECHO (MÁSTER EN DERECHO) (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2018
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: MBA
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2023 - ALIANZA PARA EL PROGRESO
+- RENUNCIA: 2019 - TODOS POR EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 23,408.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 23,750.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 47,158.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): MZ G2 LOTE 2 - URBANIZACION SAN JUAN PARCELA A - DPTO: LIMA PROV: LIMA DIST: SAN JUAN DE MIRAFLORES | Autovalúo: S/ 45426.58 | Valor: S/ 45426.58 | Partida SUNARP: P03175877 | Nota: HA LA FECHA CUENTO CON EL 20% DE ACCIONES Y DERECHOS DE LA PROPIEDAD INMUEBLE
+
+## Titularidad en Empresas
+- Empresa: CENTRUM IUSTITIA ABOGADOS S.A.C. | ACCIONES: 1900 | Valor: S/ 1900
+- Empresa: ALPAXOR S.A.C. | ACCIONES: 49999 | Valor: S/ 49999
+
+
+========================================
+### Candidato: MIGUEL ELIAS ALMENARA HUAYTA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MIGUEL ELIAS ALMENARA HUAYTA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PERU MODERNO
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 09126471
+
+## Datos Personales
+- Fecha de Nacimiento: 13/03/1961
+- Lugar de Nacimiento: LIMA, LIMA, SANTIAGO DE SURCO
+- Domicilio: LIMA, LIMA, SAN JUAN DE MIRAFLORES
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1991 a 2025: GERENTE GENERAL en CASAL INGENIEROS S.A.C.
+- 2004 a 2025: GERENTE GENERAL en SERSANIS S.A.C.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional de Ingeniería | Grado: BACHILLER EN CIENCIAS | Concluido: SÍ | Año de obtención: 1984
+
+## Estudios de Posgrado
+- Centro de Estudio: Pontificia Universidad Católica del Perú | Especialidad: MAGÍSTER EN ADMINISTRACIÓN ESTRATÉGICA DE EMPRESAS | Grado: MAGISTER | Año de obtención: 2004
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: MAESTRÍA EN GESTIÓN DE ENERGÍA
+- Centro de Estudio:  | Especialidad: SEGUNDA ESPECIALIZACIÓN EN GERENCIA DE INGENIERÍA DEL GAS
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - PARTIDO FRENTE DE LA ESPERANZA 2021
+- RENUNCIA: 2015 - PERU POSIBLE
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 49,296.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 57,975.00
+- Total Ingresos: S/ 107,271.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LOS METEOROS NUM 129   EDIFICIO D DPTO 201 - SEGUNDO PISO ZONA PARCELACION SEMIRUSTICA LA CAMPIÑA - 4TA ETAPA CHORRILLOS - LIMA - LIMA | Autovalúo: S/ 72190.78 | Valor: S/ 340000 | Partida SUNARP: 12926552
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA GUARDIA CIVIL NUM 616 ESTAC 25 - SÓTANO ZONA PARCELACION SEMIRUSTICA LA CAMPIÑA - 4TA ETAPA CHORRILLOS - LIMA - LIMA | Autovalúo: S/ 7302.92 | Valor: S/ 30000 | Partida SUNARP: 12926621
+- INMUEBLE (PREDIO): Av. Prolongación Pedro Miota 713B, Mz A Lt 8, Asociación Anexo 5 El Bosque, San Juan de Miraflores, Lima, Lima. | Autovalúo: S/ 539000 | Valor: S/ 1350000 | Nota: Predio en posesión no independizado en proceso de saneamiento.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: OG4338  | Valor: S/ 1000
+
+## Titularidad en Empresas
+- Empresa: CASAL INGENIEROS S.A.C. | ACCIONES: 1125966.6 | Valor: S/ 1125966.6
+- Empresa: SERSANIS S.A.C. | ACCIONES: 1200 | Valor: S/ 1200
+- Empresa: LUBSANIS S.R.L. | PARTICIPACIONES: 5340 | Valor: S/ 5340
+
+
+========================================
+### Candidato: LIZ VERONICA QUISPE SANTOS (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: LIZ VERONICA QUISPE SANTOS
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PERU MODERNO
+**Región/Distrito Electoral:** LIMA
+**Número:** 3
+**DNI:** 40727925
+
+## Datos Personales
+- Fecha de Nacimiento: 26/02/1980
+- Lugar de Nacimiento: JUNIN, HUANCAYO, CHILCA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2022 a 2025: EXPOSITORA ESPECIALIZADA en UNIVERSIDAD PERUANA DE CIENCIAS APLICADAS S.A.C.
+- 2021 a 2025: DOCENTE DE POSGRADO en UNIVERSIDAD CESAR VALLEJO S.A.C.
+- 2019 a 2019: DIRECTORA GENERAL DE LOS CENTROS ACADÉMICOS en ASOCIACION DE EXPORTADORES
+- 2017 a 2020: GERENTE GENERAL en MDE ENTERPRISES S.A.C.
+- 2010 a 2017: COORDINADORA GENERAL Y DOCENTE DEL INSTITUTO DE DESARROLLO ECONÓMICO DE ESAN en UNIVERSIDAD ESAN
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional Federico Villarreal | Grado: LICENCIADA EN ADMINISTRACION | Concluido: SÍ | Año de obtención: 2011
+- Universidad: Universidad Nacional Federico Villarreal | Grado: BACHILLER EN ADMINISTRACION | Concluido: SÍ | Año de obtención: 2005
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad ESAN | Especialidad: MAGISTER EN ADMINISTRACION | Grado: MAGISTER | Año de obtención: 2010
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: PROGRAMA INTERNACIONAL EN GESTIÓN PÚBLICA
+- Centro de Estudio:  | Especialidad: HIDDEN NO MORE: EMPOWERING WOMEN LEADERS IN STEM
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2018 - TODOS POR EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 44,409.25
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 26,651.26
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 71,060.51
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON MONTE CAOBA NUM 1035 ESTAC 170 - PRIMER PISO URB PROLONGACIÓN BENAVIDES SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 1970.9 | Valor: S/ 36580 | Partida SUNARP: 13762772
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LOMA DE LAS CLIVIAS NUM 229 DPTO 202 - BLOQUE H  - SEGUNDO PISO URB PROLONGACIÓN BENAVIDES SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 141199.12 | Valor: S/ 586176.21 | Partida SUNARP: 13762986
+
+## Información Adicional
+**EXPERIENCIA LABORAL:** OFICIAL DE ESCUELA DE LA FUERZA AÉREA DEL PERÚ - GRADUDADA COMO PILOTO EN DICIEMBRE DE 2003.
+**FORMACIÓN ACADÉMICA:** ESTUDIANTE DOCTORAL EN CIENCIAS DE LA ADMINISTRACIÓN EN LA UNIVERSIDAD ESAN
+**FORMACIÓN ACADÉMICA:** PROGRAMA EJECUTIVO DE GESTIÓN PÚBLICA DE LA UNIVERSIDAD DE BUENOS AIRES - CONCLUIDO EN EL AÑO 2022
+**FORMACIÓN ACADÉMICA:** Strategic Management and Global Leadership - INCAE Business School -Concluido en el año 2019
+**FORMACIÓN ACADÉMICA:** Simposio de Investigación Facilitating Leadership in a Knowledge-Based Society- Universidad Autónoma de Madrid desarrollado en la Universidad de Harvard-EE.UU- Concluidos en el año 2022.
+**FORMACIÓN ACADÉMICA:** Women entrepreneurship Program EE.UU- INCAE Business School - Concluidos en el año 2017
+**FORMACIÓN ACADÉMICA:** Women CEO Program CENTRUM- Concluidos en el año 2017
+**FORMACIÓN ACADÉMICA:** Women 's Executive Leadership November Program - USA - INCAE Business School - Concluidos en el año 2015.
+**FORMACIÓN ACADÉMICA:** Internationalization Strategies-Universitat Ramon Llull-ESADE-Barcelona- Spain- Concluidos en el año 2009
+**INFORMACIÓN ADICIONAL:** A la fecha, me desempeño como presidenta de la asociación denominada “HUARMIS ASSOCIATION”, identificada con RUC N.° 20615171876. Dicha asociación, se enfoca en poblaciones vulnerables.
+
+
+
+## ORGANIZACIÓN: PODEMOS PERU (PP)
+============================================================
+
+========================================
+### Candidato: JOSE LEON LUNA GALVEZ (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JOSE LEON LUNA GALVEZ
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PODEMOS PERU (PP)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 07246887
+
+## Datos Personales
+- Fecha de Nacimiento: 17/07/1955
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: CONGRESISTA en CONGRESO DE LA REPUBLICA
+- 2011 a 2025: ASESOR en NSTITUTO SUPERIOR TECNOLOGICO PRIVADO INTUR PERU INSTITUTO INTERNACIONAL DE TURISMO E.I.R.L
+- 2023 a 2025: ASESOR en SABIO ANTUNEZ DE MAYOLO E.I.R.L.
+- 2020 a 2025: ASESOR en UNIVERSIDAD PRIVADA TELESUP S.A.C.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: ECONOMISTA | Concluido: SÍ | Año de obtención: 2000
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN CIENCIAS ECONOMICAS | Concluido: SÍ | Año de obtención: 2000
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad de San Martín de Porres | Especialidad: DOCTOR EN EDUCACION | Grado: DOCTOR | Año de obtención: 2005
+- Centro de Estudio: Universidad de San Martín de Porres | Especialidad: MAESTRO EN ECONOMIA MENCION EN COMERCIO Y FINANZAS INTERNACIONALES | Grado: MAGISTER | Año de obtención: 2004
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2017 a 0000: FUNDADOR (PODEMOS PERU (PP))
+- PARTIDARIO: 2021 a 0000: PRESIDENTE FUNDADOR (PODEMOS PERU (PP))
+- ELECCIÓN: 2011 a 2016: CONGRESISTA (ALIANZA SOLIDARIDAD NACIONAL)
+- ELECCIÓN: 2021 a 2025: CONGRESISTA (PODEMOS PERU (PP))
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2016 - RENOVACION POPULAR
+- RENUNCIA: 2016 - ALIANZA ELECTORAL SOLIDARIDAD NACIONAL - UPP
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 339,848.64
+- Remuneración Bruta Privada: S/ 723,690.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 10,345,500.00
+- Total Ingresos: S/ 11,409,038.64
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA AREQUIPA NUM 294   URB SANTA BEATRIZ CERCADO - LIMA - LIMA | Autovalúo: S/ 267520 | Valor: S/ 267520 | Partida SUNARP: 47800889 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS):       AA.HH  SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 455911 | Valor: S/ 455911 | Partida SUNARP: 44860767 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ D LOTE 18 URB LOS JARDINES DE SAN JUAN SAN JUAN DE LURIGANCHO - LIMA - LIMA | Autovalúo: S/ 176871 | Valor: S/ 176871 | Partida SUNARP: 43194860 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS):       URB SANTA BEATRIZ CERCADO - LIMA - LIMA | Autovalúo: S/ 461500 | Valor: S/ 461500 | Partida SUNARP: 07034536 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA AREQUIPA NUM 3545   FUNDO CHACARILLA SANTA CRUZ SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 774675 | Valor: S/ 774675 | Partida SUNARP: 49060021 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA AREQUIPA NUM 3595  DE DOS PLANTAS   SAN ISIDRO - LIMA - LIMA | Autovalúo: S/ 431720 | Valor: S/ 431720 | Partida SUNARP: 49019514 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON CRISTOBAL DE LOZADA Y PUGA NUM 194 DPTO 710 - SETIMO PISO BLOCK B URB PANDO SAN MIGUEL - LIMA - LIMA | Autovalúo: S/ 151627.5 | Valor: S/ 151627.5 | Partida SUNARP: 11822613 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN JUAN DE LURIGANCHO- MZ J3 LOTE 21 SECCION A - PRIMER PISO - URBANIZACION CHACARILLA DE OTER | Autovalúo: S/ 17000 | Valor: S/ 17000 | Partida SUNARP: P02241422 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN JUAN DE LURIGANCHO- MZ J3 LOTE 21 SECCION B -SEGUNDO PISO - URBANIZACION CHACARILLA DE OTER | Autovalúo: S/ 17000 | Valor: S/ 17000 | Partida SUNARP: P02241423 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN JUAN DE LURIGANCHO- MZ J3 LOTE 21 SECCION C - TERCER PISO - URBANIZACION CHACARILLA DE OTER | Autovalúo: S/ 12000 | Valor: S/ 12000 | Partida SUNARP: P02241424 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN JUAN DE LURIGANCHO- MZ J3 LOTE 21 SECCION D - TERCER PISO - URBANIZACION CHACARILLA DE OTER | Autovalúo: S/ 12000 | Valor: S/ 12000 | Partida SUNARP: P02241425 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN JUAN DE LURIGANCHO- MZ J3 LOTE 21 SECCION E - CUARTO PISO - URBANIZACION CHACARILLA DE OTER | Autovalúo: S/ 10000 | Valor: S/ 10000 | Partida SUNARP: P02241426 | Nota: El valor del monto es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): LIMA-SAN JUAN DE LURIGANCHO- MZ J3 LOTE 21 SECCION F - CUARTO PISO - URBANIZACION CHACARILLA DE OTER | Autovalúo: S/ 10000 | Valor: S/ 10000 | Partida SUNARP: P02241427 | Nota: El monto del valor es referencial
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA 28 DE JULIO   LOTE 7 MZ. C; LT. 6 MZ 2-D URB SANTA BEATRIZ CERCADO - LIMA - LIMA | Autovalúo: S/ 14881500 | Valor: S/ 14881500 | Partida SUNARP: 13870780 | Nota: El monto del valor es referencial
+- INMUEBLE (PROPIEDAD): AV PROCERES DE LA INDEPENDENCIA NRO 2948 SAN JUAN DE LURIGANCHO LIMA LIMA PERU | Autovalúo: S/ 12736000 | Valor: S/ 12736000 | Partida SUNARP: 11325372 | Nota: PROPIEDAD COMPRADA CON RESERVA DE PROPIEDAD A NOMBRE DE CARLOS ZAMALLOA VILLAFUERTE
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: RIW155  | Valor: S/ 1
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: EI4335  | Valor: S/ 1
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: B6Z119  | Valor: S/ 52000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ABE752  | Valor: S/ 47700
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ATA658  | Valor: S/ 15000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ATB011  | Valor: S/ 15000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ATB187  | Valor: S/ 15000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ATC322  | Valor: S/ 15000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AUQ697  | Valor: S/ 15000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AWQ949  | Valor: S/ 79500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AWR704  | Valor: S/ 78500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BSX223  | Valor: S/ 268312.2
+
+## Titularidad en Empresas
+- Empresa: INSTITUTO SUPERIOR TECNOLOGICO PRIVADO INTUR PERU INSTITUTO INTERNACIONAL DE TURISMO E.I.R.L | ACCIONES: 20000 | Valor: S/ 20000
+- Empresa: INSTITUTO SUPERIOR TECNOLOGICO EDGARDO REBAGLIATI EIRL | ACCIONES: 20000 | Valor: S/ 20000
+- Empresa: UNIVERSIDAD PRIVADA TELESUP S.A.C. | ACCIONES: 325807 | Valor: S/ 3258070
+- Empresa: ESCUELA INTERNACIONAL DE POSGRADO S.A.C. | ACCIONES: 21000 | Valor: S/ 2100000
+- Empresa: PODEMOS PERÚ | ACCIONES: 10000 | Valor: S/ 10000
+
+
+========================================
+### Candidato: JAQUELINE CECILIA GARCIA RODRÍGUEZ (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JAQUELINE CECILIA GARCIA RODRÍGUEZ
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PODEMOS PERU (PP)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 49017178
+
+## Datos Personales
+- Fecha de Nacimiento: 14/03/1979
+- Lugar de Nacimiento: JUNIN, CONCEPCION, CONCEPCION
+- Domicilio: LIMA, LIMA, LA MOLINA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2016 a 2025: GERENTE en MOLICAS SAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: BACHILLER EN DERECHO Y CIENCIAS POLÍTICAS | Concluido: SÍ | Año de obtención: 2021
+
+## Estudios de Posgrado
+- Centro de Estudio: CENTRO DE ALTOS ESTUDIOS NACIONALES | Especialidad: DESARROLLO Y DEFENSA NACIONAL | Grado:  | Año de obtención: 
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: MASTER EN COMUNICACION POLITICA
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2022 a 0000: SECRETARÍA NACIONAL DE COOPERACIÓN NACIONAL E INTERNACIONAL (PODEMOS PERU (PP))
+- ELECCIÓN: 2020 a 2021: CONGRESISTA (PODEMOS PERU (PP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 54,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 54,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (TERRENO): SECTOR TURUMILLA EN ZARUMILLA | Autovalúo: S/ 55000 | Valor: S/ 148166 | Partida SUNARP: 04001788 | Nota: Precio del valor de autovalúo aproximado.
+- INMUEBLE (DEPARTAMENTO): CALLE TOULON 15S- LA MOLINA | Autovalúo: S/ 139311.73 | Valor: S/ 525000 | Partida SUNARP: 13567840
+- INMUEBLE (ESTACIONAMIENTO): CALLE TOULON 155- LA MOLINA | Autovalúo: S/ 30622.02 | Valor: S/ 70000 | Partida SUNARP: 13567869
+- INMUEBLE (CASA): MANUEL TRAVERS0 330 - HUANCAYO | Autovalúo: S/ 117013.5 | Valor: S/ 480000 | Partida SUNARP: 11037468
+- INMUEBLE (DEPARTAMENTO): MANUEL TRAVERSO 310- HUANCAYO | Autovalúo: S/ 290230.34 | Valor: S/ 400000 | Partida SUNARP: 11265493
+- INMUEBLE (OFICINAS): JR. LORETO 883-HUANCAYO | Autovalúo: S/ 90000 | Valor: S/ 250000 | Partida SUNARP: 11003544 | Nota: Precio del valor de autovalúo aproximado.
+- INMUEBLE (TERRENO): CARRETERA CENTRAL KM 22 -CONCEPCION | Autovalúo: S/ 7000 | Valor: S/ 9227.84 | Partida SUNARP: 11286511 | Nota: Precio del valor de autovalúo aproximado.
+- INMUEBLE (TERRENO): FUNDO HUALCARA PARCELA 107 | Autovalúo: S/ 90000 | Valor: S/ 186000 | Partida SUNARP: 03019776 | Nota: Precio del valor de autovalúo aproximado.
+- INMUEBLE (TERRENO): JACINTO IBARRA 434- JAUJA | Autovalúo: S/ 80000 | Valor: S/ 281793 | Partida SUNARP: 11173392 | Nota: Precio del valor de autovalúo aproximado.
+- INMUEBLE (DEPARTAMENTO): MANVEL TRAVERZO MZ Lt. 2 | Autovalúo: S/ 113562.25 | Valor: S/ 190000 | Partida SUNARP: 11265488
+- INMUEBLE (AZOTEA): MANUEL TRAVERZO ME L t.2 | Autovalúo: S/ 22486.27 | Valor: S/ 70000 | Partida SUNARP: 11265494
+- INMUEBLE (ESTACIONAMIENTO): MANUEL TRAVERZO MZ. LH.2 | Autovalúo: S/ 12788.98 | Valor: S/ 25000 | Partida SUNARP: 11265490
+- INMUEBLE (ESTACIONAMIENTO): MANUEL TRAVERZO MZ. L tH.2 | Autovalúo: S/ 12559.92 | Valor: S/ 25000 | Partida SUNARP: 11265489
+- INMUEBLE (DEPARTAMENTO): RÚA DOUTOR YANEZ 111-ESPANA | Autovalúo: S/ 268000 | Valor: S/ 268000 | Partida SUNARP: RC7141005PH16745003MK
+- INMUEBLE (CASA): CALLE 24 V24 LT.4 MZ R URB.RINCONADA DEL LAGO SEGUNDA ETAPA DEL DISTRITO DE LA MOLINA | Autovalúo: S/ 519000 | Valor: S/ 850000 | Partida SUNARP: 45031063
+
+## Titularidad en Empresas
+- Empresa: MOLICAS SAC | ACCIONES: 203062.5 | Valor: S/ 213750
+
+## Información Adicional
+**RENUNCIAS EFECTUADAS A OTROS PARTIDOS:** TENGO UNA RENUNCIA PRESENTADA EL 18 DE OCTUBRE DEL 2019 AL PARTIDO POLITICO TODOS POR EL PERÚ.
+
+
+========================================
+### Candidato: RAUL MARTIN NOBLECILLA OLAECHEA (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: RAUL MARTIN NOBLECILLA OLAECHEA
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PODEMOS PERU (PP)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 07881480
+
+## Datos Personales
+- Fecha de Nacimiento: 15/06/1973
+- Lugar de Nacimiento: LIMA, LIMA, MIRAFLORES
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2006 a 2025: ABOGADO en EJERCICIO INDEPENDIENTE DE ABOGACIA
+- 2022 a 2022: Viceministro de gobernanza territorial en PRESIDENCIA DEL CONSEJO DE MINISTROS
+- 2021 a 2022: ASESOR NIVEL SP-8 en CONGRESO DE LA REPUBLICA
+- 2022 a 2022: ASESOR LEGAL en INDECOPI
+- 2012 a 2013: ASESOR LEGAL en MINISTERIO DE LA PRODUCCIÓN
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad de San Martín de Porres: ABOGADO ()
+- Universidad de San Martín de Porres: BACHILLER EN DERECHO Y CIENCIA POLITICA ()
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 118,007.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 108,109.00
+- Total Ingresos: S/ 226,116.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA JAVIER PRADO OESTE NUM 999 ESQUINA CON DE LA ROCA Y VERGALLO LOTE 8 DE LA MANZANA 48 URB SAN FELIPE MAGDALENA DEL MAR - LIMA - LIMA | Autovalúo: S/ 4461029.9 | Valor: S/ 4461029.9 | Partida SUNARP: 49064151 | Nota: COPROPIETARIO DEL 6% DE DERECHOS Y ACCIONES
+- INMUEBLE (REGISTRO DE PREDIOS): ZONA: ZONA REGISTRAL IX - SEDE LIMA; OFICINA: LIMA | Autovalúo: S/ 0 | Valor: S/ 609200 | Partida SUNARP: 49083995 | Nota: EL INMUEBLE INSCRITO EN LA PARTIDA 49083995, FUE ADQUIRIDO POR MIS PADRES RAUL NOBLECILLA DOMINGUEZ Y AUGUSTA OLAECHEA POR EL PRECIO DE 609.200.00 SOLES DE ORO Y A LA MUERTE DE MI MADRE HEREDÉ PARTE DE LA PROPIEDAD. 
+A LA FECHA EL INMUEBLE ESTA VENDIDO.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BQY781  | Valor: S/ 13480
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CAW260  | Valor: S/ 131082.89
+
+## Titularidad en Empresas
+- Empresa: Noblecilla & Olaechea Abogados EIRL | ACCIONES: 1000 | Valor: S/ 1000
+
+## Información Adicional
+**RELACIÓN DE SENTENCIAS:** Preciso que tengo una sentencia ejecutada en el expediente 14722-2010-0-1801, ante el 11 juzgado penal liquidador por el delito de lesiones culposas por accidente de transito y con pena cumplida.
+
+
+
+## ORGANIZACIÓN: PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO (PRIMERO LA GENTE / PLG)
+============================================================
+
+========================================
+### Candidato: MARIA SOLEDAD PEREZ TELLO DE RODRIGUEZ (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MARIA SOLEDAD PEREZ TELLO DE RODRIGUEZ
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO (PRIMERO LA GENTE / PLG)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 07867789
+
+## Datos Personales
+- Fecha de Nacimiento: 11/04/1969
+- Lugar de Nacimiento: TACNA, JORGE BASADRE, ILABAYA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1999 a 2025: NOTARIA en NOTARIA PEREZ TELLO
+- 1996 a 2020: DOCENTE FACULTAD DE DERECHO en UNIVERSIDAD SAN MARTIN DE PORRES
+- 2016 a 2017: MINISTRA DE JUSTICIA en MINISTERIO DE JUSTICIA Y DERECHOS HUMANOS
+- 2011 a 2016: CONGRESISTA en CONGRESO DE LA REPUBLICA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 1995
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 1995
+
+## Estudios de Posgrado
+- Centro de Estudio: PONTIFICIA UNIVERSIDAD CATOLICA DEL PERU | Especialidad: MAESTRIA EN DERECHO CONSTITUCIONAL | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2017 a 2021: SECRETARIO GENERAL NACIONAL (PARTIDO POPULAR CRISTIANO - PPC)
+- PARTIDARIO: 2007 a 2011: SECRETARÍA NACIONAL ESTRUCTURAL - FORMACIÓN Y CAPACITACIÓN (PARTIDO POPULAR CRISTIANO - PPC)
+- ELECCIÓN: 2011 a 2016: CONGRESISTA (ALIANZA POR EL GRAN CAMBIO)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 4,500,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 4,500,000.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE ALONSO DE MOLINA NUM 759-761     SANTIAGO DE SURCO - LIMA - LIMA | Autovalúo: S/ 500000 | Valor: S/ 1700000 | Partida SUNARP: 44572370 | Nota: PARTICIPACION 50%
+- INMUEBLE (REGISTRO DE PREDIOS): SANTA-NEPEÑA- MZ B LOTE 20 - CENTRO POBLADO NEPEÑA | Autovalúo: S/ 7000 | Valor: S/ 12000 | Partida SUNARP: P09052378
+- INMUEBLE (SECCION ESPECIAL DE PREDIOS RURALES): ZONA: ZONA REGISTRAL VII - SEDE HUARAZ; OFICINA: CHIMBOTE | Autovalúo: S/ 15000 | Valor: S/ 40000 | Partida SUNARP: 02107883
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: SG8579  | Valor: S/ 2000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: D7J263  | Valor: S/ 170000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: 9000JB  | Valor: S/ 70000
+- MUEBLE (CAMIONETA): Placa: ATZ617 | Valor: S/ 70000
+
+## Titularidad en Empresas
+- Empresa: RODRIGUEZ & ASOCIADOS ABOGADOS EIRL | PARTICIPACIONES: 11000
+- Empresa: PAGINA 11 S.A.C. | ACCIONES: 245 | Valor: S/ 2500
+- Empresa: NATIVAS EXPLORER EIRL | PARTICIPACIONES: 23600
+- Empresa: MGM AGRO S.A.C. | ACCIONES: 10 | Valor: S/ 1000
+- Empresa: ESTRATEGIA & TACTICA S.A.C. | ACCIONES: 60 | Valor: S/ 1000
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** SE CUENTA CON UN PATRIMONIO DE JOYAS QUE ASCIENDE A 100,800.00 SOLES. 
+SE CUENTA CON UNA MINI HOME CAMPER DE DOS RUEDAS QUE ASCIENDE A 43,220.00 SOLES. 
+OBRAS DE ARTE VALORIZADAS EN 47,040.00 SOLES.
+
+
+========================================
+### Candidato: RAUL ALBERTO MOLINA MARTINEZ (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: RAUL ALBERTO MOLINA MARTINEZ
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO (PRIMERO LA GENTE / PLG)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 07777874
+
+## Datos Personales
+- Fecha de Nacimiento: 13/04/1958
+- Lugar de Nacimiento: LIMA, LIMA, SAN ISIDRO
+- Domicilio: LIMA, LIMA, MIRAFLORES
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: CONSULTOR en INSUCO PERU SAC
+- 2024 a 2025: CONSULTOR en BANCO INTERAMERICANO DE DESARROLLO
+- 2025 a 2025: CONSULTOR PARA EL PROYECTO PRO AMBIENTE PERU, GIZ en GITEC IGIP GMBH ALEMANIA
+- 2025 a 2025: CONSULTOR en GOBIERNO REGIONAL DE UCAYALI
+- 2024 a 2024: CONSULTOR en THE NATURE CONSERVANCY
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Ricardo Palma | Grado: BACHILLER EN ARQUITECTURA | Concluido: SÍ | Año de obtención: 1990
+- Universidad: Universidad Ricardo Palma | Grado: ARQUITECTO | Concluido: SÍ | Año de obtención: 1996
+
+## Estudios de Posgrado
+- Centro de Estudio: UNIVERSITAT AUTÒNOMA DE BARCELONA | Especialidad: TÍTULO PROPIO DE MÁSTER EN GESTIÓN DE POLÍTICAS PÚBLICAS (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2021
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: GESTIÓN Y DISEÑO DE POLÍTICAS REGIONALES
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 8,123.00
+- Renta Individual Pública: S/ 15,000.00
+- Renta Individual Privada: S/ 127,798.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 150,921.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):       EDIF DIEZ CANSECO-ALCANFORES MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 16706 | Valor: S/ 41000 | Partida SUNARP: 41542667
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA ERNESTO DIEZ CANSECO N°319 Y ESQ. CALLE ALCANFORES       MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 81269 | Valor: S/ 367000 | Partida SUNARP: 41544805
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA 28 DE JULIO NUM 1276     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 199785 | Valor: S/ 832000 | Partida SUNARP: 46836898
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: AHP020  | Valor: S/ 45800
+
+
+========================================
+### Candidato: MANUEL ANTONIO ATO DEL AVELLANAL CARRERA (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MANUEL ANTONIO ATO DEL AVELLANAL CARRERA
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO (PRIMERO LA GENTE / PLG)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 10867311
+
+## Datos Personales
+- Fecha de Nacimiento: 05/07/1978
+- Lugar de Nacimiento: LIMA, LIMA, SAN ISIDRO
+- Domicilio: LIMA, LIMA, LINCE
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: DOCENTE en UNIVERSIDAD DEL PACÍFICO
+- 2020 a 2025: DOCENTE en PONTIFICIA UNIVERISDAD CATOLICA DEL PERU
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de Lima | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2014
+
+## Estudios de Posgrado
+- Centro de Estudio: NALANDA UNIVERSITY | Especialidad: TÍTULO DE MAGÍSTER EN ESTUDIOS BUDISTAS, FILOSOFÍA Y RELIGIONES COMPARADAS (GRADO DE MAESTRO) | Grado: MAGISTER | Año de obtención: 2023
+
+## Estudios de Posgrado (Otros)
+- Centro de Estudio:  | Especialidad: DOCTORADO EN FILOSOFÍA Y RELIGIÓN
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: SECRETARÍA DE IDEOLOGÍA Y FORMACIÓN (PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO (PRIMERO LA GENTE / PLG))
+- PARTIDARIO: 2022 a 0000: APODERADO (PRIMERO LA GENTE - COMUNIDAD, ECOLOGIA, LIBERTAD Y PROGRESO (PRIMERO LA GENTE / PLG))
+- ELECCIÓN: 2011 a 2014: REGIDOR(A) DISTRITAL (PARTIDO DESCENTRALISTA FUERZA SOCIAL)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - PARTIDO MORADO
+- RENUNCIA: 2015 - DIALOGO VECINAL
+
+## Relación de Sentencias
+- CIVIL / OBLIGACIONES: Materia de la Demanda: CONTRACTUAL | Fallo / Pena: FUNDADO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 14,336.60
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 25,800.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 40,136.60
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE HUALLAGA NUM 216-218-224     CERCADO - LIMA - LIMA | Autovalúo: S/ 806526 | Valor: S/ 1000000 | Partida SUNARP: 11010011
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON PEDRO CONDE 139 DPTO 1402, LINCE | Autovalúo: S/ 172764 | Valor: S/ 200000 | Partida SUNARP: 49063542 | Nota: ESCRITURA NO ELEVADA
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** DIRECTOR Y ACCIONISTA EN THE AMERICAN INVESTMENT COMPANY LIMITED
+GERENTE GENERAL KEPRI SAC, CON RUC 20600570294
+
+
+
+## ORGANIZACIÓN: PROGRESEMOS
+============================================================
+
+========================================
+### Candidato: PAUL DAVIS JAIMES BLANCO (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: PAUL DAVIS JAIMES BLANCO
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PROGRESEMOS
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 40139245
+
+## Datos Personales
+- Fecha de Nacimiento: 02/02/1979
+- Lugar de Nacimiento: LIMA, LIMA, JESUS MARIA
+- Domicilio: LIMA, LIMA, RIMAC
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2022 a 2025: ASESOR I en CONGRESO DE LA REPÚBLICA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de San Martín de Porres | Grado: BACHILLER EN DERECHO Y CIENCIA POLITICA | Concluido: SÍ | Año de obtención: 2004
+- Universidad: Universidad de San Martín de Porres | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2009
+
+## Estudios de Posgrado
+- Centro de Estudio: INSTITUTO DE GOBIERNO Y GESTIÓN PUBLICA UNIVERSIDAD SAN MARTIN DE PORRES | Especialidad: GOBIERNO Y GESTIÓN PUBLICA | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 0000: FUNDADOR (PROGRESEMOS)
+- PARTIDARIO: 2024 a 0000: PRESIDENTE (PROGRESEMOS)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2023 - AVANZA PAIS - PARTIDO DE INTEGRACION SOCIAL
+- RENUNCIA: 2010 - PARTIDO APRISTA PERUANO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 253,900.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 9,600.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 263,500.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE HERMANOS VILELA, JR. LAUREANO MARTINEZ NUM 193  INMOBILIARIA N° 2 (VIVIENDA) - SEGUNDO PISO URB EL BOSQUE RIMAC - LIMA - LIMA | Autovalúo: S/ 405000 | Valor: S/ 405000 | Partida SUNARP: 12107491 | Nota: 2DO PISO
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE HERMANOS VILELA, JR. LAUREANO MARTINEZ NUM 193  INMOBILIARIA N° 7 (TENDAL) - AZOTEA URB EL BOSQUE RIMAC - LIMA - LIMA | Autovalúo: S/ 67000 | Valor: S/ 67000 | Partida SUNARP: 12107498 | Nota: AZOTEA
+- INMUEBLE (PREDIO RURAL): AV PANAMERICANA NORTE KM 154 HORURA | Autovalúo: S/ 600000 | Valor: S/ 0 | Nota: FUNDO PLATANAL - COPOSESIONARIO
+- INMUEBLE (PREDIO RURAL): PREDIO RURAL LA VEGUETILLA. DISTRITO Y PROVINCIA DE HUAURA, DEPARTAMENTO DE LIMA. | Autovalúo: S/ 100396.1 | Valor: S/ 0 | Nota: POR EL NORTE COLINDA CON LA COOPERATIVA AGRARIA EL INGENIO POR EL SUR OESTE CON EL RÍO HUAURA Y POR EL ESTE CON LA PROPIEDAD DEL SEÑOR MILLA.
+
+EL DECLARANTE TIENE LA CALIDAD DE COPOSESIONARIO.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: L1A884  | Valor: S/ 13000
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: Z8A719  | Valor: S/ 155161.99
+
+## Titularidad en Empresas
+- Empresa: ECONORTE PERU SAC | ACCIONES: 2500 | Valor: S/ 1
+- Empresa: FULL LOGISTICA DEL PERU SAC | ACCIONES: 4950 | Valor: S/ 1
+- Empresa: MILEGAL EIRL | PARTICIPACIONES: 100
+- Empresa: M&A CONSULTORA EIRL | ACCIONES: 100
+- Empresa: DON PATA EIRL | PARTICIPACIONES: 100
+- Empresa: ECOHUELLA (FUNDACIÓN)
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** PARTIDAS REGISTRALES EN ORDEN 15127456, 12138119, 13532966, 13563198, 15116282, 15239100
+**INFORMACIÓN ADICIONAL:** EL DECLARANTE ES EL TITULAR DE LAS EMPRESAS INDIVIDUALES DE RESPONSABILIDAD LIMITADA DECLARADAS, CUYO CAPITAL NO SE REFLEJA EN ACCIONES NI PARTICIPACIONES
+
+
+========================================
+### Candidato: MONICA MARGOT GUILLEN TUANAMA (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: MONICA MARGOT GUILLEN TUANAMA
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PROGRESEMOS
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 07641046
+
+## Datos Personales
+- Fecha de Nacimiento: 01/11/1976
+- Lugar de Nacimiento: ICA, ICA, ICA
+- Domicilio: ICA, ICA, PARCONA
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2011 a 2025: GERENTE en JLJ CONTRATISTAS EIRL
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- UNIVERSIDAD ALAS PERUANAS: DERECHO Y CIENCIAS POLÍTICAS ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2012 a 2015: FUNDADOR (MOVIMIENTO REGIONAL O DEPARTAMENTAL MOVIMIENTO REGIONAL OBRAS POR LA MODERNIDAD)
+- PARTIDARIO: 2012 a 2015: REPRESENTANTE LEGAL (MOVIMIENTO REGIONAL O DEPARTAMENTAL MOVIMIENTO REGIONAL OBRAS POR LA MODERNIDAD)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - MOVIMIENTO REGIONAL OBRAS POR LA MODERNIDAD
+- RENUNCIA: 2013 - PARTIDO POPULAR CRISTIANO - PPC
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 55,300.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 55,300.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: Y2C886  | Valor: S/ 78200
+- MUEBLE (VOLQUETE VOLVO): Placa: A0K834 | Valor: S/ 50000
+- MUEBLE (CAMIONETA KIA): Placa: RFZ580 | Valor: S/ 8000
+
+## Información Adicional
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** CAMIONETA PICK UP BLANCO PLACA PIK373 FUE VENDIDO ANTE NOTARIO PUBLICO. NO SE CONCLUYO INSCRIPCION EN REGISTROS PUBLICOS POR ROBO AL COMPRADOR.
+
+
+========================================
+### Candidato: JORGE LUIS CALOGGERO ENCINA (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JORGE LUIS CALOGGERO ENCINA
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** PROGRESEMOS
+**Región/Distrito Electoral:** LIMA
+**Número:** 3
+**DNI:** 09392125
+
+## Datos Personales
+- Fecha de Nacimiento: 27/04/1971
+- Lugar de Nacimiento: LIMA, LIMA, SANTIAGO DE SURCO
+- Domicilio: LIMA, LIMA, SURQUILLO
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2025 a 2025: DOCENTE POSGRADO en UNIVERSIDAD JAIME BAUSATE Y MEZA
+- 2024 a 2025: LOCACIONES DE SERVICIO en INSTITUTO NACIONAL DE ESTADISTICA E INFORMATICA
+- 2022 a 2023: ASESOR DEL DESPACHO en MINISTERIO PÚBLICO
+- 2021 a 2022: DIRECTOR DE MONITOREO Y CONTROL en UNIVERSIDAD PRIVADA SAN JUAN BAUTISTA
+- 2021 a 2021: LOCACIONES DE SERVICIOS en INSTITUTO NACIONAL DE ESTADISTICA E INFORMATICA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: BACHILLER EN DERECHO Y CIENCIAS POLITICAS | Concluido: SÍ | Año de obtención: 1996
+- Universidad: Universidad Inca Garcilaso de la Vega Asociación Civil | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 1997
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional Federico Villarreal | Especialidad: MAESTRO EN DERECHO CIVIL Y COMERCIAL | Grado: MAGISTER | Año de obtención: 2024
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 152,250.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 133,200.00
+- Total Ingresos: S/ 285,450.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON HUANUCO NUM 1737-1741 DPTO 1741   LA VICTORIA - LIMA - LIMA | Autovalúo: S/ 33117.02 | Valor: S/ 3386783.87 | Partida SUNARP: 43322451 | Nota: 22.22% DE DERECHOS Y ACCIONES (PROVIENE DE SUCESIÓN INTESTADA).
+- INMUEBLE (REGISTRO DE PREDIOS): CALLE PARQUE DE LAS TRADICIONES NUM 787-789     MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 64597.53 | Valor: S/ 2547745.02 | Partida SUNARP: 07033980 | Nota: 22.22% DE DERECHOS Y ACCIONES (PROVIENE DE SUCESIÓN INTESTADA).
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON GAMARRA NUM 657 TIENDA PRIMER PISO   LA VICTORIA - LIMA - LIMA | Autovalúo: S/ 16089.55 | Valor: S/ 2677115.28 | Partida SUNARP: 46448839 | Nota: 22.22% DE DERECHOS Y ACCIONES (PROVIENE DE SUCESIÓN INTESTADA).
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON GAMARRA   DPTO 6 SEGUNDO PISO   LA VICTORIA - LIMA - LIMA | Autovalúo: S/ 9493.73 | Valor: S/ 1199046.3 | Partida SUNARP: 46589432 | Nota: 22.22% DE DERECHOS Y ACCIONES (PROVIENE DE SUCESIÓN INTESTADA).
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON AMERICA NUM 951 TIENDA PRIMER PISO   LA VICTORIA - LIMA - LIMA | Autovalúo: S/ 0 | Valor: S/ 0 | Partida SUNARP: 43528300 | Nota: POR REGULARIZAR EN LA MUNICIPALIDAD DE LA VICTORIA. 00
+- INMUEBLE (REGISTRO DE PREDIOS): AVENIDA SCHELL N° 130 LOCAL COMERCIAL N° 15 SOTANO       MIRAFLORES - LIMA - LIMA | Autovalúo: S/ 7536.93 | Valor: S/ 168576.1 | Partida SUNARP: 41911077 | Nota: 22.22% DE DERECHOS Y ACCIONES (PROVIENE DE SUCESIÓN INTESTADA).
+- INMUEBLE (REGISTRO DE PREDIOS): MZ Q LOTE 3    ZONA CENTRAL - URBANIZACION BALNEARIO PUNTA HERMOSA - DPTO: LIMA PROV: LIMA DIST: PUNTA HERMOSA | Autovalúo: S/ 23699.81 | Valor: S/ 723250.8 | Partida SUNARP: P03236948 | Nota: 22.22% DE DERECHOS Y ACCIONES (PROVIENE DE SUCESIÓN INTESTADA).
+- INMUEBLE (REGISTRO DE PREDIOS): MZ 34 LOTE 3A    SECTOR BALNEARIO DE PUCUSANA - ASENTAMIENTO HUMANO PUCUSANA - DPTO: LIMA PROV: LIMA DIST: PUCUSANA | Autovalúo: S/ 16512.02 | Valor: S/ 218378.16 | Partida SUNARP: P03245652 | Nota: 22.22% DE DERECHOS Y ACCIONES (PROVIENE DE SUCESIÓN INTESTADA).
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BHT330  | Valor: S/ 50000
+
+## Titularidad en Empresas
+- Empresa: JM LEGALIS SAC | ACCIONES: 2000 | Valor: S/ 4000
+
+## Información Adicional
+**FORMACIÓN ACADÉMICA:** EN CUANTOS OTROS ESTUDIOS TAMBIEN CUENTO CON UNA ESPECIALIZACIÓN EN ADMINISTRACIÓN EN ESAN Y ESTUDIOS DE MAESTRÍA EN CIENCIA POLÍTICA CON MENCIÓN EN GESTIÓN PÚBLICA EN LA PUCP
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** EN CASO DE OTROS INGRESOS ANUALES (VIII. DECLARACIÓN JURADA DE INGRESOS DE  BIENES Y RENTAS, BIENES MUEBLES DEL DECLARANTE Y SOCIEDAD DE GANANCIALES), SE TRATA DE INGRESOS APROXIMADOS DEL DECLARANTE POR ARRENDAMIENTO DE INMUEBLES DE SUCESION INTESTADA DE MI SEÑOR PADRE, NO HABIENDOSE EFECTUADO AÚN LA DIVISIÓN Y PARTICIÓN.
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** EN EL RUBRO VIII DE LA SECCIÓN DE BIENES INMUEBLES Y SOCIEDAD DE GANANCIALES TAMBIEN SOY COPROPIETARIO DEL LOCAL COMERCIAL - JR GAMARRA 661. DPTO 306, PISO 3 - LA VICTORIA - EL VALOR ES DE 268.148.83 Y EL VALOR DE AUTOVALUO ES DE 4.284.10, NO ESTA REGISTRADO EN SUNARP. (22.22% DE DERECHOS Y ACCIONES QUE PROVIENE DE SUCESIÓN INTESTADA)
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** EN EL RUBRO VIII DE LA SECCIÓN DE BIENES INMUEBLES Y SOCIEDAD DE GANANCIALES TAMBIEN SOY CO PROPIETARIO DE LA VIVIENDA UBICADA EN ZARUMILLA 106 1 P, 104 2 P - CHACLACAYO, EL VALOR ES DE  284497.92 Y EL VALOR DE AUTOVALUO ES DE 28093.67, NO ESTA REGISTRADO EN SUNARP. (22.22% DE DERECHOS Y ACCIONES POR SUCESIÓN INTESTADA).
+
+
+
+## ORGANIZACIÓN: RENOVACION POPULAR (RP)
+============================================================
+
+========================================
+### Candidato: RAFAEL BERNARDO LOPEZ ALIAGA CAZORLA (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: RAFAEL BERNARDO LOPEZ ALIAGA CAZORLA
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** RENOVACION POPULAR (RP)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 07845838
+
+## Datos Personales
+- Fecha de Nacimiento: 11/02/1961
+- Lugar de Nacimiento: LIMA, LIMA, LIMA
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2025: ALCALDE en MUNICIPALIDAD METROPOLITANA DE LIMA
+- 2017 a 2020: CATEDRÁTICO en UNIVERSIDAD NACIONAL DE INGENIERÍA
+- 1999 a 2022: DIRECTOR en PERURAIL S.A.
+- 1990 a 2022: DIRECTOR en PERU BELMOND HOTELS S.A.
+- 1999 a 2022: DIRECTOR en FERROCARRIL TRASANDINO S.A.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de Piura | Grado: INGENIERO INDUSTRIAL | Concluido: SÍ | Año de obtención: 1995
+- Universidad: Universidad de Piura | Grado: BACHILLER EN CIENCIAS DE LA INGENIERIA | Concluido: SÍ | Año de obtención: 
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad del Pacífico | Especialidad: MAGISTER EN ADMINISTRACION | Grado: MAGISTER | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: PRESIDENTE (RENOVACION POPULAR (RP))
+- PARTIDARIO: 2019 a 2022: REPRESENTANTE LEGAL (RENOVACION POPULAR (RP))
+- ELECCIÓN: 2007 a 2010: REGIDOR(A) PROVINCIAL (ALIANZA ELECTORAL UNIDAD NACIONAL)
+- ELECCIÓN: 2022 a 0000: ALCALDE(SA) PROVINCIAL (RENOVACION POPULAR (RP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 1,897,374.00
+- Total Ingresos: S/ 1,897,374.00
+
+## Titularidad en Empresas
+- Empresa: ACRES INVESTMENTS PERU S.A. | ACCIONES: 1 | Valor: S/ 1
+- Empresa: ACRES INVESTMENTS S.A. | ACCIONES: 1049576 | Valor: S/ 1049576
+- Empresa: ACRES INVESTMENTS LTD (SOCIEDAD NO DOMICILIADA EN EL PERU) | ACCIONES: 100 | Valor: S/ 34000
+- Empresa: LATIN SECURITY CORP (SOCIEDAD NO DOMICILIADA EN EL PERU) | ACCIONES: 50 | Valor: S/ 17000
+- Empresa: PERU HOTEL AGUAS CALIENTES SA | ACCIONES: 1 | Valor: S/ 1
+- Empresa: PERU HOTEL CORP S.A. | ACCIONES: 1 | Valor: S/ 1
+- Empresa: PERU HOTEL HOLDING S.A. | ACCIONES: 100000 | Valor: S/ 100000
+- Empresa: PERU HOTEL Y SERVICIOS S.A. | ACCIONES: 1 | Valor: S/ 1
+- Empresa: PERUVAL CORP S.A. (SOCIEDAD NO DOMICILIADA EN EL PERU) | ACCIONES: 50 | Valor: S/ 17000
+- Empresa: PERUVIAN TRAINS & RAILWAYS S.A. | ACCIONES: 1 | Valor: S/ 1
+
+## Información Adicional
+**TRAYECTORIA PARTIDARIA Y/O POLÍTICA DE DIRIGENTE:** Antes partido solidaridad nacional.
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** Se han declarado solo  las sociedades donde se tienen la propiedad actual de acciones, no así las sociedades que el declarante haya tenido alguna participación durante su vida y donde aparezca como socio fundador en SUNARP.  Lo anterior ya fue objeto de pronunciamiento de las autoridades electorales.
+**INFORMACIÓN ADICIONAL:** Presenté mi renuncia al cargo de alcalde metropolitano de lima el día 13 de octubre del 2025.
+
+
+========================================
+### Candidato: NORMA MARTINA YARROW LUMBRERAS (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: NORMA MARTINA YARROW LUMBRERAS
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** RENOVACION POPULAR (RP)
+**Región/Distrito Electoral:** LIMA
+**Número:** 2
+**DNI:** 10806296
+
+## Datos Personales
+- Fecha de Nacimiento: 29/07/1963
+- Lugar de Nacimiento: LAMBAYEQUE, CHICLAYO, CHICLAYO
+- Domicilio: LIMA, LIMA, MIRAFLORES
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: CONGRESISTA en CONGRESO DE LA REPÚBLICA
+- 2019 a 2021: REGIDORA METROPOLITANA en MUNICIPALIDAD METROPOLITANA DE LIMA
+- 2016 a 2018: ASESORA en MUNICIPALIDAD DISTRITAL DE BREÑA
+- 2015 a 2015: GERENTA DE DESARROLLO URBANO Y AMBIENTAL en MUNICIPALIDAD DE JESUS MARÍA
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- UNIFE: ARQUITECTA ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2007 a 2011: SECRETARIO NACIONAL DE ORGANIZACIÓN (RENOVACION POPULAR (RP))
+- PARTIDARIO: 2025 a 0000: SECRETARÍA GENERAL NACIONAL (RENOVACION POPULAR (RP))
+- ELECCIÓN: 2003 a 2006: REGIDOR(A) PROVINCIAL (ALIANZA ELECTORAL UNIDAD NACIONAL)
+- ELECCIÓN: 2007 a 2010: REGIDOR(A) PROVINCIAL (ALIANZA ELECTORAL UNIDAD NACIONAL)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2014 - PARTIDO SOLIDARIDAD NACIONAL
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 218,400.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 200,648.64
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 419,048.64
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (CASA): PSAJE. PACALLAR 247 URB. LA AURORA MIRAFLORES | Autovalúo: S/ 225309.95 | Valor: S/ 1942810.37 | Partida SUNARP: 41572663
+- INMUEBLE (DEPARTAMENTO): MALECON RIVERA NORTE NUM 516 DPTO 404 ZONA COSTA NORTE BAJA - URB. CASCO URBANO - SAN BARTOLO | Autovalúo: S/ 189462.04 | Valor: S/ 650000 | Partida SUNARP: P03329025 | Nota: Valor referencial del predio en base a la última Declración Jurada de Hoja de Vida del 2021
+- INMUEBLE (PREDIO RURAL): PREDIO SANTA DOMITILA PARCELA B DISTRITO DE CHICLAYO - LAMBAYEQUE - PERÚ | Autovalúo: S/ 191899.25 | Valor: S/ 191899.25 | Partida SUNARP: 11370829 | Nota: En el valor referencial del bien se está considerando el valor del autovalúo, ya que, no se cuenta con el valor exacto o refencial de dicho predio.
+Solo se cuenta con el 10% del bien inmueble.
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: ANJ402  | Valor: S/ 24500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CCA630  | Valor: S/ 92250
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CDE293  | Valor: S/ 46125
+
+## Información Adicional
+**TRAYECTORIA PARTIDARIA Y/O POLÍTICA DE DIRIGENTE:** FUÍ REGIDORA DE LIMA METROPOLITANA POR EL PARTIDO PERÚ PATRIA SEGURA POR EL PERIODO DE 2019 A JUNIO DE 2021
+**TRAYECTORIA PARTIDARIA Y/O POLÍTICA DE DIRIGENTE:** ACTUALMENTE CONGRESISTA DE LA REPÚBLICA POR EL PERIODO DE 2021 AL 2026
+**DECLARACIÓN JURADA DE INGRESOS DE BIENES Y RENTAS:** JOYAS (SORTIJAS DE ORO Y BRILLANTES )VALORIZADO EN S/. 15120.00
+JOYAS (ARETES, COLLARES, PULSERAS ) VALORIZADO EN S/. 30240.00 - ORO MAX. 10 AÑOS. EL MONTO DECLARADO ES REFERENCIAL, DADO QUE NO SE CUENTA CON UNA TASACIÓN OFICIAL DE LAS JOYAS.
+
+
+========================================
+### Candidato: JHON IVAN RAMOS MALPICA (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JHON IVAN RAMOS MALPICA
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** RENOVACION POPULAR (RP)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 40641108
+
+## Datos Personales
+- Fecha de Nacimiento: 17/06/1980
+- Lugar de Nacimiento: AYACUCHO, HUANTA, SANTILLANA
+- Domicilio: AYACUCHO, HUANTA, HUANTA
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2019 a 2025: GERENTE en INVERSIONES RAZUHUILLCA S.A.C.
+- 2024 a 2024: INGENIERO DE TRANSPORTE Y MOVILIDAD en CPS INFRAESTRUCTURAS MOVILIDAD Y MEDIO AMBIENTE
+- 2024 a 2024: COORDINADOR MACRO REGIONAL DEL SUR en PARTIDO POLITICO RENOVACION POPULAR (RP)
+- 2023 a 2024: PROFESOR en UNIVERSIDAD NACIONAL AUTONOMA DE HUANTA
+- 2013 a 2016: JEFE DE ALMACEN Y DISTRIBUCION en ILENDER PERU S.A.
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad Nacional del Callao | Grado: BACHILLER EN INGENIERÍA INDUSTRIAL | Concluido: SÍ | Año de obtención: 2007
+- Universidad: Universidad Nacional del Callao | Grado: INGENIERO INDUSTRIAL | Concluido: SÍ | Año de obtención: 2008
+
+## Estudios de Posgrado
+- Centro de Estudio: Universidad Nacional de San Cristóbal de Huamanga | Especialidad: MAESTRO EN CIENCIAS ECONOMICAS, MENCION EN GESTION EMPRESARIAL | Grado: MAGISTER | Año de obtención: 2023
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2021 a 0000: SECRETARIO NACIONAL DE POLÍTICA (RENOVACION POPULAR (RP))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 1,258.28
+- Remuneración Bruta Privada: S/ 24,391.67
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 10,000.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 35,649.95
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON ESPINAR   LOTE 1 SECTOR BARRIO LUCMA PATA HUANTA - HUANTA - AYACUCHO | Autovalúo: S/ 6284.25 | Valor: S/ 60000 | Partida SUNARP: 02000529 | Nota: SUCESIÓN INTESTADA DERIVADA A 4 HERMANOS, SEGUN PARTIDA REGISTRAL N° 11037865. 
+CUYO VALOR DEL AUTOVALÚO CORRESPONDE A LOS 4 HERMANOS SEGÚN LA SUCESIÓN Y ESTA PENDIENTE DE LA INDEPENDIZACIÓN .
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: TQ7532  | Valor: S/ 3500
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: F0E609  | Valor: S/ 40000
+
+## Titularidad en Empresas
+- Empresa: INVERSIONES GRUPO WIÑAY S.A.C. | ACCIONES: 2000 | Valor: S/ 2000
+
+
+
+## ORGANIZACIÓN: SALVEMOS AL PERU
+============================================================
+
+========================================
+### Candidato: ANTONIO ORTIZ VILLANO (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ANTONIO ORTIZ VILLANO
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** SALVEMOS AL PERU
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 08587486
+
+## Datos Personales
+- Fecha de Nacimiento: 10/05/1955
+- Lugar de Nacimiento: APURIMAC, ANDAHUAYLAS, TALAVERA
+- Domicilio: LIMA, LIMA, SAN MARTIN DE PORRES
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1999 a 2025: GERENTE GENERAL en mportadora y Distribuidora de Retenes Rodamientos y afines (IDRE) S.A
+- 2005 a 2025: GERENTE GENERAL en KMK HIDRAULICA Y SERVICIOS S.A
+- 2010 a 2025: GERENTE GENERAL en TONSAN DEL PERU S.A.
+
+## Educación Básica
+- Primaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: I-WEEK PROGRAM EN COMUNICACION POLITICA, GOBERNABILIDAD Y DERECHO (1)
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: HABILIDADES GERENCIALES ()
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 125,112.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 96,522.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 221,634.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS): JIRON LAS ENCINAS NUM 595-C   URB LOS JARDINES - PRIMERA ETAPA SAN MARTIN DE PORRES - LIMA - LIMA | Autovalúo: S/ 277628.87 | Valor: S/ 700000 | Partida SUNARP: 43759396
+- INMUEBLE (REGISTRO DE PREDIOS): ZONA: ZONA REGISTRAL IX - SEDE LIMA; OFICINA: BARRANCA | Autovalúo: S/ 169000 | Valor: S/ 2000070 | Partida SUNARP: P01073922 | Nota: ANTECEDENTE REGISTRAL: P01073691
+SOCIEDAD CONYUGAL
+- INMUEBLE (REGISTRO DE PREDIOS): ######### | Autovalúo: S/ 20000 | Valor: S/ 40000 | Partida SUNARP: 80124537 | Nota: MZ. G LOTE N°17 CP SANTO DOMINGO - PROV. BARRANCA - DISTRITO SUPLE PUEBLO
+- INMUEBLE (REGISTRO DE PREDIOS): ######### | Autovalúo: S/ 20000 | Valor: S/ 40000 | Partida SUNARP: 80124538 | Nota: MZ. G LOTE N°18 - CP SANTO DOMINGO - PROV. BARRANCA - DISTRITO SUPE PUEBLO
+- INMUEBLE (TERRENO): INMUEBLE RUSTICO "ESTANQUE-PATA" UBICADO EN EL DISTRITO DE TALAVERA, PROV. ANDAHUAYLAS, DPTO. APURIMAC. | Autovalúo: S/ 0 | Valor: S/ 215000 | Nota: POR REGULARIZAR
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: BI4960  | Valor: S/ 10000
+
+## Titularidad en Empresas
+- Empresa: IDRE | ACCIONES: 2544000 | Valor: S/ 1
+- Empresa: TONSAN DEL PERU | ACCIONES: 430336 | Valor: S/ 1
+- Empresa: KMK HIDRAULICA Y SERVICIOS S.A. | ACCIONES: 1600000 | Valor: S/ 1
+
+
+========================================
+### Candidato: JAIME JOSE EDUARDO FREUNDT LOPEZ (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JAIME JOSE EDUARDO FREUNDT LOPEZ
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** SALVEMOS AL PERU
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 08223165
+
+## Datos Personales
+- Fecha de Nacimiento: 27/04/1963
+- Lugar de Nacimiento: LIMA, LIMA, MIRAFLORES
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1982 a 2025: AUTOR SISTEMAS en INDEPENDIENTE
+- 2022 a 2023: ASESOR DE LA PRESIDENCIA en INDECOPI
+- 1987 a 2022: Gerente General y Apoderado General en ASESORES CORPORATIVOS INTEGRALES S.A.C. (ASCINSA)
+- 2005 a 2022: Gerente y Apoderado General en ASCINSA SISTEMAS S.A.C.
+- 2001 a 2021: Director Administrativo en ASOCIACIÓN CULTURAL JULIE FREUNDT
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: AGENTE DE ADUANA ()
+
+## Estudios Universitarios
+- Universidad: Universidad de Lima | Grado: BACHILLER EN CIENCIAS ADMINISTRATIVAS | Concluido: SÍ | Año de obtención: 1992
+
+## Estudios de Posgrado
+- Centro de Estudio: EUCIM BUSINESS SCHOOL | Especialidad: MASTER EN GERENCIA PUBLICA | Grado:  | Año de obtención: 
+- Centro de Estudio: UNIVERSIDAD DE SALAMANCA | Especialidad: MASTER EN DESARROLLO EMPRENDEDOR E INNOVACION | Grado:  | Año de obtención: 
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2017 a 2021: MIEMBRO COMISION POLITICA (PARTIDO POLÍTICO TODOS POR EL PERU)
+- ELECCIÓN: 2007 a 2010: REGIDOR(A) DISTRITAL (ALIANZA ELECTORAL UNIDAD NACIONAL)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2021 - TODOS POR EL PERU
+- RENUNCIA: 2012 - RENOVACION POPULAR
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 246,183.36
+- Total Ingresos: S/ 246,183.36
+
+## Información Adicional
+**FORMACIÓN ACADÉMICA:** Estudio primaria y secundaria en el Colegio Maristas San Isidro, de la ciudad de Lima, Perú (1969 - 1979)
+**INFORMACIÓN ADICIONAL:** Director | Asociación de Agentes de Aduanas del Perú | 1990
+Director | CONFIEP | 1991
+
+
+========================================
+### Candidato: GIOVANNA ANGELA DEMURTAS MOYA (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: GIOVANNA ANGELA DEMURTAS MOYA
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** SALVEMOS AL PERU
+**Región/Distrito Electoral:** CALLAO
+**Número:** 3
+**DNI:** 25782021
+
+## Datos Personales
+- Fecha de Nacimiento: 08/11/1974
+- Lugar de Nacimiento: CALLAO, CALLAO, BELLAVISTA
+- Domicilio: CALLAO, CALLAO, CALLAO
+- Distrito Electoral: CALLAO
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2023 a 2024: Asesoría en Grupo Minero Cisneros Perú SAC
+- 2022 a 2022: Asesoría en Grupo Minero Cisneros Perú SAC
+- 2022 a 2022: Asesoría en Grupo Minero Cisneros Perú SAC
+- 2020 a 2020: Asesoría en Grupo Minero Cisneros Perú SAC
+- 2016 a 2020: Asesoría en Grupo Minero Cisneros Perú SAC
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios No Universitarios
+- Instituto: 
+- Carrera: Especialización del Agente Inmobiliario (1)
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: Profesional Técnico en Contabilidad ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2007 a 2017: Militante (PARTIDO POLÍTICO PERU POSIBLE)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 14,400.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 19,200.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 33,600.00
+
+## Titularidad en Empresas
+- Empresa: STATUS COMPANY SRLtda. | PARTICIPACIONES: 330 | Valor: S/ 10
+- Empresa: SAIDEM COMPANY SAC | PARTICIPACIONES: 12500 | Valor: S/ 1
+- Empresa: D & S CONSTRUCTORES Y CONSULTORES SAC | PARTICIPACIONES: 9000 | Valor: S/ 1
+
+## Información Adicional
+**FORMACIÓN ACADÉMICA:** * Cursos UNALM 
+- Crianza de Camarones 
+- Producción de Cuyes 
+- Implementación y Gestión de Granjas 
+- Crianza y Alimentación de Pollos de Carne 
+- Administración y Gestión de Empresas Agropecuarias, Avícolas y Ganaderas 
+- Crianza Práctica y Alimentación de Patos y Pavos de Carne 
+- Elaboración de Derivados Lácteos
+**FORMACIÓN ACADÉMICA:** China Consulting - SEMINARIO: "IMPORTA DESDE CHINA Y VENDE EN PERÚ" (02/10/2018 - 03/10/2018)
+**INFORMACIÓN ADICIONAL:** - Agremiado a la Cámara de Agentes Inmobiliarios Registrados del Perú - CAIRP (17 de Febrero del 2016)
+**INFORMACIÓN ADICIONAL:** - Presidente del Consejo de Vigilancia - COOPSERMUL"23 DE ABRIL" (2016-2017)
+**INFORMACIÓN ADICIONAL:** - Catequista de Niños del Oratorio Don Bosco del Callao (1988-1989)
+**INFORMACIÓN ADICIONAL:** - Catequista de Jóvenes para Confirmación - MJS Salesiano Don Bosco del Callao
+**INFORMACIÓN ADICIONAL:** EXPOSITORA en INPE - ESTABLECIMIENTO DE MEDIO LIBRE DE SURQUILLO:
+- Formación de Negocios y Aprestamiento Laboral del Programa AREE.
+Tema:  "REDES SOCIALES EN EL ÁREA LABORAL" - 22/08/2025
+**INFORMACIÓN ADICIONAL:** EXPOSITORA en INPE - ESTABLECIMIENTO DE MEDIO LIBRE DE SURQUILLO:
+- PROGRAMA "FOCOS" - Intervención de Personas en Proceso de Reinserción Socio Laboral Positiva.
+Tema:  "EMPRENDE Y FORMALIZA TU NEGOCIO" - 09/12/2024 Y 10/12/2024
+**INFORMACIÓN ADICIONAL:** EXPOSITORA en INPE - ESTABLECIMIENTO DE MEDIO LIBRE DE SURQUILLO:
+- PROGRAMA "FOCOS" - Intervención de Personas en Proceso de Reinserción Socio Laboral Positiva.
+Tema:  "EMPRENDIMIENTO Y LIDERAZGO" - 09/11/2022
+**INFORMACIÓN ADICIONAL:** EXPOSITORA en INPE - ESTABLECIMIENTO DE MEDIO LIBRE DE SURQUILLO:
+- PROGRAMA "FOCOS" - Intervención de Personas en Proceso de Reinserción Socio Laboral Positiva.
+Tema:  "EMPRENDIMIENTO DE NEGOCIOS" - 10/11/2025
+**INFORMACIÓN ADICIONAL:** SERGURIDAD CIUDADANA PNP Comisaria Alipio Ponce - Jefe de Cuadra (Calle Puno y Calle Segunda Urb. Chacaritas - Callao) - 1998 y 1999
+**INFORMACIÓN ADICIONAL:** ARTES: 
+- Cantante, Músico y Compositora en "Cómplices Implicados"
+- Artista Plástica
+- Escritora.
+**INFORMACIÓN ADICIONAL:** Agricultor Mediano y Pequeño Ganadero en Junin (2014 al 2016)
+
+## Anotaciones Marginales
+- 
+
+
+
+## ORGANIZACIÓN: UN CAMINO DIFERENTE (UCD)
+============================================================
+
+========================================
+### Candidato: ROSARIO DEL PILAR FERNANDEZ BAZAN (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ROSARIO DEL PILAR FERNANDEZ BAZAN
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** UN CAMINO DIFERENTE (UCD)
+**Región/Distrito Electoral:** LA LIBERTAD
+**Número:** 1
+**DNI:** 18141156
+
+## Datos Personales
+- Fecha de Nacimiento: 19/01/1975
+- Lugar de Nacimiento: LA LIBERTAD, TRUJILLO, TRUJILLO
+- Domicilio: LA LIBERTAD, TRUJILLO, TRUJILLO
+- Distrito Electoral: LA LIBERTAD
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2005 a 2025: docente en IEP JAN KOMESKY
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Técnicos
+- Instituto: 
+- Carrera: EDUCACIÓN INICIAL ()
+
+## Estudios Universitarios
+- Universidad Privada César Vallejo: BACHILLER EN EDUCACION ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2024 a 0000: FUNDADOR (UN CAMINO DIFERENTE (UCD))
+- PARTIDARIO: 2024 a 2025: PERSONERO LEGAL ALTERNO (UN CAMINO DIFERENTE (UCD))
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 36,520.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 36,520.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ X LOTE 38 URB SANTA MARIA TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 10387.85 | Valor: S/ 15000 | Partida SUNARP: 11228249
+- INMUEBLE (REGISTRO DE PREDIOS):   MZ X LOTE 38 URB SANTA MARIA TRUJILLO - TRUJILLO - LA LIBERTAD | Autovalúo: S/ 98761.5 | Valor: S/ 200000 | Partida SUNARP: 11228252
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T5H255  | Valor: S/ 35000
+
+## Anotaciones Marginales
+- 
+
+
+========================================
+### Candidato: CESAR ARTURO FERNANDEZ BAZAN (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CESAR ARTURO FERNANDEZ BAZAN
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** UN CAMINO DIFERENTE (UCD)
+**Región/Distrito Electoral:** 
+**Número:** 2
+**DNI:** 18176466
+
+## Datos Personales
+- Fecha de Nacimiento: 11/05/1976
+- Lugar de Nacimiento: LA LIBERTAD, TRUJILLO, TRUJILLO
+- Domicilio: LA LIBERTAD, TRUJILLO, LAREDO
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2024 a 2025: MÉDICO ASISTENCIAL en I.E.P. JAN KOMENSKY
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Nacional de Trujillo: MEDICO CIRUJANO - REVALIDA ()
+- Universidad Peruana Cayetano Heredia: ESPECIALISTA EN GINECOLOGIA Y OBSTETRICIA - REVALIDA ()
+
+## Cargos Partidarios o de Elección Popular
+- ELECCIÓN: 2019 a 2022: ALCALDE(SA) DISTRITAL (ALIANZA PARA EL PROGRESO)
+- ELECCIÓN: 2022 a 0000: ALCALDE(SA) PROVINCIAL (PARTIDO DEMOCRATICO SOMOS PERU)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2023 - PARTIDO DEMOCRATICO SOMOS PERU
+- RENUNCIA: 2021 - ALIANZA PARA EL PROGRESO
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 35,665.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 35,665.00
+
+
+========================================
+### Candidato: CARLOS DANILO PINILLOS VINCES (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: CARLOS DANILO PINILLOS VINCES
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** UN CAMINO DIFERENTE (UCD)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 18132962
+
+## Datos Personales
+- Fecha de Nacimiento: 31/01/1974
+- Lugar de Nacimiento: LIMA, LIMA, JESUS MARIA
+- Domicilio: LA LIBERTAD, TRUJILLO, VICTOR LARCO HERRERA
+- Distrito Electoral:  
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 1993 a 2025: ADMINISTRADOR en AGERSA S.R.L.
+- 2019 a 2022: REGIDOR en MUNICIPALIDAD DISTRITAL DE SANTIAGO DE SURCO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad de Lima: BACHILLER EN ADMINISTRACIÓN ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 2025: SECRETARIO GENERAL (PARTIDO POLÍTICO UN CAMINO DIFERENTE (UCD))
+- ELECCIÓN: 2019 a 2022: REGIDOR(A) DISTRITAL (DEMOCRACIA DIRECTA)
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - FE EN EL PERU
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 77,000.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 77,000.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: T5F915  | Valor: S/ 40000
+
+## Anotaciones Marginales
+- 
+
+
+
+## ORGANIZACIÓN: UNIDAD NACIONAL (UN)
+============================================================
+
+========================================
+### Candidato: ROBERTO ENRIQUE CHIABRA LEON (PRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: ROBERTO ENRIQUE CHIABRA LEON
+**Cargo al que postula:** PRESIDENTE DE LA REPÚBLICA
+**Organización Política:** UNIDAD NACIONAL (UN)
+**Región/Distrito Electoral:** 
+**Número:** 1
+**DNI:** 40728264
+
+## Datos Personales
+- Fecha de Nacimiento: 15/07/1949
+- Lugar de Nacimiento: CALLAO, CALLAO, BELLAVISTA
+- Domicilio: LIMA, LIMA, SANTIAGO DE SURCO
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2021 a 2025: CONGRESISTA en CONGRESO DE LA REPUBLICA
+
+## Educación Básica
+- Primaria: No concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”: BACHILLER EN CIENCIAS MILITARES ()
+- Escuela Militar de Chorrillos “Coronel Francisco Bolognesi”: LICENCIADO EN CIENCIAS MILITARES ()
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2025 a 0000: PRESIDENTE DEL COMITÉ EJECUTIVO (UNIDAD NACIONAL (UN))
+- PARTIDARIO: 2023 a 0000: COMITÉ POLÍTICO NACIONAL - PRESIDENTE (PARTIDO UNIDAD Y PAZ)
+- ELECCIÓN: 2021 a 2025: CONGRESISTA (ALIANZA PARA EL PROGRESO)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 187,200.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 0.00
+- Otro Ingreso Público: S/ 133,476.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 320,676.00
+
+## Bienes Muebles - Inmuebles
+- INMUEBLE (PREDIO): CALLE JUAN DE RADA 277 SURCO | Autovalúo: S/ 288251.84 | Valor: S/ 288251.84 | Partida SUNARP: 0000185517
+- INMUEBLE (PREDIO): MZA C LT 8 URB AMPLIACION LA NEGRITA | Autovalúo: S/ 63215.98 | Valor: S/ 63215.98 | Partida SUNARP: 01078546
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: CBX547  | Valor: S/ 93573
+
+
+========================================
+### Candidato: JAVIER IGNACIO BEDOYA DENEGRI (PRIMER VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: JAVIER IGNACIO BEDOYA DENEGRI
+**Cargo al que postula:** PRIMER VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** UNIDAD NACIONAL (UN)
+**Región/Distrito Electoral:** LIMA
+**Número:** 2
+**DNI:** 40672251
+
+## Datos Personales
+- Fecha de Nacimiento: 14/11/1980
+- Lugar de Nacimiento: LIMA, LIMA, SAN ISIDRO
+- Domicilio: LIMA, LIMA, SAN ISIDRO
+- Distrito Electoral: LIMA METROPOLITANA
+- Estado Candidatura: ACTIVO (U)
+
+## Experiencia Laboral
+- 2006 a 2025: EJERCICIO PROFECIONAL INDEPENDIENTE DE ABOGADO en JAVIER IGNACIO BEDOYA DENEGRI
+- 2015 a 2018: TENIENTE ALCALDE en MUNICIPALIDAD DE SAN ISIDRO
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad: Universidad de Lima | Grado: ABOGADO | Concluido: SÍ | Año de obtención: 2006
+- Universidad: Universidad de Lima | Grado: BACHILLER EN DERECHO | Concluido: SÍ | Año de obtención: 2005
+
+## Estudios de Posgrado
+- Centro de Estudio: DUKE UNIVERSITY | Especialidad: MASTER OF LAWS | Grado: MAGISTER | Año de obtención: 2011
+
+## Cargos Partidarios o de Elección Popular
+- PARTIDARIO: 2023 a 0000: FUNDADOR (PARTIDO POPULAR CRISTIANO - PPC)
+- PARTIDARIO: 2023 a 0000: SECRETARÍA GENERAL COLEGIADA (PARTIDO POPULAR CRISTIANO - PPC)
+- ELECCIÓN: 2015 a 2018: REGIDOR(A) DISTRITAL (PARTIDO POPULAR CRISTIANO - PPC)
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 117,193.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 117,193.00
+
+## Titularidad en Empresas
+- Empresa: ESTUDIO BEDOYA ABOGADOS S.C.R.L. | PARTICIPACIONES: 833 | Valor: S/ 5000
+- Empresa: BEDOYA ABOGADOS S.C.R.L. | PARTICIPACIONES: 1750 | Valor: S/ 5000
+- Empresa: ASESORIA REPRESENTACIONES Y CONSULTORIA RECON SAC | ACCIONES: 495 | Valor: S/ 500
+- Empresa: EKO GROUP SAC | ACCIONES: 495 | Valor: S/ 500
+- Empresa: XTRA KLIN SAC | ACCIONES: 495 | Valor: S/ 500
+- Empresa: PSII CONTRATACIONES DELPERU SAC | ACCIONES: 495 | Valor: S/ 500
+- Empresa: ASESORIA Y CONSULTORIA MONARCA SAC | ACCIONES: 495 | Valor: S/ 500
+- Empresa: DICA SOLUTIONS SAC | ACCIONES: 495 | Valor: S/ 500
+- Empresa: LIMA RE CORREDORES Y REASEGUROS SAC | ACCIONES: 2050 | Valor: S/ 205000
+
+
+========================================
+### Candidato: NELDY ROXANA MENDOZA FLORES (SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA)
+========================================
+
+# Hoja de Vida: NELDY ROXANA MENDOZA FLORES
+**Cargo al que postula:** SEGUNDO VICEPRESIDENTE DE LA REPÚBLICA
+**Organización Política:** UNIDAD NACIONAL (UN)
+**Región/Distrito Electoral:** 
+**Número:** 3
+**DNI:** 29567624
+
+## Datos Personales
+- Fecha de Nacimiento: 03/05/1971
+- Lugar de Nacimiento: AREQUIPA, AREQUIPA, MARIANO MELGAR
+- Domicilio: AREQUIPA, AREQUIPA, MARIANO MELGAR
+- Distrito Electoral: ÚNICO NACIONAL
+- Estado Candidatura: ACTIVO (U)
+
+## Educación Básica
+- Primaria: Concluida
+- Secundaria: Concluida
+
+## Estudios Universitarios
+- Universidad Nacional de San Agustín de Arequipa: BACHILLER EN ENFERMERIA ()
+- Universidad Nacional de San Agustín de Arequipa: ENFERMERA ()
+
+## Renuncias a Organizaciones Políticas
+- RENUNCIA: 2024 - FE EN EL PERU
+- RENUNCIA: 2021 - RENOVACION POPULAR
+
+## Ingresos de Bienes y Rentas
+- Remuneración Bruta Pública: S/ 0.00
+- Remuneración Bruta Privada: S/ 0.00
+- Renta Individual Pública: S/ 0.00
+- Renta Individual Privada: S/ 14,820.00
+- Otro Ingreso Público: S/ 0.00
+- Otro Ingreso Privado: S/ 0.00
+- Total Ingresos: S/ 14,820.00
+
+## Bienes Muebles - Inmuebles
+- MUEBLE (REGISTRO DE PROPIEDAD VEHICULAR): Placa: V8J403  | Valor: S/ 82000
+
+## Información Adicional
+**INFORMACIÓN ADICIONAL:** LA MANUTENCIÓN FAMILIAR ESTÁ A CARGO DE MI CONYUGE
+
